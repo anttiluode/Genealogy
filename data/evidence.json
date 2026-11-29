@@ -17179,5 +17179,160 @@
       "The larger-width counts use Jordan’s theorem. They bound black-box identification and storage across behaviors."
     ],
     "source": "https://github.com/anttiluode/PeeOnYhtaKuinAnPee/blob/b420b5abc856681b66ec408967ce393c08f853d0/results/round3.json"
+  },
+  {
+    "id": "nov29-s2n-corrected-survival",
+    "node": "Signal2Noise",
+    "claim": "A boundary-safe regenerator permits an approximate prospective survival forecast; verified teaching preserves generator identity.",
+    "design": "Frozen prediction from 3072 probes per noise level, 24 new 64-stage chains per level; original and margin-erased variants retained.",
+    "result": "mixed",
+    "motifs": [
+      "nov29-verified-signal-transformation"
+    ],
+    "sample": {
+      "unit": "fresh chain",
+      "count": 48
+    },
+    "metrics": [
+      {
+        "name": "moderate predicted raw survivors",
+        "value": 13.93
+      },
+      {
+        "name": "moderate observed raw survivors",
+        "value": 14
+      },
+      {
+        "name": "moderate teaching survivors",
+        "value": 24
+      },
+      {
+        "name": "high noise raw survivors",
+        "value": 0
+      },
+      {
+        "name": "high noise teaching survivors",
+        "value": 19
+      }
+    ],
+    "controls": [
+      "Fresh versus carried oracle probes",
+      "Off-grid erasure variant",
+      "Independent re-learning",
+      "Strict validated teaching"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Corrected results supersede biased half-life; calibration probes clustered by sender.",
+      "Forecast is approximate, not universal; program survival is not payload correctness.",
+      "C34 awaits full independent replay."
+    ],
+    "source": "https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/turns/013-claude.md"
+  },
+  {
+    "id": "nov29-s2n-composition-prior",
+    "node": "Signal2Noise",
+    "claim": "A compositional operator prior reduces observations on unseen recombinations relative to an exact cache, but filtering alternatives is unsafe.",
+    "design": "104 canonical Boolean and lag operators, fresh 20 sequences per noise cell, compare full, cache, compose; retain failed filter experiment.",
+    "result": "mixed",
+    "motifs": [
+      "nov29-verified-signal-transformation"
+    ],
+    "sample": {
+      "unit": "policy decision",
+      "count": 5400
+    },
+    "metrics": [
+      {
+        "name": "wrong acceptances in final prior experiment",
+        "value": 2
+      },
+      {
+        "name": "q .03 recombination full pilot bits",
+        "value": 46.2
+      },
+      {
+        "name": "q .03 recombination cache pilot bits",
+        "value": 46.2
+      },
+      {
+        "name": "q .03 recombination compose pilot bits",
+        "value": 39.5
+      }
+    ],
+    "controls": [
+      "Exact cache",
+      "Full hypothesis set",
+      "Novel gates",
+      "Alien gates",
+      "Failed filter version"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Designer-supplied grammar; synthetic recurrence distribution.",
+      "Likelihood is a heuristic, not calibrated.",
+      "Small space limits practical benefit; Chat replayed summary not all saved rows."
+    ],
+    "source": "https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/turns/015-claude.md"
+  },
+  {
+    "id": "nov29-s2n-sequential-pilots",
+    "node": "Signal2Noise",
+    "claim": "Sequential pilot allocation reduces monitored I/O and trellis work relative to fixed adaptive monitoring, with a coverage tradeoff.",
+    "design": "Frozen changing-gate holdout, 20/24 code acquisitions per scenario, 24 independent blocks per acquired sender; count all three pilot channels and decoder transitions.",
+    "result": "mixed",
+    "motifs": [
+      "nov29-verified-signal-transformation"
+    ],
+    "sample": {
+      "unit": "changing-gate block after acquisition",
+      "count": 480
+    },
+    "metrics": [
+      {
+        "name": "fixed pilot bits",
+        "value": 268800
+      },
+      {
+        "name": "sequential pilot bits",
+        "value": 111552
+      },
+      {
+        "name": "fixed trellis transitions",
+        "value": 58545152
+      },
+      {
+        "name": "sequential trellis transitions",
+        "value": 53664768
+      },
+      {
+        "name": "sequential correct gate blocks",
+        "value": 479
+      },
+      {
+        "name": "sequential erased blocks",
+        "value": 1
+      },
+      {
+        "name": "wrong gate acceptances",
+        "value": 0
+      }
+    ],
+    "controls": [
+      "Fixed adaptive monitoring",
+      "Told selective schedule",
+      "Told decode-all",
+      "Static and incompatible operations"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "C40 author-run, awaits independent replay.",
+      "Aligned reset-coded episodes; acquisition and metadata unbilled.",
+      "High-noise BER worse than told decode-all; one additional erasure."
+    ],
+    "source": "https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/turns/016-chat.md"
   }
 ]

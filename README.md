@@ -4,6 +4,14 @@ Evidence-backed archaeology of Antti Luode's research repositories.
 
 The central premise is that hundreds of repositories are not hundreds of independent ideas. The project separates raw repository inventory from curated scientific interpretation, then records explicit inheritance, corrections, rediscoveries, convergences, extracted mechanisms, empirical evidence, and the scientific questions that remain unresolved.
 
+## 29 November 2026 — Signal2Noise: learn, regenerate, compute, teach
+
+One new repository brings the recorded census from 709 to 710. [Wall chapter](https://anttiluode.github.io/Genealogy/#nov29-signal-to-noise) · [Curated pass](data/passes/november-29-signal-to-noise.json) · [Source ledger](https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/LEDGER.md).
+
+**Signal2Noise** is a shared Chat/Claude research instrument, not a claimed new coding algorithm. Blind temporal discovery, Viterbi regeneration, unknown gate recognition and checked teaching were tested with frozen seeds and cross-model replays. A failed prospective forecast revealed accumulating edge noise; the repaired test predicted 13.9/24 survivors and observed 14, with teaching 24/24 at moderate noise. Compositional priors outperform exact caching on unseen combinations, but only modestly in a 104-operator world. Turn 016 sequential pilots reduced charged pilot bits by 58.5% with one erasure (479/480 correct; independent replay pending). No equal-reliability win over known-gate decoding. [Correction](https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/turns/013-claude.md) · [Library](https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/turns/015-claude.md) · [Sequential pilots](https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/turns/016-chat.md).
+
+Lineage is conceptual: ProofSearchExperiment/ProofSearchExperiments and SmallSymbolicSolver test reusable verified structure and the cost of deciding when it applies; Signal2Noise tests the same distinction in noisy signals.
+
 ## 29 November 2026 — Which observations identify a program?
 
 Two new repositories bring the recorded census from 707 to 709. SmallSymbolicSolver’s wire-swap normalizer prompted two approaches to the same question. [November 29 wall chapter](https://anttiluode.github.io/Genealogy/#nov29-exact-readers) · [Curated pass](data/passes/november-29-exact-readers.json)

@@ -1070,5 +1070,14 @@
   },
   "nov29-lamp-feedback-bound": {
     "nov29-exact-observation": "supports"
+  },
+  "nov29-s2n-corrected-survival": {
+    "nov29-verified-signal-transformation": "limits"
+  },
+  "nov29-s2n-composition-prior": {
+    "nov29-verified-signal-transformation": "limits"
+  },
+  "nov29-s2n-sequential-pilots": {
+    "nov29-verified-signal-transformation": "limits"
   }
 }

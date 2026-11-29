@@ -678,5 +678,9 @@
   {
     "path": "november-29-exact-readers.json",
     "enabled": true
+  },
+  {
+    "path": "november-29-signal-to-noise.json",
+    "enabled": true
   }
 ]

@@ -728,3 +728,8 @@ a query-to-consequence memory architecture as a proposal, with source and
 measured constraints kept distinct.
 
 Review: [phi master vector and consequences](docs/reviews/2026-10-10-phi-master-vector.md).
+
+
+## 2026-11-29 — Signal2Noise
+
+Added reviewed node, four conceptual lineage edges, three evidence records, wall chapter and regression guard. See [review](docs/reviews/2026-11-29-signal2noise.md). Original edge-noise claims marked corrected; latest sequential pilot result remains author-run.

@@ -5676,6 +5676,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "Signal2Noise",
+    "url": "https://github.com/anttiluode/Signal2Noise",
+    "default_branch": "main",
+    "size": 896,
+    "visibility": "public",
+    "description": "Claude \\ Sol work repo. ",
+    "created_at": "2026-11-29T13:32:31Z",
+    "updated_at": "2026-11-29T16:55:35Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "SignalIsASignal",
     "url": "https://github.com/anttiluode/SignalIsASignal",
     "default_branch": "main",

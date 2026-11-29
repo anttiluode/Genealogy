@@ -1,0 +1,81 @@
+{
+  "id": "november-29-signal-to-noise",
+  "title": "November 29 — Signal2Noise: discover, regenerate, compute, teach",
+  "reviewed_at": "2026-11-29",
+  "order": 215,
+  "summary": "A two-model research relay builds a blind signal reader, temporal code regenerator, changing-operator learner and validated library. A failed forecast exposes a boundary-noise bug; a corrected prospective test and sequential pilot accounting distinguish reproducible mechanisms from apparent advantages.",
+  "nodes": [
+    {
+      "id": "Signal2Noise",
+      "url": "https://github.com/anttiluode/Signal2Noise",
+      "family": "search-routing",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can a reader discover transformations in noisy streams, regenerate hidden state, recognize changes and reuse verified pieces instead of rediscovering everything?",
+      "survived": "Blind temporal recovery 138/144 with mixed seeds and no control accepts. Discovered-code Viterbi regeneration, operation-dependent representation, 45/48 exact Boolean/lag operators. After boundary repair, a frozen depth-64 prediction of 13.9/24 independent learners surviving yielded 14; checked teaching retained 24/24 at moderate noise. Rank sampling reaches length 63 at low noise. Compositional priors reduce evidence for novel recombinations by 14–15%; sequential coded pilots cut pilot bits 58.5% versus fixed monitoring (turn 016, pending replay).",
+      "killed": "The ~30-stage moderate-noise half-life and early cache/relock advantage were inflated by off-grid noise; corrected half-life ~80. Direct encoded AND fails even without noise. Library filtering accepts near misses; the prior is a heuristic, not a calibration guarantee. The large-code search wall persists at high noise; equal-reliability total-cost victory over a decoder told the gate is not established. Known coding, timing, rank and sequential inference techniques; no novelty or biological equivalence established.",
+      "evidence": "https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/LEDGER.md",
+      "tags": [
+        "2026-11-29",
+        "blind-code-reconstruction",
+        "temporal-programs",
+        "verified-teaching",
+        "sequential-pilots",
+        "compositional-reuse",
+        "negative-controls",
+        "cross-model-relay"
+      ],
+      "era": "November 29 — learn and verify transformations in noisy time",
+      "era_order": 215
+    }
+  ],
+  "edges": [
+    {
+      "source": "ProofSearchExperiment",
+      "target": "Signal2Noise",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Both separate a reader's proposal from an independent check and treat failed handoffs as evidence; Signal2Noise works on noisy coded streams rather than Lean proof sockets. Conceptual lineage, no direct code inheritance.",
+      "evidence": "https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/HANDOFF.md"
+    },
+    {
+      "source": "ProofSearchExperiments",
+      "target": "Signal2Noise",
+      "type": "converges",
+      "confidence": "high",
+      "why": "The symbolic-chart and reusable-organ research motivates testing verified pieces rather than finished answers. Signal2Noise's operator library evaluates this distinction against a cache; the small-space gain is limited.",
+      "evidence": "https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/turns/015-claude.md"
+    },
+    {
+      "source": "SmallSymbolicSolver",
+      "target": "Signal2Noise",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Both learn from observable transformations and charge search, validation and reuse separately. In each, a stronger conventional baseline limits the claimed advantage.",
+      "evidence": "https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/turns/016-chat.md"
+    },
+    {
+      "source": "PeeOnYhtaKuinAnPee",
+      "target": "Signal2Noise",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "The reversible-board investigation counts observations needed to identify a promised program. Signal2Noise measures evidence costs and abstains when a noisy transformation is not identifiable. Different domains and no direct implementation transfer.",
+      "evidence": "https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/turns/015-claude.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "nov29-verified-signal-transformation",
+      "title": "Verified machinery survives only when applicability and observation cost are measured",
+      "description": "A discovered constraint restores a stream, a validated hint preserves the program, and a learned operator selects a representation. Boundary handling, retained alternatives and charged observation costs decide whether the apparent advantage survives.",
+      "nodes": [
+        "ProofSearchExperiment",
+        "ProofSearchExperiments",
+        "SmallSymbolicSolver",
+        "PeeOnYhtaKuinAnPee",
+        "Signal2Noise"
+      ]
+    }
+  ]
+}
