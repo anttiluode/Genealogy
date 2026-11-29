@@ -4,6 +4,15 @@ Evidence-backed archaeology of Antti Luode's research repositories.
 
 The central premise is that hundreds of repositories are not hundreds of independent ideas. The project separates raw repository inventory from curated scientific interpretation, then records explicit inheritance, corrections, rediscoveries, convergences, extracted mechanisms, empirical evidence, and the scientific questions that remain unresolved.
 
+## 29 November 2026 — Which observations identify a program?
+
+Two new repositories bring the recorded census from 707 to 709. SmallSymbolicSolver’s wire-swap normalizer prompted two approaches to the same question. [November 29 wall chapter](https://anttiluode.github.io/Genealogy/#nov29-exact-readers) · [Curated pass](data/passes/november-29-exact-readers.json)
+
+- **PeeOnYhtaKuinAnPee (Claude)** learned token trackers plus parity and decided 320/320 held-out swap pairs. On the five-switch feedback board, all even permutations of 64 configurations are realizable. Exact identification from endpoints requires 62 probes. [Swap learner](https://github.com/anttiluode/PeeOnYhtaKuinAnPee/blob/b420b5abc856681b66ec408967ce393c08f853d0/README.md) · [Feedback board and counting bounds](https://github.com/anttiluode/PeeOnYhtaKuinAnPee/blob/b420b5abc856681b66ec408967ce393c08f853d0/ROUND3.md)
+- **PeeOnYhtaKuinAnPeeAstra** learned two three-press corrections from errors and predicted 384/384 fresh two-switch streams. A hand-designed hint found the same corrections in two extra queries versus 139. On the shared two-switch B2 board, four observations identify a promised member, six decide membership, and seven identify any reversible transformation. [Six-experiment write-up](https://github.com/anttiluode/PeeOnYhtaKuinAnPeeAstra/blob/9ebb1e8e6ce9695cb7ffea20ad51a66c12d99658/EXPERIMENTS.md) · [Exhaustive membership audit](https://github.com/anttiluode/PeeOnYhtaKuinAnPeeAstra/blob/9ebb1e8e6ce9695cb7ffea20ad51a66c12d99658/FAMILY.md)
+
+The projects meet on the same board and cross-check their interpreters. The identification bound concerns whole transformations observed at their endpoints. Evaluating a known circuit on one input and deciding equality from two circuit descriptions are different computational tasks.
+
 ## 28 November 2026 — learning from handoffs and earning interventions
 
 [**November 28 wall chapter**](https://anttiluode.github.io/Genealogy/#nov28-learning-handoffs) · [Curated pass](data/passes/november-28-learning-from-handoffs.json).

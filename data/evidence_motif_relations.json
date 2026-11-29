@@ -1058,5 +1058,17 @@
   },
   "nov28-reversal-gate": {
     "nov28-intervention-economics": "limits"
+  },
+  "nov29-swap-tracker": {
+    "nov29-exact-observation": "supports"
+  },
+  "nov29-ordered-corrections": {
+    "nov29-exact-observation": "documents"
+  },
+  "nov29-family-membership": {
+    "nov29-exact-observation": "supports"
+  },
+  "nov29-lamp-feedback-bound": {
+    "nov29-exact-observation": "supports"
   }
 }

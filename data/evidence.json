@@ -17018,5 +17018,166 @@
       "Near ceiling; identity includes copying; no bidirectional crossover."
     ],
     "source": "https://github.com/anttiluode/Theory/blob/main/runs/reversal_gate_qwen/summary.json"
+  },
+  {
+    "id": "nov29-swap-tracker",
+    "node": "PeeOnYhtaKuinAnPee",
+    "claim": "A tracker learned on small swap worlds can decide new equalities.",
+    "design": "Fit folds on four and five wires, then compare against replay on 6–24 wires.",
+    "result": "supports",
+    "motifs": [
+      "nov29-exact-observation"
+    ],
+    "sample": {
+      "unit": "held-out program pair",
+      "count": 320
+    },
+    "metrics": [
+      {
+        "name": "reader correct",
+        "value": 320
+      }
+    ],
+    "controls": [
+      "Bounded rewrite search",
+      "Same-parity unequal pairs"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "The description grammar supplies counter and tracker shapes."
+    ],
+    "source": "https://github.com/anttiluode/PeeOnYhtaKuinAnPee/blob/b420b5abc856681b66ec408967ce393c08f853d0/README.md"
+  },
+  {
+    "id": "nov29-ordered-corrections",
+    "node": "PeeOnYhtaKuinAnPeeAstra",
+    "claim": "Training failures can expose ordered corrections that transfer to longer programs.",
+    "design": "Freeze the reader after 32 training words and score uniform and interaction-rich targets at lengths 4, 16 and 64.",
+    "result": "mixed",
+    "motifs": [
+      "nov29-exact-observation"
+    ],
+    "sample": {
+      "unit": "two-switch held-out stream",
+      "count": 384
+    },
+    "metrics": [
+      {
+        "name": "pair reader exact",
+        "value": 314
+      },
+      {
+        "name": "error-trained exact",
+        "value": 384
+      },
+      {
+        "name": "error-driven extra queries",
+        "value": 139
+      },
+      {
+        "name": "hand-designed extra queries",
+        "value": 2
+      }
+    ],
+    "controls": [
+      "Uniform training",
+      "Shared-final-button baseline"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "One width and seed. Seven probes miss some genuinely different transformations."
+    ],
+    "source": "https://github.com/anttiluode/PeeOnYhtaKuinAnPeeAstra/blob/9ebb1e8e6ce9695cb7ffea20ad51a66c12d99658/RESIDUALS.md"
+  },
+  {
+    "id": "nov29-family-membership",
+    "node": "PeeOnYhtaKuinAnPeeAstra",
+    "claim": "Reconstruction under a family promise and testing the promise have different exact query costs.",
+    "design": "Optimize over observed input subsets and replay every membership decision on the two-switch board.",
+    "result": "supports",
+    "motifs": [
+      "nov29-exact-observation"
+    ],
+    "sample": {
+      "unit": "reversible transformation",
+      "count": 40320
+    },
+    "metrics": [
+      {
+        "name": "B2 members",
+        "value": 384
+      },
+      {
+        "name": "promised identification probes",
+        "value": 4
+      },
+      {
+        "name": "membership probes, worst case",
+        "value": 6
+      },
+      {
+        "name": "unrestricted identification probes",
+        "value": 7
+      },
+      {
+        "name": "outsiders matching four probes",
+        "value": 8832
+      }
+    ],
+    "controls": [
+      "Lamp-off first",
+      "Complete pairs first",
+      "Exhaustive replay"
+    ],
+    "held_out": false,
+    "external_data": false,
+    "limitations": [
+      "Known family enumerated offline and reversible targets promised."
+    ],
+    "source": "https://github.com/anttiluode/PeeOnYhtaKuinAnPeeAstra/blob/9ebb1e8e6ce9695cb7ffea20ad51a66c12d99658/family_results.json"
+  },
+  {
+    "id": "nov29-lamp-feedback-bound",
+    "node": "PeeOnYhtaKuinAnPee",
+    "claim": "Lamp feedback on the tested C boards permits large families of distinguishable transformations.",
+    "design": "Check transitivity, invariant partitions, a three-cycle and generator parity. Enumerate the two-switch case.",
+    "result": "supports",
+    "motifs": [
+      "nov29-exact-observation"
+    ],
+    "sample": {
+      "unit": "tested switch count",
+      "count": 4
+    },
+    "metrics": [
+      {
+        "name": "five-switch configurations",
+        "value": 64
+      },
+      {
+        "name": "five-switch minimum probes",
+        "value": 62
+      },
+      {
+        "name": "five-switch fixed-width identifier lower bound in bits",
+        "value": 295
+      },
+      {
+        "name": "five-switch B normal form bits",
+        "value": 46
+      }
+    ],
+    "controls": [
+      "Fold-preserving B boards",
+      "Exhaustive two-switch closure"
+    ],
+    "held_out": false,
+    "external_data": false,
+    "limitations": [
+      "The larger-width counts use Jordan’s theorem. They bound black-box identification and storage across behaviors."
+    ],
+    "source": "https://github.com/anttiluode/PeeOnYhtaKuinAnPee/blob/b420b5abc856681b66ec408967ce393c08f853d0/results/round3.json"
   }
 ]

@@ -1,0 +1,95 @@
+{
+  "id": "november-29-exact-readers",
+  "title": "November 29 — Which observations identify a program?",
+  "reviewed_at": "2026-11-29",
+  "order": 214,
+  "summary": "Two companions test the cost of learning a representation, verifying its assumptions and identifying a reversible transformation.",
+  "nodes": [
+    {
+      "id": "PeeOnYhtaKuinAnPee",
+      "url": "https://github.com/anttiluode/PeeOnYhtaKuinAnPee",
+      "family": "search-routing",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can local rewrite collisions teach a reader to compare programs?",
+      "survived": "Recovered token trackers plus parity and decided 320/320 held-out swap pairs. On five-switch board C the action contains all even permutations of 64 configurations, requiring 62 black-box observations for exact identification.",
+      "killed": "The counter and tracker grammars and later affine/polynomial form were supplied. The probe bound concerns a promised black-box family at tested widths. Equality of succinct circuits is a separate question.",
+      "evidence": "https://github.com/anttiluode/PeeOnYhtaKuinAnPee/blob/b420b5abc856681b66ec408967ce393c08f853d0/ROUND3.md",
+      "tags": [
+        "2026-11-29",
+        "wire-swaps",
+        "normal-forms",
+        "permutation-groups"
+      ],
+      "era": "November 29 — exact readers and observation costs",
+      "era_order": 214
+    },
+    {
+      "id": "PeeOnYhtaKuinAnPeeAstra",
+      "url": "https://github.com/anttiluode/PeeOnYhtaKuinAnPeeAstra",
+      "family": "search-routing",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can observations of short programs teach a reader to reconstruct unseen transformations and recognize when its model applies?",
+      "survived": "Learned two ordered corrections and reached 384/384 frozen predictions. Four inputs identify all 384 promised B2 maps. On the eight-configuration board exact B2 membership takes six queries in the worst case, arbitrary reversible identification seven.",
+      "killed": "A hand-designed hint found the corrections in two extra queries versus 139 for error-driven learning. The four-probe panel admits 8,832 outsiders. Reconstruction used a supplied affine address and quadratic lamp model.",
+      "evidence": "https://github.com/anttiluode/PeeOnYhtaKuinAnPeeAstra/blob/9ebb1e8e6ce9695cb7ffea20ad51a66c12d99658/EXPERIMENTS.md",
+      "tags": [
+        "2026-11-29",
+        "ordered-effects",
+        "probe-selection",
+        "reversible-programs"
+      ],
+      "era": "November 29 — exact readers and observation costs",
+      "era_order": 214
+    }
+  ],
+  "edges": [
+    {
+      "source": "SmallSymbolicSolver",
+      "target": "PeeOnYhtaKuinAnPee",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The companion explicitly takes up the permutation normalizer that beat learned macros in the wire-swap experiment.",
+      "evidence": "https://github.com/anttiluode/PeeOnYhtaKuinAnPee/blob/b420b5abc856681b66ec408967ce393c08f853d0/README.md"
+    },
+    {
+      "source": "SmallSymbolicSolver",
+      "target": "PeeOnYhtaKuinAnPeeAstra",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Astra starts from the same search-versus-normalization question and studies hidden button programs through endpoint observations.",
+      "evidence": "https://github.com/anttiluode/PeeOnYhtaKuinAnPeeAstra/blob/9ebb1e8e6ce9695cb7ffea20ad51a66c12d99658/EXPERIMENTS.md"
+    },
+    {
+      "source": "PeeOnYhtaKuinAnPeeAstra",
+      "target": "PeeOnYhtaKuinAnPee",
+      "type": "converges",
+      "confidence": "high",
+      "why": "The companion derived the interaction depth of the switch board after Astra isolated the failing three-press pattern.",
+      "evidence": "https://github.com/anttiluode/PeeOnYhtaKuinAnPee/blob/b420b5abc856681b66ec408967ce393c08f853d0/ROUND1.md"
+    },
+    {
+      "source": "PeeOnYhtaKuinAnPee",
+      "target": "PeeOnYhtaKuinAnPeeAstra",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "Astra Experiment 5 adopted the companion B2 board and replayed its synthesized programs in the companion interpreter.",
+      "evidence": "https://github.com/anttiluode/PeeOnYhtaKuinAnPeeAstra/blob/9ebb1e8e6ce9695cb7ffea20ad51a66c12d99658/PROBES.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "nov29-exact-observation",
+      "title": "Knowing a representation changes the price of identification",
+      "description": "A learned or supplied representation can shorten search. The observations needed to establish that it applies constitute a separate cost.",
+      "nodes": [
+        "SmallSymbolicSolver",
+        "PeeOnYhtaKuinAnPee",
+        "PeeOnYhtaKuinAnPeeAstra"
+      ]
+    }
+  ]
+}

@@ -674,5 +674,9 @@
   {
     "path": "november-28-learning-from-handoffs.json",
     "enabled": true
+  },
+  {
+    "path": "november-29-exact-readers.json",
+    "enabled": true
   }
 ]
