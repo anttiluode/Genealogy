@@ -16730,5 +16730,293 @@
       "One-step partial ledger; no physical rotation/path comparison, no runtime or fresh solve advantage; topology split exploratory."
     ],
     "source": "https://github.com/anttiluode/ProofSearchExperiments/blob/main/results/rotation_peel_tier_summary.json"
+  },
+  {
+    "id": "nov28-handoff-macros",
+    "node": "SmallSymbolicSolver",
+    "claim": "Failure mining yields verified reusable wire rewrites.",
+    "design": "64 training handoffs, 60 equal and 12 unequal evaluation pairs; names and signatures disjoint.",
+    "result": "mixed",
+    "motifs": [
+      "nov28-frontier-rules"
+    ],
+    "sample": {
+      "unit": "evaluation pair",
+      "count": 72
+    },
+    "metrics": [
+      {
+        "name": "primitive positives",
+        "value": 22
+      },
+      {
+        "name": "trace positives",
+        "value": 52
+      },
+      {
+        "name": "handoff positives",
+        "value": 53
+      },
+      {
+        "name": "normalizer positives",
+        "value": 60
+      },
+      {
+        "name": "normalizer negatives refuted",
+        "value": 12
+      }
+    ],
+    "controls": [
+      "Primitive search",
+      "Trace mining",
+      "Permutation normalizer"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Recurring motifs; parity negatives; normalizer cheaper."
+    ],
+    "source": "https://github.com/anttiluode/SmallSymbolicSolver/blob/main/README.md"
+  },
+  {
+    "id": "nov28-frontier-mining",
+    "node": "SmallSymbolicSolver",
+    "claim": "Observed intermediate mismatch improves mining over raw endpoints.",
+    "design": "Three seeds, bounded primitive search and frozen libraries.",
+    "result": "supports",
+    "motifs": [
+      "nov28-frontier-rules"
+    ],
+    "sample": {
+      "unit": "equal held-out target",
+      "count": 108
+    },
+    "metrics": [
+      {
+        "name": "trace plus frontier solved",
+        "value": 108
+      },
+      {
+        "name": "trace plus raw solved",
+        "value": 36
+      },
+      {
+        "name": "frozen Experiment 1 library solved",
+        "value": 108
+      }
+    ],
+    "controls": [
+      "Trace plus raw endpoints",
+      "Frozen Experiment 1 library",
+      "Exhaustive two-action check"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Not better than prior frozen library; synthetic overlap motifs."
+    ],
+    "source": "https://github.com/anttiluode/SmallSymbolicSolver/blob/main/EXPERIMENT2.md"
+  },
+  {
+    "id": "nov28-tensor-flip-economics",
+    "node": "SmallSymbolicSolver",
+    "claim": "Square-trained tensor templates transfer but fail economic optimization gate.",
+    "design": "32 paired rectangular F2 starts, five policies, 1.5M units per target including amortized calibration.",
+    "result": "contradicts",
+    "motifs": [
+      "nov28-intervention-economics"
+    ],
+    "sample": {
+      "unit": "paired rectangular start",
+      "count": 32
+    },
+    "metrics": [
+      {
+        "name": "frontier larger rank 16 successes",
+        "value": 1
+      },
+      {
+        "name": "random larger rank 16 successes",
+        "value": 12
+      },
+      {
+        "name": "lookahead larger rank 16 successes",
+        "value": 8
+      },
+      {
+        "name": "frontier larger matching probes",
+        "value": 2831405
+      },
+      {
+        "name": "verified final schemes",
+        "value": 160
+      },
+      {
+        "name": "audit events",
+        "value": 387358
+      }
+    ],
+    "controls": [
+      "Uniform random flips",
+      "Greedy",
+      "One-flip lookahead",
+      "Trace-tail"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Modulo two only; limited shapes; no integer lifting; ledger excludes some native overhead."
+    ],
+    "source": "https://github.com/anttiluode/SmallSymbolicSolver/blob/main/EXPERIMENT3.md"
+  },
+  {
+    "id": "nov28-adaptive-pc1",
+    "node": "Theory",
+    "claim": "Learned PC1 intervention does not outperform fixed policy.",
+    "design": "40 held-out words, 320 yes/no prompts; calibration-only ridge predictor.",
+    "result": "contradicts",
+    "motifs": [
+      "nov28-intervention-economics"
+    ],
+    "sample": {
+      "unit": "held-out prompt",
+      "count": 320
+    },
+    "metrics": [
+      {
+        "name": "off correct",
+        "value": 197
+      },
+      {
+        "name": "always on correct",
+        "value": 201
+      },
+      {
+        "name": "learned correct",
+        "value": 201
+      },
+      {
+        "name": "learned edits",
+        "value": 296
+      },
+      {
+        "name": "gain vs best fixed nats",
+        "value": -0.0002702940510523451
+      }
+    ],
+    "controls": [
+      "Always off",
+      "Always on",
+      "Category only",
+      "Task-fitted"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Mostly yes/no bias; familiar taxonomy."
+    ],
+    "source": "https://github.com/anttiluode/Theory/blob/main/runs/adaptive_gate_qwen/summary.json"
+  },
+  {
+    "id": "nov28-balanced-gate",
+    "node": "Theory",
+    "claim": "Calibration-selected PC suppression fails both-order crossover and superiority.",
+    "design": "160 reversed A/B pairs; select PC1–3 on calibration, held-out item and phrasing split.",
+    "result": "contradicts",
+    "motifs": [
+      "nov28-intervention-economics"
+    ],
+    "sample": {
+      "unit": "reversed option pair",
+      "count": 160
+    },
+    "metrics": [
+      {
+        "name": "off both orders",
+        "value": 37
+      },
+      {
+        "name": "on both orders",
+        "value": 38
+      },
+      {
+        "name": "learned both orders",
+        "value": 38
+      },
+      {
+        "name": "on-only rescues",
+        "value": 1
+      },
+      {
+        "name": "off-only rescues",
+        "value": 0
+      },
+      {
+        "name": "logp gain vs best baseline",
+        "value": 0.0002401167759923174
+      }
+    ],
+    "controls": [
+      "Fixed actions",
+      "Task policies",
+      "Calibrated output offsets"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Only one rescue direction; confidence interval crosses zero; familiar bank."
+    ],
+    "source": "https://github.com/anttiluode/Theory/blob/main/runs/balanced_gate_qwen/summary.json"
+  },
+  {
+    "id": "nov28-reversal-gate",
+    "node": "Theory",
+    "claim": "Pre-option gate fails to improve high-performing native reversed-choice baseline.",
+    "design": "160 reversed pairs; fixed previous PC1, decision before options.",
+    "result": "contradicts",
+    "motifs": [
+      "nov28-intervention-economics"
+    ],
+    "sample": {
+      "unit": "reversed option pair",
+      "count": 160
+    },
+    "metrics": [
+      {
+        "name": "off both orders",
+        "value": 155
+      },
+      {
+        "name": "on both orders",
+        "value": 154
+      },
+      {
+        "name": "learned both orders",
+        "value": 155
+      },
+      {
+        "name": "letter offset both orders",
+        "value": 156
+      },
+      {
+        "name": "on-only rescues",
+        "value": 0
+      },
+      {
+        "name": "off-only rescues",
+        "value": 1
+      }
+    ],
+    "controls": [
+      "Fixed actions",
+      "Task policy",
+      "Calibrated A-letter offset"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Near ceiling; identity includes copying; no bidirectional crossover."
+    ],
+    "source": "https://github.com/anttiluode/Theory/blob/main/runs/reversal_gate_qwen/summary.json"
   }
 ]

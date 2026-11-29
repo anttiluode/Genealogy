@@ -6105,6 +6105,17 @@
     "inventory_status": "unread"
   },
   {
+    "name": "SmallSymbolicSolver",
+    "url": "https://github.com/anttiluode/SmallSymbolicSolver",
+    "default_branch": "main",
+    "size": 751,
+    "visibility": "public",
+    "description": "Astra 6.2",
+    "created_at": "2026-11-28T08:22:06Z",
+    "updated_at": "2026-11-28T08:47:26Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "Smarfly2",
     "url": "https://github.com/anttiluode/Smarfly2",
     "default_branch": "main",

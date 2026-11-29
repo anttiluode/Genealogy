@@ -1,0 +1,77 @@
+{
+  "id": "november-28-learning-from-handoffs",
+  "title": "November 28 — learning from handoffs and earning interventions",
+  "reviewed_at": "2026-11-28",
+  "order": 213,
+  "summary": "One new repository, nine commits; seven commits in existing Theory (user-reported). Verified frontier macros transfer on recurring motifs; tensor optimization and three Qwen gates fail.",
+  "nodes": [
+    {
+      "id": "SmallSymbolicSolver",
+      "url": "https://github.com/anttiluode/SmallSymbolicSolver",
+      "family": "search-routing",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Mine recurrent blocked handoffs and intermediate frontiers for reusable exact rewrite rules; test transfer and all-in economics.",
+      "survived": "Verified failure macro 53/60 vs primitive 22/60 and trace 52/60. Trace plus frontier solves 108/108 vs trace plus raw 36/108; frozen Experiment 1 library also 108/108. Square-trained tensor templates instantiate on rectangular F2 schemes.",
+      "killed": "Permutation normalization decides all 72 more cheaply; synthetic repeated motifs and parity negatives limit generalization. Tensor flip optimization loses to random under charged budget (larger rank 16: 1/16 vs 12/16); no general speedup or integer lift.",
+      "evidence": "https://github.com/anttiluode/SmallSymbolicSolver/blob/main/README.md",
+      "tags": [
+        "2026-11-28",
+        "symbolic-reuse",
+        "frontier-mining",
+        "handoff",
+        "matrix-multiplication"
+      ],
+      "era": "November 28: learning from handoffs and earning interventions",
+      "era_order": 213
+    }
+  ],
+  "edges": [
+    {
+      "source": "ProofSearchExperiment",
+      "target": "SmallSymbolicSolver",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Verified handoffs and reusable symbolic operations are conceptual continuities; direct code inheritance not established.",
+      "evidence": "https://github.com/anttiluode/SmallSymbolicSolver/blob/main/README.md"
+    },
+    {
+      "source": "ProofSearchExperiments",
+      "target": "SmallSymbolicSolver",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Verified handoffs and reusable symbolic operations are conceptual continuities; direct code inheritance not established.",
+      "evidence": "https://github.com/anttiluode/SmallSymbolicSolver/blob/main/README.md"
+    },
+    {
+      "source": "SmallSymbolicSolver",
+      "target": "Theory",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Author describes the November 28 Theory work as informed by the solver. Contextual operation selection is a shared question, not demonstrated code inheritance.",
+      "evidence": "https://github.com/anttiluode/Theory/blob/main/BALANCED_GATE.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "nov28-frontier-rules",
+      "title": "Blocked intermediate states can expose reusable exact operations",
+      "description": "A checked mismatch can expose a shorter rewrite; transfer on recurring structures is not proof of economic advantage.",
+      "nodes": [
+        "ProofSearchExperiment",
+        "ProofSearchExperiments",
+        "SmallSymbolicSolver"
+      ]
+    },
+    {
+      "id": "nov28-intervention-economics",
+      "title": "A dynamic selector needs a useful decision and must earn its cost",
+      "description": "Exact macros can be expensive to recognize; neural interventions need genuine contextual crossover.",
+      "nodes": [
+        "SmallSymbolicSolver",
+        "Theory"
+      ]
+    }
+  ]
+}

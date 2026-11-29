@@ -1,5 +1,18 @@
 # Genealogy research log
 
+## 28 November 2026 — learning from handoffs and earning interventions
+
+[**November 28 wall chapter**](https://anttiluode.github.io/Genealogy/#nov28-learning-handoffs) · [Curated pass](data/passes/november-28-learning-from-handoffs.json).
+
+**One new repository; census 706 → 707. 16 user-reported commits** (SmallSymbolicSolver 9, Theory 7). Theory is an existing node, not a second new repository.
+
+- [SmallSymbolicSolver](https://github.com/anttiluode/SmallSymbolicSolver) — Experiment 1 mines verified wire-swap rules from failed handoffs: 53/60 positives vs trace 52/60 and primitive 22/60; the exact permutation normalizer decides all 72 more cheaply. Experiment 2 observes blocked intermediate states: trace+frontier 108/108 vs trace+raw 36/108; the older frozen library also reaches 108/108. Experiment 3 transfers square-trained flip templates to rectangular matrix multiplication over F2, but fails optimization: larger rank 16 reached in 1/16 frontier vs 12/16 random runs. Independent audit verifies 160 final schemes and replays 387,358 events. [Experiment 2](https://github.com/anttiluode/SmallSymbolicSolver/blob/main/EXPERIMENT2.md) · [Experiment 3](https://github.com/anttiluode/SmallSymbolicSolver/blob/main/EXPERIMENT3.md).
+- [Theory](https://github.com/anttiluode/Theory) — Three frozen-Qwen adaptive inhibition gates fail. [Adaptive](https://github.com/anttiluode/Theory/blob/main/runs/adaptive_gate_qwen/summary.json): learned 201/320 ties always-on, native 197/320. [Balanced](https://github.com/anttiluode/Theory/blob/main/runs/balanced_gate_qwen/summary.json): learned 38/160 both orders ties always-on, native 37/160; ON-only 1, OFF-only 0. [Reversal](https://github.com/anttiluode/Theory/blob/main/runs/reversal_gate_qwen/summary.json): native and learned 155/160, constant ON 154/160, calibrated letter offset 156/160; ON-only 0, OFF-only 1.
+
+**Lineage:** ProofSearchExperiment/ProofSearchExperiments and SmallSymbolicSolver converge on exact reusable structure and verified handoffs. The author connects the new Theory gates to the symbolic solver conceptually; no direct code inheritance or cross-domain mechanism is established.
+
+**Surviving distinction:** learning a legal operation is different from learning when it helps, and both differ from making computation cheaper. A gate needs meaningful contextual crossover; a macro needs recognition and amortization costs below the work it saves. Recurring synthetic motifs, parity controls, F2-only tensors and familiar Qwen stimuli constrain the claims.
+
 ## 27 November 2026 — the shape of unfinished computation
 
 [**November 27 wall chapter**](https://anttiluode.github.io/Genealogy/#nov27-unfinished-computation) · [Curated pass](data/passes/november-27-unfinished-computation.json) · [The complete research diary](https://github.com/anttiluode/ProofSearchExperiments/blob/main/STORY_OF_TODAY.md).

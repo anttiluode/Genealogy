@@ -2492,5 +2492,47 @@
         }
       ]
     }
+  },
+  {
+    "id": "nov28-useful-conditional-selection",
+    "title": "When does an acquired operation earn context-dependent selection?",
+    "state": "open",
+    "motifs": [
+      "nov28-frontier-rules",
+      "nov28-intervention-economics"
+    ],
+    "evidence": [
+      "nov28-handoff-macros",
+      "nov28-frontier-mining",
+      "nov28-tensor-flip-economics",
+      "nov28-adaptive-pc1",
+      "nov28-balanced-gate",
+      "nov28-reversal-gate"
+    ],
+    "competing_explanations": [
+      "Blocked frontiers expose reusable structure whose indexed recognition pays for discovery.",
+      "Recognition overhead dominates or an exact normalizer already solves the task.",
+      "The available neural intervention lacks genuine contextual crossover regardless of selector quality."
+    ],
+    "known": [
+      "Wire frontier mining transfers on recurring motifs but the older library ties.",
+      "Tensor templates transfer but random flips win at charged budgets.",
+      "All three PC intervention gates fail; reversed choices reveal at most one direction of strict rescue."
+    ],
+    "missing_discriminator": "An intervention with demonstrable two-way contextual benefit or a macro with savings that amortize recognition.",
+    "candidate_experiment": {
+      "design": "First establish paired intervention/no-intervention crossover or exact macro work savings; then freeze a cheap selector and compare with fixed, task-only, random and specialized exact methods under full costs.",
+      "cost": "CPU symbolic engine; local GPU only after establishing a useful neural intervention.",
+      "outcomes": [
+        {
+          "if": "Frozen contextual selection improves held-out utility at matched cost",
+          "then": "Support adaptive operation selection in the tested domain."
+        },
+        {
+          "if": "Fixed or exact baseline ties or wins",
+          "then": "Retain verified operations without claiming useful adaptive selection."
+        }
+      ]
+    }
   }
 ]

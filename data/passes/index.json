@@ -670,5 +670,9 @@
   {
     "path": "november-27-unfinished-computation.json",
     "enabled": true
+  },
+  {
+    "path": "november-28-learning-from-handoffs.json",
+    "enabled": true
   }
 ]

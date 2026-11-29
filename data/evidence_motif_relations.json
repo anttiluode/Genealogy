@@ -1040,5 +1040,23 @@
   },
   "nov27-tier-economics": {
     "nov27-cost-of-reading-and-geometry": "limits"
+  },
+  "nov28-handoff-macros": {
+    "nov28-frontier-rules": "limits"
+  },
+  "nov28-frontier-mining": {
+    "nov28-frontier-rules": "supports"
+  },
+  "nov28-tensor-flip-economics": {
+    "nov28-intervention-economics": "limits"
+  },
+  "nov28-adaptive-pc1": {
+    "nov28-intervention-economics": "limits"
+  },
+  "nov28-balanced-gate": {
+    "nov28-intervention-economics": "limits"
+  },
+  "nov28-reversal-gate": {
+    "nov28-intervention-economics": "limits"
   }
 }
