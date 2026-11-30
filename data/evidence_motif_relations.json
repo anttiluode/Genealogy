@@ -1082,5 +1082,17 @@
   },
   "nov29-output-encoding-cost": {
     "nov29-exact-observation": "supports"
+  },
+  "nov30-coloring-claude-failure": {
+    "nov30-residue-lens-and-procedural-memory": "supports"
+  },
+  "nov30-coloring-claude-correction": {
+    "nov30-residue-lens-and-procedural-memory": "limits"
+  },
+  "nov30-coloring-sol-same-state": {
+    "nov30-residue-lens-and-procedural-memory": "supports"
+  },
+  "nov30-coloring-sol-complementarity": {
+    "nov30-residue-lens-and-procedural-memory": "limits"
   }
 }

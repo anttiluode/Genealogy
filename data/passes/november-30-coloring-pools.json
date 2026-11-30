@@ -1,0 +1,108 @@
+{
+  "id": "november-30-coloring-pools",
+  "title": "November 30 — ColoringClaude and ColoringSol: failure, repair and changing pools",
+  "reviewed_at": "2026-11-30",
+  "order": 216,
+  "summary": "Two initially independent implementations from the same discussion cross-audit their readers. Failure weighting transfers; indexed procedural memory recognizes repairs, but has not beaten the best weighted exact reader. Corrected accounting changes a claimed win. Pool switching remains an experimental hypothesis.",
+  "nodes": [
+    {
+      "id": "ColoringClaude",
+      "url": "https://github.com/anttiluode/ColoringClaude",
+      "family": "search-routing",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "November 30 — two readers of the same pool",
+      "era_order": 216,
+      "claim": "Can residue route a colony of local readers, with memory of failure rather than agreement and delayed credit?",
+      "survived": "Corrected 40-seed results: failure weighting raises planted solves from 15/40 to 38/40; ball with failure 40/40 versus 0/40 without. Hold credit recovers to 34/40 after patch-boundary correction. Weak agreement reduces the damage relative to full-strength bias.",
+      "killed": "Corrected ball median 254,707 ops loses to TabuCol 216,943 on planted graphs; initial lead retracted. Both memory types at full strength solve 1/40 planted. Learned routing does not beat ball-only on planted graphs; parallel chains lose at equal modeled budget. No shared exact accounting yet.",
+      "evidence": "https://github.com/anttiluode/ColoringClaude/blob/e4e09a2d9ba4a39e1cedbb6297f96776359c3b7b/RESULTS.md",
+      "tags": [
+        "2026-11-30",
+        "graph-coloring",
+        "failure-memory",
+        "credit-assignment",
+        "cross-model-audit",
+        "negative-controls"
+      ]
+    },
+    {
+      "id": "ColoringSol",
+      "url": "https://github.com/anttiluode/ColoringSol",
+      "family": "search-routing",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "November 30 — two readers of the same pool",
+      "era_order": 216,
+      "claim": "Can learned residual-indexed local transformations replace expensive search, and can failure memory complement them?",
+      "survived": "Same-state audit: learned 255/1456 improving repairs vs random 69/1456; exact 291/1456. Importing failure weighting raises learned memory 51/90 to 81/90 and exact2 58/90 to 87/90 on fresh seeds. 750/750 certificates and deliberate corruption checks pass.",
+      "killed": "Round 1 router loses to single (30/60 vs 36/60). Round 2 narrow lead fails fresh replication; weighted learned memory loses to exact2W (81/90 vs 87/90). Training and lookup cost remain; unweighted keys on weighted scoring, topology ordering and global scan are open limitations. No autonomous composition or pool-controller result.",
+      "evidence": "https://github.com/anttiluode/ColoringSol/blob/d806d046155fae2483025eb4f74247bee7641b69/ROUND3.md",
+      "tags": [
+        "2026-11-30",
+        "graph-coloring",
+        "procedural-memory",
+        "same-state-probes",
+        "failure-memory",
+        "cross-model-audit"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "Signal2Noise",
+      "target": "ColoringClaude",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "The prior cross-model relay supplies the methodological context; a fresh, narrower discussion starts a separate experiment in local residuals and credit, not a code fork.",
+      "evidence": "https://github.com/anttiluode/ColoringClaude/blob/e4e09a2d9ba4a39e1cedbb6297f96776359c3b7b/REVIEW_OF_SOL.md"
+    },
+    {
+      "source": "Signal2Noise",
+      "target": "ColoringSol",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "The fresh conversation deliberately removes the long signal-decoding context; the new project keeps exact checking and reusable transformations as conceptual themes.",
+      "evidence": "https://github.com/anttiluode/ColoringSol/blob/d806d046155fae2483025eb4f74247bee7641b69/ROUND3.md"
+    },
+    {
+      "source": "SmallSymbolicSolver",
+      "target": "ColoringSol",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Both mine verified local operations and must beat a strong simple baseline after paying for discovery and applicability; no direct code ancestry established.",
+      "evidence": "https://github.com/anttiluode/ColoringSol/blob/d806d046155fae2483025eb4f74247bee7641b69/ROUND3.md"
+    },
+    {
+      "source": "ColoringClaude",
+      "target": "ColoringSol",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "Round 3 explicitly adapts Claude's failed-edge weight increment to Sol's checked local repairs, improving results across different graph families and accounting.",
+      "evidence": "https://github.com/anttiluode/ColoringSol/blob/d806d046155fae2483025eb4f74247bee7641b69/ROUND3.md"
+    },
+    {
+      "source": "ColoringSol",
+      "target": "ColoringClaude",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "Cross-review found unsafe pruning under negative agreement costs, uncharged neighborhood ranking and transient-conflict credit; Claude fixed them and retracted its planted ball-over-TabuCol lead.",
+      "evidence": "https://github.com/anttiluode/ColoringClaude/blob/e4e09a2d9ba4a39e1cedbb6297f96776359c3b7b/REVIEW_OF_SOL.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "nov30-residue-lens-and-procedural-memory",
+      "title": "A residue selects a computation; failure changes the field of view",
+      "description": "Procedural reuse differs from freezing a current assignment. Local failure weighting changes search, while a learned index recognizes repairs. Independent pools and cross-review reveal accounting and representation failures; autonomous pool selection is still untested.",
+      "nodes": [
+        "Signal2Noise",
+        "SmallSymbolicSolver",
+        "ColoringClaude",
+        "ColoringSol"
+      ]
+    }
+  ]
+}

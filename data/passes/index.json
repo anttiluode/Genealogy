@@ -682,5 +682,9 @@
   {
     "path": "november-29-signal-to-noise.json",
     "enabled": true
+  },
+  {
+    "path": "november-30-coloring-pools.json",
+    "enabled": true
   }
 ]

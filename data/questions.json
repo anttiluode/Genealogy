@@ -2534,5 +2534,47 @@
         }
       ]
     }
+  },
+  {
+    "id": "nov30-coloring-reader-lens",
+    "title": "Does learned procedural memory or adaptive lens construction beat a strong failure-weighted solver?",
+    "state": "open",
+    "motifs": [
+      "nov30-residue-lens-and-procedural-memory"
+    ],
+    "evidence": [
+      "nov30-coloring-claude-failure",
+      "nov30-coloring-claude-correction",
+      "nov30-coloring-sol-same-state",
+      "nov30-coloring-sol-complementarity"
+    ],
+    "competing_explanations": [
+      "Learned repairs recognize genuinely reusable transformations and can amortize search.",
+      "Failure weighting and efficient local bookkeeping account for most gains; learning overhead outweighs recognition.",
+      "Changing the active field of view can help, but fixed neighborhoods or simple escalation may suffice."
+    ],
+    "known": [
+      "The two repos independently found weak learned routing and costly redundant parallelism.",
+      "Weighted exact2 beats weighted memory 87/90 to 81/90; same-state indexing is informative.",
+      "Corrected Claude ball loses to TabuCol on planted graphs."
+    ],
+    "missing_discriminator": "A common graph suite, incremental residue counter, atomic modeled work cap, canonical weight-aware representation and charged discovery, with independent held-out comparison.",
+    "candidate_experiment": {
+      "design": "Preserve both implementations; compare exact2W, corrected ball and TabuCol with learned repairs and adaptive lens selection on identical fresh graphs and common accounting. For LLM context pooling separately compare fixed, random and autonomous pool switching against repeated fresh sampling at matched inference cost.",
+      "cost": "CPU graph suite first; charge training, lookup, selection and verification separately. LLM extension requires explicit token/compute budget.",
+      "outcomes": [
+        {
+          "if": "Learned or adaptive reader improves solve count or matched-quality work after discovery costs",
+          "then": "Evidence that representation selection or procedural reuse buys more than local weighting alone."
+        },
+        {
+          "if": "Fixed weighted readers remain best",
+          "then": "Recognition can be real without earning its runtime cost; retain the simpler solver."
+        }
+      ]
+    },
+    "notes": [
+      "Pool switching, soma and J-lens connections are conceptual hypotheses, not established biological equivalence or P=NP evidence."
+    ]
   }
 ]

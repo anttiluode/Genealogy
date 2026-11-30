@@ -17379,5 +17379,198 @@
       "Does not establish a general circuit equivalence complexity bound."
     ],
     "source": "https://github.com/anttiluode/PeeOnYhtaKuinAnPee/blob/9ec38e417ec29e76adb3519b747bf0a2e267cba8/ROUND2.md"
+  },
+  {
+    "id": "nov30-coloring-claude-failure",
+    "node": "ColoringClaude",
+    "claim": "Failure weighting improves the corrected planted coloring experiment; agreement stickiness harms this implementation.",
+    "design": "Corrected 40-seed per-cell suite; compare none, failure, agreement and both; vary agreement strength.",
+    "result": "supports",
+    "sample": {
+      "unit": "planted graph per policy",
+      "count": 40
+    },
+    "metrics": [
+      {
+        "name": "none solves",
+        "value": 15
+      },
+      {
+        "name": "failure solves",
+        "value": 38
+      },
+      {
+        "name": "agreement solves beta 1",
+        "value": 0
+      },
+      {
+        "name": "both solves beta 1",
+        "value": 1
+      },
+      {
+        "name": "both solves beta .01",
+        "value": 34
+      }
+    ],
+    "controls": [
+      "No memory",
+      "Agreement only",
+      "Both",
+      "Strength sweep"
+    ],
+    "held_out": false,
+    "external_data": false,
+    "limitations": [
+      "Synthetic graphs and modeled operations; does not establish a universal harm from agreement.",
+      "Corrected results are author-run; no unified cap or wall-clock comparison."
+    ],
+    "source": "https://github.com/anttiluode/ColoringClaude/blob/e4e09a2d9ba4a39e1cedbb6297f96776359c3b7b/RESULTS.md",
+    "motifs": [
+      "nov30-residue-lens-and-procedural-memory"
+    ]
+  },
+  {
+    "id": "nov30-coloring-claude-correction",
+    "node": "ColoringClaude",
+    "claim": "Correcting accounting and local update defects changes the apparent advantage of ball search and hold credit.",
+    "design": "Correct branch-and-bound row offsets, neighborhood ranking cost and patch-level recurrence; rerun 40 seeds per cell.",
+    "result": "mixed",
+    "sample": {
+      "unit": "planted graph per policy",
+      "count": 40
+    },
+    "metrics": [
+      {
+        "name": "corrected ball median ops",
+        "value": 254707
+      },
+      {
+        "name": "TabuCol median ops",
+        "value": 216943
+      },
+      {
+        "name": "corrected hold solves",
+        "value": 34
+      },
+      {
+        "name": "ball without failure solves",
+        "value": 0
+      },
+      {
+        "name": "ball with failure solves",
+        "value": 40
+      }
+    ],
+    "controls": [
+      "TabuCol",
+      "Ball without failure",
+      "Local credit",
+      "Splash credit"
+    ],
+    "held_out": false,
+    "external_data": false,
+    "limitations": [
+      "Same seed suite; corrections bundled, not individually ablated.",
+      "Modeled accounting; no direct comparison to Sol under one atomic cap."
+    ],
+    "source": "https://github.com/anttiluode/ColoringClaude/blob/e4e09a2d9ba4a39e1cedbb6297f96776359c3b7b/REVIEW_OF_SOL.md",
+    "motifs": [
+      "nov30-residue-lens-and-procedural-memory"
+    ]
+  },
+  {
+    "id": "nov30-coloring-sol-same-state",
+    "node": "ColoringSol",
+    "claim": "Residual-indexed repair memory proposes improving moves more often than randomly indexed memory on identical held-out states.",
+    "design": "Freeze Round 2 library; sample stalled single-reader states, probe learned and random library action on same patch and enumerate exact optimum without altering trajectory.",
+    "result": "supports",
+    "sample": {
+      "unit": "sampled stalled state",
+      "count": 1456
+    },
+    "metrics": [
+      {
+        "name": "learned improvements",
+        "value": 255
+      },
+      {
+        "name": "random improvements",
+        "value": 69
+      },
+      {
+        "name": "exact improvement opportunities",
+        "value": 291
+      }
+    ],
+    "controls": [
+      "Same-state wrong-key",
+      "Exact enumeration",
+      "Separate probe RNG"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Correlated states within trajectories; local improvements are not complete solves.",
+      "Audit on unweighted states; no guarantee under weighted objective."
+    ],
+    "source": "https://github.com/anttiluode/ColoringSol/blob/d806d046155fae2483025eb4f74247bee7641b69/ROUND3.md",
+    "motifs": [
+      "nov30-residue-lens-and-procedural-memory"
+    ]
+  },
+  {
+    "id": "nov30-coloring-sol-complementarity",
+    "node": "ColoringSol",
+    "claim": "Failure weighting transfers but learned repair memory fails to beat weighted exact two-vertex repair.",
+    "design": "Fresh 90-graph factorial holdout, 60k modeled work cap, unchanged repair library.",
+    "result": "mixed",
+    "sample": {
+      "unit": "graph per policy",
+      "count": 90
+    },
+    "metrics": [
+      {
+        "name": "unweighted memory solves",
+        "value": 51
+      },
+      {
+        "name": "weighted memory solves",
+        "value": 81
+      },
+      {
+        "name": "unweighted exact2 solves",
+        "value": 58
+      },
+      {
+        "name": "weighted exact2 solves",
+        "value": 87
+      },
+      {
+        "name": "weighted wrong-key solves",
+        "value": 64
+      },
+      {
+        "name": "verified certificates",
+        "value": 750
+      }
+    ],
+    "controls": [
+      "Unweighted policies",
+      "Weighted exact2",
+      "Weighted wrong-key",
+      "K4 impossible controls",
+      "Corrupted certificates"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Different cost accounting from Claude; dense weights and global scan overhead.",
+      "Frozen unweighted keys score weighted repairs; no training amortization or robust solve advantage.",
+      "Two deterministic reruns match; saved large JSON unavailable for direct connector comparison."
+    ],
+    "source": "https://github.com/anttiluode/ColoringSol/blob/d806d046155fae2483025eb4f74247bee7641b69/ROUND3.md",
+    "motifs": [
+      "nov30-residue-lens-and-procedural-memory"
+    ]
   }
 ]

@@ -4,6 +4,15 @@ Evidence-backed archaeology of Antti Luode's research repositories.
 
 The central premise is that hundreds of repositories are not hundreds of independent ideas. The project separates raw repository inventory from curated scientific interpretation, then records explicit inheritance, corrections, rediscoveries, convergences, extracted mechanisms, empirical evidence, and the scientific questions that remain unresolved.
 
+## 30 November 2026 — Coloring: two pools, two readers, one cross-review
+
+Two new repositories bring the recorded census from 710 to 712. [Wall chapter](https://anttiluode.github.io/Genealogy/#nov30-coloring-pools) · [Curated pass](data/passes/november-30-coloring-pools.json).
+
+- **[ColoringClaude](https://github.com/anttiluode/ColoringClaude)** — corrected failure memory raises planted solves 15/40 → 38/40; exact ball with failure 40/40 versus 0/40 without. After accounting and credit corrections, ball's planted median 254,707 ops loses to TabuCol 216,943; hold credit recovers to 34/40. Full-strength agreement plus failure solves 1/40; reducing agreement strength to .01 yields 34/40. [Corrected results](https://github.com/anttiluode/ColoringClaude/blob/e4e09a2d9ba4a39e1cedbb6297f96776359c3b7b/RESULTS.md) · [Cross-review](https://github.com/anttiluode/ColoringClaude/blob/e4e09a2d9ba4a39e1cedbb6297f96776359c3b7b/REVIEW_OF_SOL.md).
+- **[ColoringSol](https://github.com/anttiluode/ColoringSol)** — learned repair memory finds 255/1,456 improving same-state proposals vs random 69 and exact 291. Importing failure weights raises memory 51/90 → 81/90 and exact2 58/90 → 87/90. The learned hybrid loses its primary gate; Round 2's narrow unweighted lead fails fresh replication. [Round 3](https://github.com/anttiluode/ColoringSol/blob/d806d046155fae2483025eb4f74247bee7641b69/ROUND3.md).
+
+**Lineage:** two initially blind forks of one conversation, not code forks of Signal2Noise. The reciprocal audit fixes real defects and transfers breakout-style failure weighting; procedural memory and agreement stickiness are different objects. Both found that routing and redundant parallelism failed to earn their cost. Next: shared benchmark, canonical keys, weighted representation and incremental residue accounting. The idea of a frozen AI autonomously changing its active pool is a research question, not an achieved result.
+
 ## 29 November 2026 — Signal2Noise: learn, regenerate, compute, teach
 
 One new repository brings the recorded census from 709 to 710. [Wall chapter](https://anttiluode.github.io/Genealogy/#nov29-signal-to-noise) · [Curated pass](data/passes/november-29-signal-to-noise.json) · [Source ledger](https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/LEDGER.md).
