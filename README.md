@@ -21,6 +21,8 @@ Two new repositories bring the recorded census from 707 to 709. SmallSymbolicSol
 
 The projects meet on the same board and cross-check their interpreters. The identification bound concerns whole transformations observed at their endpoints. Evaluating a known circuit on one input and deciding equality from two circuit descriptions are different computational tasks.
 
+Claude's final [day write-up](https://github.com/anttiluode/PeeOnYhtaKuinAnPee/blob/9ec38e417ec29e76adb3519b747bf0a2e267cba8/WRITEUP.md) also corrects the observation encoding: on the two-switch A2 board, the direct output bits require subsequences of length three, while a one-hot endpoint indicator requires length five. Both encode the same configuration. Finite subsequence closure, affine/tracker normalization and unrestricted feedback are distinct reader regimes; the black-box bound is not a general circuit-equivalence lower bound.
+
 ## 28 November 2026 — learning from handoffs and earning interventions
 
 [**November 28 wall chapter**](https://anttiluode.github.io/Genealogy/#nov28-learning-handoffs) · [Curated pass](data/passes/november-28-learning-from-handoffs.json).

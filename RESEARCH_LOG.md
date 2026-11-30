@@ -733,3 +733,8 @@ Review: [phi master vector and consequences](docs/reviews/2026-10-10-phi-master-
 ## 2026-11-29 — Signal2Noise
 
 Added reviewed node, four conceptual lineage edges, three evidence records, wall chapter and regression guard. See [review](docs/reviews/2026-11-29-signal2noise.md). Original edge-noise claims marked corrected; latest sequential pilot result remains author-run.
+
+
+## 2026-11-30 — November 29 completeness check
+
+All three research repos represented. Added the companion's final 29 November write-up and Round 2 output-encoding correction, pinned to 9ec38e4; distinct from the existing endpoint identification results. No new repository node.

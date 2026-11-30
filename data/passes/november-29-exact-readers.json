@@ -3,7 +3,7 @@
   "title": "November 29 — Which observations identify a program?",
   "reviewed_at": "2026-11-29",
   "order": 214,
-  "summary": "Two companions test the cost of learning a representation, verifying its assumptions and identifying a reversible transformation.",
+  "summary": "Two companions test the cost of learning a representation, verifying its assumptions and identifying a reversible transformation. The companion's final correction confirms that the observation encoding changes the required subsequence order even when both encodings carry the same information.",
   "nodes": [
     {
       "id": "PeeOnYhtaKuinAnPee",
@@ -13,9 +13,9 @@
       "usefulness": "scientific",
       "confidence": "high",
       "claim": "Can local rewrite collisions teach a reader to compare programs?",
-      "survived": "Recovered token trackers plus parity and decided 320/320 held-out swap pairs. On five-switch board C the action contains all even permutations of 64 configurations, requiring 62 black-box observations for exact identification.",
-      "killed": "The counter and tracker grammars and later affine/polynomial form were supplied. The probe bound concerns a promised black-box family at tested widths. Equality of succinct circuits is a separate question.",
-      "evidence": "https://github.com/anttiluode/PeeOnYhtaKuinAnPee/blob/b420b5abc856681b66ec408967ce393c08f853d0/ROUND3.md",
+      "survived": "Recovered token trackers plus parity and decided 320/320 held-out swap pairs. On five-switch board C the action contains all even permutations of 64 configurations, requiring 62 black-box observations for exact identification. The final write-up distinguishes three reader regimes (finite subsequence expansion, affine/tracker normalization, and lamp-feedback black-box identification); on A2 the direct output bits require subsequences of length 3, while one-hot endpoint indicators require length 5.",
+      "killed": "The counter and tracker grammars and later affine/polynomial form were supplied. The probe bound concerns a promised black-box family at tested widths. Equality of succinct circuits is a separate question. The black-box counting bound is not a bound for all succinct circuit descriptions or for simulating a known program.",
+      "evidence": "https://github.com/anttiluode/PeeOnYhtaKuinAnPee/blob/9ec38e417ec29e76adb3519b747bf0a2e267cba8/WRITEUP.md",
       "tags": [
         "2026-11-29",
         "wire-swaps",

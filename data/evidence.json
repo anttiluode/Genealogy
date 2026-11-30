@@ -17334,5 +17334,50 @@
       "High-noise BER worse than told decode-all; one additional erasure."
     ],
     "source": "https://github.com/anttiluode/Signal2Noise/blob/c7ddd1fe3b4357cf837666422915083dd94bd22a/turns/016-chat.md"
+  },
+  {
+    "id": "nov29-output-encoding-cost",
+    "node": "PeeOnYhtaKuinAnPee",
+    "claim": "The required finite subsequence expansion depends on the output encoding, even for informationally equivalent outputs.",
+    "design": "Compute the spans of products of button differences over F2 and test when they vanish under bitwise or one-hot endpoint observation on the supplied small boards.",
+    "result": "supports",
+    "motifs": [
+      "nov29-exact-observation"
+    ],
+    "sample": {
+      "unit": "board with both encodings checked",
+      "count": 4
+    },
+    "metrics": [
+      {
+        "name": "A2 direct bit expansion length",
+        "value": 3
+      },
+      {
+        "name": "A2 one-hot expansion length",
+        "value": 5
+      },
+      {
+        "name": "A4 direct bit expansion length",
+        "value": 4
+      },
+      {
+        "name": "A4 one-hot expansion length",
+        "value": 7
+      }
+    ],
+    "controls": [
+      "Lamp-only observation",
+      "All output bits",
+      "One-hot endpoint observation",
+      "Boards with nonvanishing spans"
+    ],
+    "held_out": false,
+    "external_data": false,
+    "limitations": [
+      "Exact span calculation on small supplied boards; direct bit lengths not computed for all feedback boards.",
+      "Does not establish a general circuit equivalence complexity bound."
+    ],
+    "source": "https://github.com/anttiluode/PeeOnYhtaKuinAnPee/blob/9ec38e417ec29e76adb3519b747bf0a2e267cba8/ROUND2.md"
   }
 ]
