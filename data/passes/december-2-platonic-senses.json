@@ -1,0 +1,131 @@
+{
+  "id": "december-2-platonic-senses",
+  "title": "December 2 — Platonic geometry, binding and the artificial ear",
+  "reviewed_at": "2026-12-02",
+  "order": 217,
+  "summary": "Three repositories (26 user-reported commits) turn a shared-geometry preprint into image steering, grain/context controls and real audio-to-language activation transfer. Shared coarse geometry is strong; fine discrimination is preliminary; flexible workspace use remains open.",
+  "nodes": [
+    {
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 2 — cross-modal geometry and workspace",
+      "era_order": 217,
+      "id": "PlatonicDreamProjector",
+      "url": "https://github.com/anttiluode/PlatonicDreamProjector",
+      "family": "transformer-interpretability",
+      "claim": "Can a walk through Qwen's J-space be rendered by an independently trained image generator, while preserving separately addressed entities?",
+      "survived": "Qwen3-1.7B to SDXL: 93–100% held-out top-1 retrieval across five conditioning blocks on 58 words (chance 1.7%, shuffled 0–2%). Ridge improves cosine to 0.41–0.61. Fixed-seed films reveal changing identities, continuous attributes and prototype collapse; horse-to-cow works in a local slot.",
+      "killed": "Direction fatigue has no clear advantage over matched word-fatigue/temperature. A centroid is not a herd; shared-summary edits leak and slot-only edits can add an entity instead of replacing it. Scene observations use one seed and fitted words; retrieval is not image-recognition accuracy.",
+      "evidence": "https://github.com/anttiluode/PlatonicDreamProjector/blob/f314721cafba6a0cc4b12c69e470ce37bf5b9682/WRITEUP.md",
+      "tags": [
+        "2026-12-02",
+        "J-lens",
+        "cross-modal-steering",
+        "binding",
+        "semantic-geometry"
+      ]
+    },
+    {
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 2 — cross-modal geometry and workspace",
+      "era_order": 217,
+      "id": "MustDoCombos",
+      "url": "https://github.com/anttiluode/MustDoCombos",
+      "family": "transformer-interpretability",
+      "claim": "Which semantic grain, binding capacity, context and post-training footprint survive cross-model translation?",
+      "survived": "Kind cosines 0.94–0.97 versus residues 0.18–0.33; residue retains within-sibling retrieval 45–78% versus 5% chance. Grain filter changes coffee beans into a cup on one seed. Context kind share 0.27 vs cross-kind replacement 0.29, sibling 0.18 and random 0.05; word identity 84–92% vs neutral 98%. Base/post-trained identity cosine 0.986.",
+      "killed": "Four-seed visual counts: native prompts around four separate objects, translated slots around two, centroid one; CLIP recall rewards hybrids. No population-level capacity law. Post-training footprint is not coarser than word geometry (0.109 vs 0.142); fitted low-rank map cosine 0.33 loses to identity. Kind alignment uses category centroids from known groups, not entirely held-out categories.",
+      "evidence": "https://github.com/anttiluode/MustDoCombos/blob/ddfac9d15e683e32524211444d15b2222e556a65/README.md",
+      "tags": [
+        "2026-12-02",
+        "grain",
+        "context",
+        "binding",
+        "post-training",
+        "negative-controls"
+      ]
+    },
+    {
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 2 — cross-modal geometry and workspace",
+      "era_order": 217,
+      "id": "PlatonicSense",
+      "url": "https://github.com/anttiluode/PlatonicSense",
+      "family": "perception",
+      "claim": "Can frozen auditory, visual and linguistic models communicate via aligned semantic geometry, including real sensory activations without classifier decisions at inference?",
+      "survived": "56 shared concepts: map-free Gram correlations L/V 0.566, L/A 0.532, V/A 0.559 vs shuffled 99th percentiles ~0.06; V/A held-out retrieval 39/56. Audio state-J and state-fit median corrected token ranks 1695 and 559.5 vs shuffled 6676 and 6727 (184 clips). Native activation oracle ranks first by logit gain on 93–100%; AST12→Q8 improves corrected rank to 911 on 276 clips. Shared-map hard pair AUCs 0.76–0.85 are preliminary.",
+      "killed": "No reliable open-ended recognition; repeated prose and class-calibrated low-rank bridge limit transfer. Mean-control ties caused false perfect ranks, corrected in later code. Sound mixtures sharpen less than native text; no demonstrated ignition or flexible sensory reasoning. Pair tests only six clips/class with one shuffle; stronger workspace run pending at this snapshot.",
+      "evidence": "https://github.com/anttiluode/PlatonicSense/blob/50cddd268241653b473447e8e83a8f677fdcbfd8/results/layers.json",
+      "tags": [
+        "2026-12-02",
+        "audio-language",
+        "J-lens",
+        "activation-patching",
+        "temporal-integration",
+        "workspace",
+        "held-out-concepts"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "PlatonicDreamProjector",
+      "target": "MustDoCombos",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "Explicit reuse of the projector's saved J-space and SDXL maps to test grain, slots and context.",
+      "evidence": "https://github.com/anttiluode/MustDoCombos/blob/ddfac9d15e683e32524211444d15b2222e556a65/README.md"
+    },
+    {
+      "source": "PlatonicDreamProjector",
+      "target": "PlatonicSense",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "PlatonicSense imports projector J-lens machinery and reuses the saved Qwen J.",
+      "evidence": "https://github.com/anttiluode/PlatonicSense/blob/50cddd268241653b473447e8e83a8f677fdcbfd8/README.md"
+    },
+    {
+      "source": "MustDoCombos",
+      "target": "PlatonicSense",
+      "type": "converges",
+      "confidence": "high",
+      "why": "The documented grain/slots/context results motivate the extension to auditory and visual classifiers; no direct code fork asserted.",
+      "evidence": "https://github.com/anttiluode/PlatonicSense/blob/50cddd268241653b473447e8e83a8f677fdcbfd8/README.md"
+    },
+    {
+      "source": "RakeisuusClaude",
+      "target": "MustDoCombos",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Sibling/category versus residue experiments motivate the grain filter; no direct source-file inheritance asserted.",
+      "evidence": "https://github.com/anttiluode/MustDoCombos/blob/ddfac9d15e683e32524211444d15b2222e556a65/README.md"
+    },
+    {
+      "source": "SyntheticQualia",
+      "target": "PlatonicSense",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "The README explicitly names the cross-sensory binding question as lineage; the new experiments test real pretrained networks rather than establishing phenomenology.",
+      "evidence": "https://github.com/anttiluode/PlatonicSense/blob/50cddd268241653b473447e8e83a8f677fdcbfd8/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec02-semantic-bus-and-context",
+      "title": "A shared semantic bus does not guarantee binding",
+      "description": "Independent classifiers and language models share part of their concept geometry. Coarse kinds align more readily; low-rank calibration, local versus shared conditioning, temporal pooling and recipient workspace computations constrain the surviving distinctions. A shared context with addressed entities is a hypothesis, not a demonstrated architecture.",
+      "nodes": [
+        "PlatonicDreamProjector",
+        "MustDoCombos",
+        "PlatonicSense",
+        "RakeisuusClaude",
+        "SyntheticQualia"
+      ]
+    }
+  ]
+}

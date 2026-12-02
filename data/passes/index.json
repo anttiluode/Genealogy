@@ -686,5 +686,9 @@
   {
     "path": "november-30-coloring-pools.json",
     "enabled": true
+  },
+  {
+    "path": "december-2-platonic-senses.json",
+    "enabled": true
   }
 ]
