@@ -1,0 +1,120 @@
+{
+  "id": "december-3-4-language-brain",
+  "title": "December 3–4 — From sensory workspace to languages to EEG",
+  "reviewed_at": "2026-12-04",
+  "order": 218,
+  "summary": "December 3 PlatonicSense stages 10–15 separate properties from names and expose temporal and pretraining limits. December 4 corrects the Rosetta detour, achieves held-out causal cross-language transfer, and records a negative first EEG crossing. No GW, no biological J-space claim.",
+  "nodes": [
+    {
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 3–4 — cross-language computation and biological signals",
+      "era_order": 218,
+      "id": "AutomatedRosettaStone",
+      "url": "https://github.com/anttiluode/AutomatedRosettaStone",
+      "family": "transformer-interpretability",
+      "claim": "Can separately trained English and Finnish predictors transfer held-out answer directions rather than just word co-occurrences?",
+      "survived": "Corrected tiny Bible-model run: +0.080 nats transferred steering vs +0.009 shuffled (39 dictionaries), +0.022 wrong-concept, and −0.012 before training.",
+      "killed": "Initial co-occurrence/SVD substituted a different experiment; classical baseline wins 9/12 vs 3/12 held-out J-vector retrieval. One seed, 64-wide models, parallel translated corpora; DINOv2 anchors not a faithful J-space instrument.",
+      "evidence": "https://github.com/anttiluode/AutomatedRosettaStone/blob/74bc65b75e9a3467afa5beef540479161db54cc1/README.md",
+      "tags": [
+        "2026-12-04",
+        "J-lens",
+        "bilingual",
+        "baseline",
+        "methodological-correction"
+      ]
+    },
+    {
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 3–4 — cross-language computation and biological signals",
+      "era_order": 218,
+      "id": "FinnishEnglishPlatonicAlignment",
+      "url": "https://github.com/anttiluode/FinnishEnglishPlatonicAlignment",
+      "family": "transformer-interpretability",
+      "claim": "Does a fitted rotation transfer causal J-space directions between predominantly English and Finnish pretrained models?",
+      "survived": "5,340 pairs; 4,547 fit, 150 held-out steering. Own-vector top-1 99–100%; CKA 0.376/0.370 vs static 0.175, random blocks 0.133/0.157. Rotation top-1 by log-probability gain EN→FI 46/38%, FI→EN 54/55%, shuffled/random 0%; median rank 1–2. Side effects rho 0.40–0.55.",
+      "killed": "Not zero-anchor decipherment (GW omitted), nor ordinary translation accuracy. One model pair, imperfect language isolation, one seed, two depths; mid-depth K_S anomalously low. Static vs computational geometry distinguished, universal geometry not established.",
+      "evidence": "https://github.com/anttiluode/FinnishEnglishPlatonicAlignment/blob/9f2ff73848252c1555fdb7a5f771a3fca856c17e/runs/default/REPORT.md",
+      "tags": [
+        "2026-12-04",
+        "J-lens",
+        "causal-steering",
+        "cross-language",
+        "held-out-concepts"
+      ]
+    },
+    {
+      "status": "negative",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 3–4 — cross-language computation and biological signals",
+      "era_order": 218,
+      "id": "PlatonicBrain",
+      "url": "https://github.com/anttiluode/PlatonicBrain",
+      "family": "perception",
+      "claim": "Can frozen human EEG encoder representations be mapped into frozen Qwen on unseen concepts and an unseen person?",
+      "survived": "Real-data pipeline ran on THINGS-EEG1; native Qwen activation oracle 100% and own J-direction steering 55% within 20 candidates. The receiving intervention works under its control.",
+      "killed": "First bridge negative: 0–5% ridge retrieval on positive-time concept averages; mapped steering/transplant 5%, chance 5%; no significant positive Gram agreement. Eight repetitions, 60 anchors, fast RSVP, one held-out person and a single-prompt J-lens limit conclusions. EEG-side semantic J-space remains proposed.",
+      "evidence": "https://github.com/anttiluode/PlatonicBrain/blob/05e07668dc44bd361d7545d1c2129219c4b0afa4/runs/analysis.json",
+      "tags": [
+        "2026-12-04",
+        "EEG",
+        "negative-result",
+        "activation-patching",
+        "held-out-person",
+        "semantic-readout"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "PlatonicSense",
+      "target": "AutomatedRosettaStone",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Both extend the same J-space hypothesis from the preceding sensory work to languages; conceptual continuity, not code inheritance.",
+      "evidence": "https://github.com/anttiluode/AutomatedRosettaStone/blob/74bc65b75e9a3467afa5beef540479161db54cc1/README.md"
+    },
+    {
+      "source": "AutomatedRosettaStone",
+      "target": "FinnishEnglishPlatonicAlignment",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "The latter explicitly replaces the counting/tiny-model detour with the paper's pretrained-model J-lens and controls.",
+      "evidence": "https://github.com/anttiluode/FinnishEnglishPlatonicAlignment/blob/9f2ff73848252c1555fdb7a5f771a3fca856c17e/README.md"
+    },
+    {
+      "source": "PlatonicSense",
+      "target": "PlatonicBrain",
+      "type": "converges",
+      "confidence": "high",
+      "why": "PlatonicBrain explicitly extends the frozen sensory bridge to real EEG; the first attempt fails under double holdout.",
+      "evidence": "https://github.com/anttiluode/PlatonicBrain/blob/05e07668dc44bd361d7545d1c2129219c4b0afa4/README.md"
+    },
+    {
+      "source": "FinnishEnglishPlatonicAlignment",
+      "target": "PlatonicBrain",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Validated context-averaged J-lens and bidirectional controls motivate the next EEG semantic readout; proposed reuse, not claimed executed.",
+      "evidence": "https://github.com/anttiluode/FinnishEnglishPlatonicAlignment/blob/9f2ff73848252c1555fdb7a5f771a3fca856c17e/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec04-states-versus-control-directions",
+      "title": "Shared states and shared control directions are different tests",
+      "description": "A successful causal J-space crossing between languages and a failed EEG activation bridge distinguish geometry, semantic readout, and controllability. Sensory kind may survive a name-direction intervention, but this does not establish universal binding or biological equivalence.",
+      "nodes": [
+        "PlatonicSense",
+        "AutomatedRosettaStone",
+        "FinnishEnglishPlatonicAlignment",
+        "PlatonicBrain"
+      ]
+    }
+  ]
+}

@@ -690,5 +690,9 @@
   {
     "path": "december-2-platonic-senses.json",
     "enabled": true
+  },
+  {
+    "path": "december-3-4-language-brain.json",
+    "enabled": true
   }
 ]
