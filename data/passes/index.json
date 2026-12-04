@@ -688,11 +688,19 @@
     "enabled": true
   },
   {
+    "path": "november-30-gating.json",
+    "enabled": true
+  },
+  {
     "path": "december-2-platonic-senses.json",
     "enabled": true
   },
   {
     "path": "december-3-4-language-brain.json",
+    "enabled": true
+  },
+  {
+    "path": "december-4-interacting-workspace.json",
     "enabled": true
   }
 ]

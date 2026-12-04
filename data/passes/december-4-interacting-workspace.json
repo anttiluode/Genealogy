@@ -1,0 +1,113 @@
+{
+  "id": "december-4-interacting-workspace",
+  "title": "December 4 — The workspace as mutually conditioned computation",
+  "reviewed_at": "2026-12-04",
+  "order": 219,
+  "summary": "One new repository: mathematical definition of a recurrent semantic causal process; a synthetic counterexample to scalar sensitivity as binding; four-way interventions on real models and dynamic alignment remain proposed.",
+  "nodes": [
+    {
+      "id": "MathematicalQualiaCanditate",
+      "url": "https://github.com/anttiluode/MathematicalQualiaCanditate",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 4 — distributed interacting workspace",
+      "era_order": 219,
+      "claim": "Can a recurrent semantic causal process be specified by its states, transition/intervention dynamics and context-dependent mutual conditioning?",
+      "survived": "Toy check: structured binding 8/8 vs swapped 4/8 at nearly identical sensitivity (0.302594 vs 0.302262); hidden fatigue changes later readout by 0.1424155 from identical visible state. Six numerical assertions pass.",
+      "killed": "Identity routing hand-coded; two scenes only, no learned binding or matched recurrence advantage. Cut changes baseline and increases response gain. Mixed interventions and cross-model transition/Hessian alignment proposed, not run; no evidence of qualia.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaCanditate/blob/5ab11860ce5bcc0a058da5f1debc7bb08b7da8d1/README.md",
+      "tags": [
+        "2026-12-04",
+        "causal-interaction",
+        "Hessian",
+        "recurrent-workspace",
+        "binding",
+        "hypothesis"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "CombinatoryPlaySol",
+      "target": "MathematicalQualiaCanditate",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Explicit conceptual lineage in the mathematical candidate README; no shared code or unified learned architecture claimed.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaCanditate/blob/5ab11860ce5bcc0a058da5f1debc7bb08b7da8d1/README.md"
+    },
+    {
+      "source": "GatingAsConsciousness",
+      "target": "MathematicalQualiaCanditate",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Explicit conceptual lineage in the mathematical candidate README; no shared code or unified learned architecture claimed.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaCanditate/blob/5ab11860ce5bcc0a058da5f1debc7bb08b7da8d1/README.md"
+    },
+    {
+      "source": "GatingAsConsciousnessClaude",
+      "target": "MathematicalQualiaCanditate",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Explicit conceptual lineage in the mathematical candidate README; no shared code or unified learned architecture claimed.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaCanditate/blob/5ab11860ce5bcc0a058da5f1debc7bb08b7da8d1/README.md"
+    },
+    {
+      "source": "ColoringClaude",
+      "target": "MathematicalQualiaCanditate",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Explicit conceptual lineage in the mathematical candidate README; no shared code or unified learned architecture claimed.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaCanditate/blob/5ab11860ce5bcc0a058da5f1debc7bb08b7da8d1/README.md"
+    },
+    {
+      "source": "MustDoCombos",
+      "target": "MathematicalQualiaCanditate",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Explicit conceptual lineage in the mathematical candidate README; no shared code or unified learned architecture claimed.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaCanditate/blob/5ab11860ce5bcc0a058da5f1debc7bb08b7da8d1/README.md"
+    },
+    {
+      "source": "PlatonicSense",
+      "target": "MathematicalQualiaCanditate",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Explicit conceptual lineage in the mathematical candidate README; no shared code or unified learned architecture claimed.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaCanditate/blob/5ab11860ce5bcc0a058da5f1debc7bb08b7da8d1/README.md"
+    },
+    {
+      "source": "FinnishEnglishPlatonicAlignment",
+      "target": "MathematicalQualiaCanditate",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Explicit conceptual lineage in the mathematical candidate README; no shared code or unified learned architecture claimed.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaCanditate/blob/5ab11860ce5bcc0a058da5f1debc7bb08b7da8d1/README.md"
+    },
+    {
+      "source": "PlatonicBrain",
+      "target": "MathematicalQualiaCanditate",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Explicit conceptual lineage in the mathematical candidate README; no shared code or unified learned architecture claimed.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaCanditate/blob/5ab11860ce5bcc0a058da5f1debc7bb08b7da8d1/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec04-mutual-conditioning",
+      "title": "The workspace may be an organization of interactions",
+      "description": "Semantic directions, transition Jacobians and context-dependent mixed intervention responses are different objects. Binding depends on structure, not merely aggregate sensitivity; recurrent persistence and cross-model dynamic alignment remain untested.",
+      "nodes": [
+        "CombinatoryPlaySol",
+        "GatingAsConsciousness",
+        "GatingAsConsciousnessClaude",
+        "MustDoCombos",
+        "PlatonicSense",
+        "FinnishEnglishPlatonicAlignment",
+        "MathematicalQualiaCanditate"
+      ]
+    }
+  ]
+}

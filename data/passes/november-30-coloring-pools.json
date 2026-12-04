@@ -15,8 +15,8 @@
       "era": "November 30 — two readers of the same pool",
       "era_order": 216,
       "claim": "Can residue route a colony of local readers, with memory of failure rather than agreement and delayed credit?",
-      "survived": "Corrected 40-seed results: failure weighting raises planted solves from 15/40 to 38/40; ball with failure 40/40 versus 0/40 without. Hold credit recovers to 34/40 after patch-boundary correction. Weak agreement reduces the damage relative to full-strength bias.",
-      "killed": "Corrected ball median 254,707 ops loses to TabuCol 216,943 on planted graphs; initial lead retracted. Both memory types at full strength solve 1/40 planted. Learned routing does not beat ball-only on planted graphs; parallel chains lose at equal modeled budget. No shared exact accounting yet.",
+      "survived": "Corrected 40-seed results: failure weighting raises planted solves from 15/40 to 38/40; ball with failure 40/40 versus 0/40 without. Hold credit recovers to 34/40 after patch-boundary correction. Weak agreement reduces the damage relative to full-strength bias. Later E7 fovea with coarse periphery matches free whole-map (40/40, 127k ops); repeated paid full scans 0/40.",
+      "killed": "Corrected ball median 254,707 ops loses to TabuCol 216,943 on planted graphs; initial lead retracted. Both memory types at full strength solve 1/40 planted. Learned routing does not beat ball-only on planted graphs; parallel chains lose at equal modeled budget. No shared exact accounting yet. Window/dwell sweep shows no reliable focus advantage; see https://github.com/anttiluode/ColoringClaude/blob/ba0f2c6420f3b251dd4f8c9d0ef41a7679ade682/README.md",
       "evidence": "https://github.com/anttiluode/ColoringClaude/blob/e4e09a2d9ba4a39e1cedbb6297f96776359c3b7b/RESULTS.md",
       "tags": [
         "2026-11-30",

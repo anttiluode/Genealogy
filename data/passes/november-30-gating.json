@@ -1,0 +1,106 @@
+{
+  "id": "november-30-gating",
+  "title": "November 30 — Access, local pace and lateral doubt",
+  "reviewed_at": "2026-12-04",
+  "order": 216,
+  "summary": "Retrospective curation of the two gating repositories already in the census. Equal readouts can hide different access; local fatigue and lateral doubt matter in synthetic tasks; real-transformer benefit remains unestablished.",
+  "nodes": [
+    {
+      "id": "GatingAsConsciousness",
+      "url": "https://github.com/anttiluode/GatingAsConsciousness",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "November 30 — access and regulation",
+      "era_order": 216,
+      "claim": "Can history-dependent regulation change which information influences the next state?",
+      "survived": "Equal 75% access scores can hide different causal input sensitivities. Reflecting local fatigue reverses wave (+0.676/−0.674 turns). Evidence-controlled gain wins with fresh reports (96.90 vs 94.48%) but loses with slow updates.",
+      "killed": "Fixed Qwen unit fatigue does not improve top-1 repeat/switch accuracy; direct uncertainty sampler matches feedback. No consciousness or learned general controller result.",
+      "evidence": "https://github.com/anttiluode/GatingAsConsciousness/blob/90430cced51458ac0c0dbb664a4a3cdb8b395336/README.md",
+      "tags": [
+        "2026-11-30",
+        "gating",
+        "fatigue",
+        "causal-access",
+        "adaptive-computation"
+      ]
+    },
+    {
+      "id": "GatingAsConsciousnessClaude",
+      "url": "https://github.com/anttiluode/GatingAsConsciousnessClaude",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "November 30 — access and regulation",
+      "era_order": 216,
+      "claim": "Can veto, local pace and lateral doubt steer a recurrent reader?",
+      "survived": "Toy veto 55% vs blind 17%, unease widening 77%. At 12 reads/tick E7 sheet 88.9%; remove lateral doubt −5.32 points, shuffled local pace −0.76, no global arousal −0.22.",
+      "killed": "Adaptive gain does not beat tuned constant in association toy. Qwen list improvement largely one runaway; output penalty bugs. Browser demos not validated cognition or consciousness.",
+      "evidence": "https://github.com/anttiluode/GatingAsConsciousnessClaude/blob/ddd4e5e24cecbb02d9dc9886658928d81ac1ada4/README.md",
+      "tags": [
+        "2026-11-30",
+        "lateral-doubt",
+        "fatigue",
+        "matched-budget",
+        "attention"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "CombinatoryPlaySol",
+      "target": "GatingAsConsciousness",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Continuous workspace and preselection fatigue motivate explicit regulation; not code inheritance.",
+      "evidence": "https://github.com/anttiluode/GatingAsConsciousness/blob/90430cced51458ac0c0dbb664a4a3cdb8b395336/README.md"
+    },
+    {
+      "source": "GatingAsConsciousness",
+      "target": "GatingAsConsciousnessClaude",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Sibling implements the proposed twin test and layer-1 circuit.",
+      "evidence": "https://github.com/anttiluode/GatingAsConsciousnessClaude/blob/ddd4e5e24cecbb02d9dc9886658928d81ac1ada4/README.md"
+    },
+    {
+      "source": "ColoringClaude",
+      "target": "GatingAsConsciousnessClaude",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "The thinker explicitly reuses zoom-by-unease as widening of the candidate pool.",
+      "evidence": "https://github.com/anttiluode/GatingAsConsciousnessClaude/blob/ddd4e5e24cecbb02d9dc9886658928d81ac1ada4/README.md"
+    },
+    {
+      "source": "GatingAsConsciousness",
+      "target": "PlatonicSense",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Hidden causal access versus visible representations motivates interventions; no gate added to sensory bridge.",
+      "evidence": "https://github.com/anttiluode/GatingAsConsciousness/blob/90430cced51458ac0c0dbb664a4a3cdb8b395336/README.md"
+    },
+    {
+      "source": "GatingAsConsciousnessClaude",
+      "target": "PlatonicBrain",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Lateral doubt motivates proposed cross-register tests; EEG interaction not demonstrated.",
+      "evidence": "https://github.com/anttiluode/GatingAsConsciousnessClaude/blob/ddd4e5e24cecbb02d9dc9886658928d81ac1ada4/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "nov30-access-and-lateral-doubt",
+      "title": "Regulation can change access without changing visible content",
+      "description": "The history of local adaptation, availability of fresh evidence and lateral communication influence what becomes causally effective. The results constrain functional regulation, not experience.",
+      "nodes": [
+        "CombinatoryPlaySol",
+        "ColoringClaude",
+        "GatingAsConsciousness",
+        "GatingAsConsciousnessClaude"
+      ]
+    }
+  ]
+}
