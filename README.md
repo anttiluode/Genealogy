@@ -12,6 +12,24 @@ The central premise is that hundreds of repositories are not hundreds of indepen
 
 **Proposed next experiment (not run):** use actual frozen Qwen sensory and memory slots. Four matched interventions give S = F11 − F10 − F01 + F00, measuring whether the effect of one register changes in the presence of the other. Compare semantic readouts and layerwise residual responses against norm-matched shuffled memories/bridges, unrelated contexts and native text controls. Nonzero S alone is expected in nonlinear networks; require task-relevant, directionally predicted interactions on held-out compositions. Then compare ordinary feed-forward depth to repeated hidden-state updates at matched compute, with baseline-preserving feedback replay. A transition Jacobian and its mixed derivatives can be compared across aligned models, but semantic J-lens alignment does not establish dynamic or Hessian alignment. Use matched states, perturbation coordinates, boundaries and clocks; Hessian alignment needs linear maps or explicit coordinate-curvature corrections. Neither this test nor recurrence establishes subjective experience.
 
+**Evening continuation — the Silent Workspace runs on real Qwen.** Astra implemented a browser lab using pretrained 15M TinyStories Llama (synthetic-weight checks passed; real-weight browser inference not verified at this snapshot). Sol implemented frozen Qwen3-1.7B on CUDA instead, retaining all sequence-position hidden states and replaying blocks 8–15 with no emitted tokens. The user ran it on the RTX 3060 with Transformers 4.57.6, using the prompt “What is the relationship between memory and perception?” The native replay parity guard passed sufficiently to proceed. Twenty additional silent updates completed in each of three modes. All predicted “The” throughout, so this is a real-model execution check, not a reasoning result.
+
+| Mode | Relative entry-state drift at step 20 | P(The) at step 20 |
+|---|---:|---:|
+| Causal | 0.013 | 1.000 |
+| Bidirectional band | 0.019 | 0.866 |
+| State-update fatigue | 0.004 | 0.997 |
+
+Bidirectional P(The) fell to 0.829 at step 18 before recovering; overall displacement changed little late in the run. Values are rounded from the author's pasted console log, not independently rerun. The adapter deliberately stabilizes state: X_next = 0.85 × (0.75 X + 0.25 RMS-matched B(X)) + 0.15 X0 in the ungated arms. Thus the plateau is not evidence of an intrinsic attractor. The fatigue arm suppresses local update strength while the anchor remains active; it does not redistribute attention-edge routing. Bidirectional masking permits reciprocal paths inside the selected band, but is out of the model's training regime. The readout is diagnostic, not emitted text; there is no indefinitely autonomous reasoning claim. [Implementation](https://github.com/anttiluode/MathematicalQualiaCanditate/blob/d712e38d22a8a7b54356b98b1cc39019d7d8d453/cuda_workspace/run.py) · [Protocol](https://github.com/anttiluode/MathematicalQualiaCanditate/blob/d712e38d22a8a7b54356b98b1cc39019d7d8d453/cuda_workspace/README.md) · [Browser lab](https://github.com/anttiluode/MathematicalQualiaCanditate).
+
+**Resume point:** run the 16-scenario factorial native-text / independent hidden-state patch experiment with a separate output filename:
+
+```bat
+python3.13 cuda_workspace/run.py --local-files-only --cases 16 --steps 8 --out cuda_workspace/results/functional.json
+```
+
+These are contextualized textual slots, not isolated concepts or acoustic inputs; the signed A/B interaction margin and task success are related, not independent confirmations. Compare matched static controls and anchor strengths including zero; examine absolute and per-position drift and semantic J-lens projections against magnitude and shuffled controls. A proposed attention-edge fatigue rule subtracts history-dependent bias from individual attention logits rather than braking the entire receiving state. Test this separately with matched shuffled histories. Native sensory bridges, cross-model dynamics, learned regulation, matched-cost reasoning gains and subjective experience remain unestablished. No functional-run result was supplied at this checkpoint.
+
 [Wall chapter](https://anttiluode.github.io/Genealogy/#dec04-interacting-workspace) · [Curated pass](data/passes/december-4-interacting-workspace.json).
 
 ## 4 December 2026 — Cross-language J-space and the first biological crossing
