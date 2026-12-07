@@ -702,5 +702,9 @@
   {
     "path": "december-4-interacting-workspace.json",
     "enabled": true
+  },
+  {
+    "path": "december-5-6-jspace-geometry.json",
+    "enabled": true
   }
 ]

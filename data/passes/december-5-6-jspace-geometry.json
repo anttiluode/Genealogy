@@ -1,0 +1,120 @@
+{
+  "id": "december-5-6-jspace-geometry",
+  "title": "December 5–6 — From holonomy to shared word trajectories",
+  "reviewed_at": "2026-12-07",
+  "order": 220,
+  "summary": "Three repositories absent from the previous census; Dec 6 user-reported activity 6+3+1 commits. Narrow mental-noun result does not generalize; shared depth fingerprints do. Dec 7 steering and geometry-aware transport are a distinct follow-up, not evidence for silent recurrence.",
+  "nodes": [
+    {
+      "id": "MathematicalQualiaClaude",
+      "url": "https://github.com/anttiluode/MathematicalQualiaClaude",
+      "family": "transformer-interpretability",
+      "status": "ledger",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 5–6 — J-space depth geometry",
+      "era_order": 220,
+      "claim": "Does nonclosure of three fitted J-lens rotations distinguish kinds of words?",
+      "survived": "Thin-lens mental/concrete noun AUC .67/.85/.65 at 35–60% starting depth, changing to .64/.66/.48 under abstract contexts. P7 fails. Explicit handoff to Claude2; exact lens and holonomy measurement retained.",
+      "killed": "Mental-verb contrast not general; cortical mirror/spiral and fitted-loop dynamics withdrawn. SmolLM2 operation swap null, arithmetic competence limits interpretation. Qwen swap not run here.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaClaude/blob/d80059bb68ad524143d731420ac0553f860bd11e/README.md",
+      "tags": [
+        "2026-12-06",
+        "J-space",
+        "holonomy",
+        "depth",
+        "cross-model-alignment"
+      ]
+    },
+    {
+      "id": "MathematicalQualiaChat",
+      "url": "https://github.com/anttiluode/MathematicalQualiaChat",
+      "family": "transformer-interpretability",
+      "status": "ledger",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 5–6 — J-space depth geometry",
+      "era_order": 220,
+      "claim": "Does a fitted geometric loop predict silent hidden-state dynamics?",
+      "survived": "Frozen Qwen geometry and separately tested recurrent dynamics; companion P6/P7 correction retains context-sensitive noun result.",
+      "killed": "The fitted holonomy did not predict recurrence; identity better describes the damped hidden-state loop. Companion noun data are not an independent replication; no causal operations or cortical mechanism.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaChat/blob/4ccb1e2ab030dee79a60ceafda10721c906561c5/README.md",
+      "tags": [
+        "2026-12-06",
+        "J-space",
+        "holonomy",
+        "depth",
+        "cross-model-alignment"
+      ]
+    },
+    {
+      "id": "MathematicalQualiaClaude2",
+      "url": "https://github.com/anttiluode/MathematicalQualiaClaude2",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 5–6 — J-space depth geometry",
+      "era_order": 220,
+      "claim": "Are the word-side geometry and depth trajectories shared across models, and independent of lens artifacts?",
+      "survived": "Broad lens P11 passes (.621/.778/.674); P15 residual rank correlations .32–.37; physical things drift least and verbs tend to drift more. P17 six cross-model noun-category transfers pass (.35–.46, chance ~.20). P18/19 six directed pairs pass: exact-token change identification 15.7–57.7%, centered change-shape 6.1–34.9%, shuffled order 1.1–2.4%, 2,758 candidates. Position stronger (89.9–96.2%). Post-hoc: residual after predicting steps from current position still identifies 12.5–45.6%.",
+      "killed": "P12 fails 1/3; external WordNet P13 1/3 and P14 0/3 reject mental nouns as special. P16 withdrawn despite literal pass: position alone beats position plus change. No demonstrated executable operation, active trajectory, model-independent dynamics or biological mechanism.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaClaude2/blob/67482d8f7ea136dc33472fa6b49cd5a70efcd7bc/README.md",
+      "tags": [
+        "2026-12-06",
+        "J-space",
+        "holonomy",
+        "depth",
+        "cross-model-alignment"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "MathematicalQualiaClaude",
+      "target": "MathematicalQualiaClaude2",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Explicit December 6 handoff of lens, measurements, failed hypotheses and swap bench into the broad-lens follow-up.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaClaude/blob/d80059bb68ad524143d731420ac0553f860bd11e/README.md"
+    },
+    {
+      "source": "MathematicalQualiaChat",
+      "target": "MathematicalQualiaClaude",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Companion frozen-model geometry and distinct dynamics experiment; Chat cites Claude's quantitative follow-up rather than claiming independent replication.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaChat/blob/4ccb1e2ab030dee79a60ceafda10721c906561c5/README.md"
+    },
+    {
+      "source": "FinnishEnglishPlatonicAlignment",
+      "target": "MathematicalQualiaClaude2",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Earlier causal cross-model J-direction alignment and later depth fingerprints concern shared semantic geometry, not a shared state or dynamic map.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaClaude2/blob/67482d8f7ea136dc33472fa6b49cd5a70efcd7bc/README.md"
+    },
+    {
+      "source": "MathematicalQualiaCanditate",
+      "target": "MathematicalQualiaChat",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Recurrent state experiments and subsequent negative holonomy-to-dynamics result address the same silent-computation question; no direct code inheritance claimed.",
+      "evidence": "https://github.com/anttiluode/MathematicalQualiaChat/blob/4ccb1e2ab030dee79a60ceafda10721c906561c5/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec06-depth-geometry",
+      "title": "Shared semantic geometry does not establish shared computation",
+      "description": "Word directions and anchor-relational fingerprints are static lens summaries. Independently trained models share lexical depth-change signatures; geometric rotation transport may repair causal steering, but activation-state feedback and useful recurrent cooperation remain untested.",
+      "nodes": [
+        "MathematicalQualiaClaude",
+        "MathematicalQualiaChat",
+        "MathematicalQualiaClaude2",
+        "FinnishEnglishPlatonicAlignment",
+        "MathematicalQualiaCanditate"
+      ]
+    }
+  ]
+}
