@@ -2533,7 +2533,7 @@
     "name": "Genealogy",
     "url": "https://github.com/anttiluode/Genealogy",
     "default_branch": "main",
-    "size": 5331,
+    "size": 5583,
     "visibility": "public",
     "description": "My repo genealogy. Sol repo. ",
     "created_at": "2026-09-15T14:42:27Z",
@@ -4007,11 +4007,11 @@
     "name": "MathematicalQualiaClaude2",
     "url": "https://github.com/anttiluode/MathematicalQualiaClaude2",
     "default_branch": "main",
-    "size": 49286,
+    "size": 49589,
     "visibility": "public",
     "description": "Opus 55",
     "created_at": "2026-12-06T07:35:07Z",
-    "updated_at": "2026-12-06T07:40:46Z",
+    "updated_at": "2026-12-07T07:24:01Z",
     "inventory_status": "reviewed"
   },
   {
@@ -7268,6 +7268,17 @@
     "description": "Geometric brain ideas once again fused and updated. Pure Sonnet 5.6 repo. ",
     "created_at": "2026-02-24T06:51:58Z",
     "updated_at": "2026-02-24T06:53:25Z",
+    "inventory_status": "unread"
+  },
+  {
+    "name": "TuftFormer",
+    "url": "https://github.com/anttiluode/TuftFormer",
+    "default_branch": "main",
+    "size": 59,
+    "visibility": "public",
+    "description": "Opus",
+    "created_at": "2026-12-07T08:31:13Z",
+    "updated_at": "2026-12-07T08:36:21Z",
     "inventory_status": "unread"
   },
   {
