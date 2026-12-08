@@ -45,9 +45,9 @@
       "era": "December 7–8 — Token horizons and selective memory",
       "era_order": 221,
       "claim": "Separate the J-lens by output offset and test whether the same word has distinct immediate and delayed steering directions.",
-      "survived": "P34 passes 3/3 with fixed intervening text. The next-token advantage is 1.22–3.17 nats for now, and the 5–16-token advantage is 0.19–0.52 for later. The next-token slice's relative share grows with depth in all three models.",
-      "killed": "P32 fails: shifting the weights of two fixed directions does not explain the rotations. P33's synthetic trajectories retrieve better than real change shape (47.15% vs 16.52%), so retrieval alone does not establish word-specific operations. P35–P38 remained pending at this checkpoint.",
-      "evidence": "https://github.com/anttiluode/OffsetResolvedJspaceLens/blob/5b29f722bbdf4cacc1a80304da2f251fad9fcbe9/README.md",
+      "survived": "P34 passes 3/3 with fixed intervening text. The next-token advantage is 1.22–3.17 nats for now, and the 5–16-token advantage is 0.19–0.52 for later. The next-token slice's relative share grows with depth in all three models. On held-out words, restoring eight selected attention heads per model to their unpushed outputs removed 58%, 70%, and 68% of the delayed lift in Qwen3, SmolLM2, and OLMo-2. Eight random heads from the same layers removed −0.3%, 0.3%, and 3.2%. The selected heads showed greater gain than controls for LATER in both their weights (P39) and their measured value changes during a push (P40a). NOW showed no comparable advantage.",
+      "killed": "P32 fails: shifting the weights of two fixed directions does not explain the rotations. P33's synthetic trajectories retrieve better than real change shape (47.15% vs 16.52%), so retrieval alone does not establish word-specific operations. A single push did not reliably produce the target later in greedy generation (P35b). Whether these heads carry naturally occurring story details remains open (P38).",
+      "evidence": "https://github.com/anttiluode/OffsetResolvedJspaceLens/blob/6727a8c6736f82e41ef7e17c9dbb22317e852e57/paper/main.pdf",
       "tags": ["2026-12-07", "2026-12-08", "J-space", "offsets", "intervention"]
     },
     {
