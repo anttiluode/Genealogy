@@ -2112,6 +2112,17 @@
     "inventory_status": "unread"
   },
   {
+    "name": "FFTformerStudy",
+    "url": "https://github.com/anttiluode/FFTformerStudy",
+    "default_branch": "main",
+    "size": 0,
+    "visibility": "public",
+    "description": "Sol",
+    "created_at": "2026-12-08T04:37:49Z",
+    "updated_at": "2026-12-08T04:46:47Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "field-enhanced-lm",
     "url": "https://github.com/anttiluode/field-enhanced-lm",
     "default_branch": "main",
@@ -2533,7 +2544,7 @@
     "name": "Genealogy",
     "url": "https://github.com/anttiluode/Genealogy",
     "default_branch": "main",
-    "size": 5583,
+    "size": 5633,
     "visibility": "public",
     "description": "My repo genealogy. Sol repo. ",
     "created_at": "2026-09-15T14:42:27Z",
@@ -4007,7 +4018,7 @@
     "name": "MathematicalQualiaClaude2",
     "url": "https://github.com/anttiluode/MathematicalQualiaClaude2",
     "default_branch": "main",
-    "size": 49589,
+    "size": 49608,
     "visibility": "public",
     "description": "Opus 55",
     "created_at": "2026-12-06T07:35:07Z",
@@ -4662,6 +4673,17 @@
     "created_at": "2026-09-10T00:06:27Z",
     "updated_at": "2026-09-10T00:06:50Z",
     "inventory_status": "unread"
+  },
+  {
+    "name": "OffsetResolvedJspaceLens",
+    "url": "https://github.com/anttiluode/OffsetResolvedJspaceLens",
+    "default_branch": "main",
+    "size": 280,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-07T16:04:26Z",
+    "updated_at": "2026-12-07T16:21:51Z",
+    "inventory_status": "reviewed"
   },
   {
     "name": "OnClockfieldQubitsAndQudits",
@@ -5651,6 +5673,17 @@
     "description": "Even more wave based computation. ",
     "created_at": "2026-07-15T10:28:26Z",
     "updated_at": "2026-07-15T11:14:11Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "RotationMemoryInJspaceDrivenByJspaceTurning",
+    "url": "https://github.com/anttiluode/RotationMemoryInJspaceDrivenByJspaceTurning",
+    "default_branch": "main",
+    "size": 7942,
+    "visibility": "public",
+    "description": "Opus 5.5",
+    "created_at": "2026-12-07T13:47:21Z",
+    "updated_at": "2026-12-07T14:00:51Z",
     "inventory_status": "reviewed"
   },
   {
@@ -7279,7 +7312,7 @@
     "description": "Opus",
     "created_at": "2026-12-07T08:31:13Z",
     "updated_at": "2026-12-07T08:36:21Z",
-    "inventory_status": "unread"
+    "inventory_status": "reviewed"
   },
   {
     "name": "TuftSheet",
