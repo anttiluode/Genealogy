@@ -1,0 +1,127 @@
+{
+  "id": "december-7-8-staging",
+  "title": "December 7–8 — When does an earlier detail matter?",
+  "reviewed_at": "2026-12-08",
+  "order": 221,
+  "summary": "Nine reported commits on December 7 and four on December 8, plus FFTformerStudy's repository and pull-request activity. Layer transport passes in all three families. Two memory experiments limit what geometry alone buys. The offset lens separates immediate and delayed influence, and a CPU probe separates elapsed time, interference, and overwrite. SighImageX and WaveFormer are the closest project precedents for the proposed cue-gated Fourier mixer.",
+  "nodes": [
+    {
+      "id": "TuftFormer",
+      "url": "https://github.com/anttiluode/TuftFormer",
+      "family": "transformer-interpretability",
+      "status": "negative",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 7–8 — Token horizons and selective memory",
+      "era_order": 221,
+      "claim": "Does gated same-token late-to-early feedback help over a parameter-matched adapter?",
+      "survived": "The first design exposed a text-preparation and adapter confound. The revised three-model test used detokenised text and a shared ordinary adapter. Its gate opened most at paragraph breaks.",
+      "killed": "P26 and P27 fail 0/3 each. Top-down gives at most about 0.002 nats/token beyond the adapter and extra loops do not help on WikiText. The result is specific to this task and intervention.",
+      "evidence": "https://github.com/anttiluode/TuftFormer/blob/515a5ccad78769646d91fe5e8bc319d1c00fb160/README.md",
+      "tags": ["2026-12-07", "feedback", "adapter-control"]
+    },
+    {
+      "id": "RotationMemoryInJspaceDrivenByJspaceTurning",
+      "url": "https://github.com/anttiluode/RotationMemoryInJspaceDrivenByJspaceTurning",
+      "family": "transformer-interpretability",
+      "status": "negative",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 7–8 — Token horizons and selective memory",
+      "era_order": 221,
+      "claim": "Does a signed-area trace of token-to-token change carry useful information across windows?",
+      "survived": "In Qwen3-1.7B, a drifting position summary closes 3.1% of the 0.536-nats/token window gap beyond the adapter, mostly near the cut. The injection bridge transmits a small context signal.",
+      "killed": "P28–P30 fail. Rotation closes 0.4%, matching wrong planes. The large no-memory adapter gain also occurs in the first window. The trace runs over tokens, whereas the older fingerprints ran over layers.",
+      "evidence": "https://github.com/anttiluode/RotationMemoryInJspaceDrivenByJspaceTurning/blob/3a7858203bec8ea75bfb56af958adf644cac582e/README.md",
+      "tags": ["2026-12-07", "window-cut", "rotation-memory"]
+    },
+    {
+      "id": "OffsetResolvedJspaceLens",
+      "url": "https://github.com/anttiluode/OffsetResolvedJspaceLens",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 7–8 — Token horizons and selective memory",
+      "era_order": 221,
+      "claim": "Separate the J-lens by output offset and test whether the same word has distinct immediate and delayed steering directions.",
+      "survived": "P34 passes 3/3 with fixed intervening text. The next-token advantage is 1.22–3.17 nats for now, and the 5–16-token advantage is 0.19–0.52 for later. The next-token slice's relative share grows with depth in all three models.",
+      "killed": "P32 fails: shifting the weights of two fixed directions does not explain the rotations. P33's synthetic trajectories retrieve better than real change shape (47.15% vs 16.52%), so retrieval alone does not establish word-specific operations. P35–P38 remained pending at this checkpoint.",
+      "evidence": "https://github.com/anttiluode/OffsetResolvedJspaceLens/blob/5b29f722bbdf4cacc1a80304da2f251fad9fcbe9/README.md",
+      "tags": ["2026-12-07", "2026-12-08", "J-space", "offsets", "intervention"]
+    },
+    {
+      "id": "FFTformerStudy",
+      "url": "https://github.com/anttiluode/FFTformerStudy",
+      "family": "transformer",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 7–8 — Token horizons and selective memory",
+      "era_order": 221,
+      "claim": "Compare phase binding, phase delta, and rank-one matrix delta on a CPU cue-retrieval toy with a fixed state budget.",
+      "survived": "With supplied keys and 1,024 real state entries, all arms recall across 200 filler steps. Matrix delta gets 99.0–99.4% on the corrected target after 30 competing writes across two seeds.",
+      "killed": "Full-strength all-pass phase delta overwrites the entire buffer, scoring around chance after unrelated writes. Matrix correction accuracy falls to 19.1–22.7% at 200 competing writes. The probe does not train a Fourier mixer or a write gate.",
+      "evidence": "https://github.com/anttiluode/FFTformerStudy/pull/1",
+      "tags": ["2026-12-08", "phase-binding", "delta-rule", "CPU"]
+    }
+  ],
+  "edges": [
+    {
+      "source": "MathematicalQualiaClaude2",
+      "target": "TuftFormer",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "Later-to-earlier single-word steering directly motivates a separate test of same-token activation feedback.",
+      "evidence": "https://github.com/anttiluode/TuftFormer/blob/515a5ccad78769646d91fe5e8bc319d1c00fb160/README.md#where-this-comes-from"
+    },
+    {
+      "source": "MathematicalQualiaClaude2",
+      "target": "RotationMemoryInJspaceDrivenByJspaceTurning",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "The window-memory experiment uses fitted layer geometry for its return path and proposes a new signed-area trace over tokens.",
+      "evidence": "https://github.com/anttiluode/RotationMemoryInJspaceDrivenByJspaceTurning/blob/3a7858203bec8ea75bfb56af958adf644cac582e/README.md"
+    },
+    {
+      "source": "OffsetResolvedJspaceLens",
+      "target": "MathematicalQualiaClaude2",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "Synthetic shared-schedule trajectories preserve or improve identification despite a poor account of actual layerwise changes. This limits the meaning of P18/P19 without undoing their retrieval measurements.",
+      "evidence": "https://github.com/anttiluode/OffsetResolvedJspaceLens/blob/5b29f722bbdf4cacc1a80304da2f251fad9fcbe9/README.md"
+    },
+    {
+      "source": "OffsetResolvedJspaceLens",
+      "target": "FFTformerStudy",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Delayed influence motivates a synthetic cue-recall test with supplied keys. This link is conceptual and the probe uses no transformer weights.",
+      "evidence": "https://github.com/anttiluode/FFTformerStudy/pull/1"
+    },
+    {
+      "source": "SighImageX",
+      "target": "FFTformerStudy",
+      "type": "converges",
+      "confidence": "high",
+      "why": "An earlier model learned an input-written Fourier EQ for images. The proposed causal temporal filter would test related gating on a moving cue, without established code inheritance.",
+      "evidence": "https://github.com/anttiluode/SighImageX/blob/07967a65d67a51f1a6f75982ebbe51ce2ca6547f/README.md"
+    },
+    {
+      "source": "WaveFormer",
+      "target": "FFTformerStudy",
+      "type": "converges",
+      "confidence": "high",
+      "why": "WaveFormer tested local attention plus persistent recurrent sequence memory. Its leaky control beat phase rotation with recurrence essential under the attention cutoff. FFTformerStudy currently tests a separate fixed-budget memory problem.",
+      "evidence": "https://anttiluode.github.io/Genealogy/#nov18-waveformer"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec08-duration-interference-and-cue",
+      "title": "Elapsed time, competing writes, and cue-triggered use are separate tests",
+      "description": "Delay-resolved sensitivity distinguishes horizons of influence. Supplied-key CPU retrieval distinguishes waiting from interference. Earlier image-written gains and sequence recurrence motivate testing whether a learned temporal filter can use detail when a moving cue makes it relevant.",
+      "nodes": ["SighImageSuper", "SighImageX", "WaveFormer", "OffsetResolvedJspaceLens", "FFTformerStudy"]
+    }
+  ]
+}

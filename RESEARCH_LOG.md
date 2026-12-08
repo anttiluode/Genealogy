@@ -1,5 +1,13 @@
 # Genealogy research log
 
+## 8 December 2026 — Offset-resolved steering and a CPU memory check
+
+OffsetResolvedJspaceLens gives separate causal advantages for the immediate and later token horizons in all three models under fixed intervening text. The synthetic P33 result limits what the earlier depth fingerprints establish. FFTformerStudy tests phase binding and selective overwrite with supplied keys at equal stored state size. Its phase-delta rule erases unrelated bindings, while real matrix delta works at moderate competing-write load and degrades at 200 writes. The learned, cue-gated Fourier sequence mixer is still an experiment to run. [Activity links, numbers, and earlier work](README.md#78-december-2026--when-does-an-earlier-detail-matter).
+
+## 7 December 2026 — Steering transport and memory controls
+
+Geometry-aware steering transport passes P22 and P23 in all three model families. TuftFormer's revised adapter-matched tests fail P26 and P27 on ordinary language modeling. In the Qwen window-cut test, `where` contributes a small gain and rotation fails P28–P30. OffsetResolvedJspaceLens begins the separate token-horizon test. [Wall chapter](https://anttiluode.github.io/Genealogy/#dec07-08-staging).
+
 ## 4 December 2026 — From shared semantic directions to mutually conditioned computation
 
 **[MathematicalQualiaCanditate](https://github.com/anttiluode/MathematicalQualiaCanditate)** adds one new repository to the recorded census. It formalizes a distributed, recurrent conceptual/regulatory state and its intervention-response family, modulo consistently transported register coordinates. The workspace need not be a central observer; its temporary organization could be distributed across interactions. This is a functional hypothesis with a separate, untested philosophical conjecture.

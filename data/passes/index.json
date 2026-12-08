@@ -706,5 +706,9 @@
   {
     "path": "december-5-6-jspace-geometry.json",
     "enabled": true
+  },
+  {
+    "path": "december-7-8-staging.json",
+    "enabled": true
   }
 ]
