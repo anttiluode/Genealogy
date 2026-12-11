@@ -2576,5 +2576,76 @@
     "notes": [
       "Pool switching, soma and J-lens connections are conceptual hypotheses, not established biological equivalence or P=NP evidence."
     ]
+  },
+  {
+    "id": "dec11-gist-circling",
+    "title": "Can stronger frame pull-back plus centered gist fatigue turn wandering into genuine returns?",
+    "state": "open",
+    "motifs": [
+      "dec08-11-frame-alarm-brake"
+    ],
+    "evidence": [
+      "dec11-field-lock-brake",
+      "dec11-gist-brake-round2",
+      "dec09-topic-frame-steering"
+    ],
+    "competing_explanations": [
+      "Feedback plus fatigue produces repeatable return trajectories.",
+      "Notebook context and generic novelty switching explain the apparent dynamics."
+    ],
+    "known": [
+      "Grooves shorten with the centered brake in two seeds.",
+      "Return fraction does not rise; frame push rarely fires."
+    ],
+    "missing_discriminator": "Matched brake/pull-back factorial with blinded return scoring and matched context, including notebook-only controls.",
+    "candidate_experiment": {
+      "design": "Compare brake off/on against weak/strong pull-back on multiple matched seeds, scoring recurrence of centered gists and semantic content.",
+      "cost": "Local Qwen generation; match thought and lookahead budgets.",
+      "outcomes": [
+        {
+          "if": "Return rate and recurrence exceed matched controls",
+          "then": "Support feedback-plus-fatigue circling."
+        },
+        {
+          "if": "Only switching increases",
+          "then": "Novelty suppression is enough to explain the result."
+        }
+      ]
+    }
+  },
+  {
+    "id": "dec11-eeg-fuel-gauge",
+    "title": "Does time-locked UBM encode concepts within a subject before cross-subject J-space transport?",
+    "state": "open",
+    "motifs": [
+      "dec08-11-pooling-content"
+    ],
+    "evidence": [
+      "dec11-ubm-bridge-null",
+      "dec10-slow-field-null"
+    ],
+    "competing_explanations": [
+      "Time pooling and person-specific EEG geometry erase otherwise decodable information.",
+      "The tested representations contain insufficient item-level concept information even after preprocessing."
+    ],
+    "known": [
+      "Current UBM-to-Qwen top-1 is chance; native Qwen oracle succeeds.",
+      "No within-person time-locked UBM decoding control was run."
+    ],
+    "missing_discriminator": "Within-subject decoding with held-out trials and post-stimulus time slices before fitting a cross-person bridge.",
+    "candidate_experiment": {
+      "design": "Compare time-locked UBM tokens and raw EEG with centering, pre-stimulus and permutation controls; then add subject alignment only if within-person signal survives.",
+      "cost": "Reuse existing recordings and cached model; avoid larger checkpoints initially.",
+      "outcomes": [
+        {
+          "if": "Within-person decoding exceeds controls",
+          "then": "Investigate cross-person alignment as a separate bottleneck."
+        },
+        {
+          "if": "Within-person decoding is null",
+          "then": "Stop bridge fitting and diagnose EEG features or data."
+        }
+      ]
+    }
   }
 ]

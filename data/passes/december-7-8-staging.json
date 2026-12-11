@@ -3,7 +3,7 @@
   "title": "December 7–8 — When does an earlier detail matter?",
   "reviewed_at": "2026-12-08",
   "order": 221,
-  "summary": "Nine reported commits on December 7 and four on December 8, plus FFTformerStudy's repository and pull-request activity. Layer transport passes in all three families. Two memory experiments limit what geometry alone buys. The offset lens separates immediate and delayed influence, and a CPU probe separates elapsed time, interference, and overwrite. SighImageX and WaveFormer are the closest project precedents for the proposed cue-gated Fourier mixer.",
+  "summary": "Nine reported commits on December 7 and sixteen on December 8, plus FFTformerStudy's repository and pull-request activity. Layer transport passes in all three families. Two memory experiments limit what geometry alone buys. The offset lens separates immediate and delayed influence, and a CPU probe separates elapsed time, interference, and overwrite. SighImageX and WaveFormer are the closest project precedents for the proposed cue-gated Fourier mixer. The later activity snapshot adds InnerSpeech and Genealogy counts; InnerSpeech is curated in the December 8–11 pass.",
   "nodes": [
     {
       "id": "TuftFormer",
@@ -18,7 +18,11 @@
       "survived": "The first design exposed a text-preparation and adapter confound. The revised three-model test used detokenised text and a shared ordinary adapter. Its gate opened most at paragraph breaks.",
       "killed": "P26 and P27 fail 0/3 each. Top-down gives at most about 0.002 nats/token beyond the adapter and extra loops do not help on WikiText. The result is specific to this task and intervention.",
       "evidence": "https://github.com/anttiluode/TuftFormer/blob/515a5ccad78769646d91fe5e8bc319d1c00fb160/README.md",
-      "tags": ["2026-12-07", "feedback", "adapter-control"]
+      "tags": [
+        "2026-12-07",
+        "feedback",
+        "adapter-control"
+      ]
     },
     {
       "id": "RotationMemoryInJspaceDrivenByJspaceTurning",
@@ -33,7 +37,11 @@
       "survived": "In Qwen3-1.7B, a drifting position summary closes 3.1% of the 0.536-nats/token window gap beyond the adapter, mostly near the cut. The injection bridge transmits a small context signal.",
       "killed": "P28–P30 fail. Rotation closes 0.4%, matching wrong planes. The large no-memory adapter gain also occurs in the first window. The trace runs over tokens, whereas the older fingerprints ran over layers.",
       "evidence": "https://github.com/anttiluode/RotationMemoryInJspaceDrivenByJspaceTurning/blob/3a7858203bec8ea75bfb56af958adf644cac582e/README.md",
-      "tags": ["2026-12-07", "window-cut", "rotation-memory"]
+      "tags": [
+        "2026-12-07",
+        "window-cut",
+        "rotation-memory"
+      ]
     },
     {
       "id": "OffsetResolvedJspaceLens",
@@ -48,7 +56,13 @@
       "survived": "P34 passes 3/3 with fixed intervening text. The next-token advantage is 1.22–3.17 nats for now, and the 5–16-token advantage is 0.19–0.52 for later. The next-token slice's relative share grows with depth in all three models. On held-out words, restoring eight selected attention heads per model to their unpushed outputs removed 58%, 70%, and 68% of the delayed lift in Qwen3, SmolLM2, and OLMo-2. Eight random heads from the same layers removed −0.3%, 0.3%, and 3.2%. The selected heads showed greater gain than controls for LATER in both their weights (P39) and their measured value changes during a push (P40a). NOW showed no comparable advantage.",
       "killed": "P32 fails: shifting the weights of two fixed directions does not explain the rotations. P33's synthetic trajectories retrieve better than real change shape (47.15% vs 16.52%), so retrieval alone does not establish word-specific operations. A single push did not reliably produce the target later in greedy generation (P35b). Whether these heads carry naturally occurring story details remains open (P38).",
       "evidence": "https://github.com/anttiluode/OffsetResolvedJspaceLens/blob/6727a8c6736f82e41ef7e17c9dbb22317e852e57/paper/main.pdf",
-      "tags": ["2026-12-07", "2026-12-08", "J-space", "offsets", "intervention"]
+      "tags": [
+        "2026-12-07",
+        "2026-12-08",
+        "J-space",
+        "offsets",
+        "intervention"
+      ]
     },
     {
       "id": "FFTformerStudy",
@@ -63,7 +77,12 @@
       "survived": "With supplied keys and 1,024 real state entries, all arms recall across 200 filler steps. Matrix delta gets 99.0–99.4% on the corrected target after 30 competing writes across two seeds.",
       "killed": "Full-strength all-pass phase delta overwrites the entire buffer, scoring around chance after unrelated writes. Matrix correction accuracy falls to 19.1–22.7% at 200 competing writes. The probe does not train a Fourier mixer or a write gate.",
       "evidence": "https://github.com/anttiluode/FFTformerStudy/pull/1",
-      "tags": ["2026-12-08", "phase-binding", "delta-rule", "CPU"]
+      "tags": [
+        "2026-12-08",
+        "phase-binding",
+        "delta-rule",
+        "CPU"
+      ]
     }
   ],
   "edges": [
@@ -121,7 +140,13 @@
       "id": "dec08-duration-interference-and-cue",
       "title": "Elapsed time, competing writes, and cue-triggered use are separate tests",
       "description": "Delay-resolved sensitivity distinguishes horizons of influence. Supplied-key CPU retrieval distinguishes waiting from interference. Earlier image-written gains and sequence recurrence motivate testing whether a learned temporal filter can use detail when a moving cue makes it relevant.",
-      "nodes": ["SighImageSuper", "SighImageX", "WaveFormer", "OffsetResolvedJspaceLens", "FFTformerStudy"]
+      "nodes": [
+        "SighImageSuper",
+        "SighImageX",
+        "WaveFormer",
+        "OffsetResolvedJspaceLens",
+        "FFTformerStudy"
+      ]
     }
   ]
 }

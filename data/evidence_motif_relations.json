@@ -1094,5 +1094,29 @@
   },
   "nov30-coloring-sol-complementarity": {
     "nov30-residue-lens-and-procedural-memory": "limits"
+  },
+  "dec09-topic-frame-steering": {
+    "dec08-11-frame-alarm-brake": "supports"
+  },
+  "dec10-event-memory-release": {
+    "dec08-11-frame-alarm-brake": "documents",
+    "dec08-11-pooling-content": "documents"
+  },
+  "dec10-slow-field-null": {
+    "dec08-11-pooling-content": "limits"
+  },
+  "dec10-lookahead-alarm": {
+    "dec08-11-frame-alarm-brake": "documents"
+  },
+  "dec11-field-lock-brake": {
+    "dec08-11-frame-alarm-brake": "supports",
+    "dec08-11-pooling-content": "supports"
+  },
+  "dec11-gist-brake-round2": {
+    "dec08-11-frame-alarm-brake": "documents",
+    "dec08-11-pooling-content": "documents"
+  },
+  "dec11-ubm-bridge-null": {
+    "dec08-11-pooling-content": "limits"
   }
 }

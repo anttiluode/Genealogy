@@ -2145,6 +2145,17 @@
     "inventory_status": "unread"
   },
   {
+    "name": "FieldAndTheNeuron",
+    "url": "https://github.com/anttiluode/FieldAndTheNeuron",
+    "default_branch": "main",
+    "size": 504,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-11T09:11:30Z",
+    "updated_at": "2026-12-11T09:28:51Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "FieldComputer",
     "url": "https://github.com/anttiluode/FieldComputer",
     "default_branch": "main",
@@ -3234,6 +3245,28 @@
     "inventory_status": "unread"
   },
   {
+    "name": "InnerSpeech",
+    "url": "https://github.com/anttiluode/InnerSpeech",
+    "default_branch": "main",
+    "size": 544,
+    "visibility": "public",
+    "description": "Opus 55 ",
+    "created_at": "2026-12-08T15:26:18Z",
+    "updated_at": "2026-12-08T15:41:36Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "InnerSpeech2",
+    "url": "https://github.com/anttiluode/InnerSpeech2",
+    "default_branch": "main",
+    "size": 2203,
+    "visibility": "public",
+    "description": "AI Gang + biobrain",
+    "created_at": "2026-12-09T05:43:59Z",
+    "updated_at": "2026-12-09T07:46:22Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "InsideTheWave",
     "url": "https://github.com/anttiluode/InsideTheWave",
     "default_branch": "main",
@@ -3759,6 +3792,39 @@
     "description": "Sol",
     "created_at": "2026-11-19T05:38:33Z",
     "updated_at": "2026-11-19T06:00:19Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "LilBuddy",
+    "url": "https://github.com/anttiluode/LilBuddy",
+    "default_branch": "main",
+    "size": 363,
+    "visibility": "public",
+    "description": "Opus ",
+    "created_at": "2026-12-10T09:46:18Z",
+    "updated_at": "2026-12-10T09:53:44Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "LilBuddy2",
+    "url": "https://github.com/anttiluode/LilBuddy2",
+    "default_branch": "main",
+    "size": 220,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-11T06:33:28Z",
+    "updated_at": "2026-12-11T06:37:38Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "LilBuddy3",
+    "url": "https://github.com/anttiluode/LilBuddy3",
+    "default_branch": "main",
+    "size": 836,
+    "visibility": "public",
+    "description": "Opus 5.5 Experimental version",
+    "created_at": "2026-12-11T09:34:27Z",
+    "updated_at": "2026-12-11T09:40:28Z",
     "inventory_status": "reviewed"
   },
   {
@@ -5761,6 +5827,17 @@
     "description": "Sol",
     "created_at": "2026-11-04T07:17:40Z",
     "updated_at": "2026-11-04T07:35:33Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "SelfSteeringAI",
+    "url": "https://github.com/anttiluode/SelfSteeringAI",
+    "default_branch": "main",
+    "size": 3995,
+    "visibility": "public",
+    "description": "Claude",
+    "created_at": "2026-12-09T16:45:58Z",
+    "updated_at": "2026-12-09T18:19:06Z",
     "inventory_status": "reviewed"
   },
   {

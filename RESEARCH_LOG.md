@@ -1,5 +1,9 @@
 # Genealogy research log
 
+## 8–11 December 2026 — Frame, foresight, fatigue and the brain bridge
+
+Activity snapshot: December 8 (16), 9 (12), 10 (9), 11 (13); 50 reported commits, with December 8 also covered below. InnerSpeech consolidates the now/later result. SelfSteeringAI raises topic retention from 20% to 68%; InnerSpeech2 finds distinct event memory and genre-level gist, but no timed final release. The past frame is a stronger actuator than the imagined future difference; lookahead is a candidate drift alarm. LilBuddy and LilBuddy2 expose this loop in a continuous local notebook. FieldAndTheNeuron's toy field/brake balance motivates LilBuddy3's centered gist fatigue: shorter grooves in two seeds, no increased proportional returns. PlatonicBrain's UBM pilot stays at chance for cross-subject alignment; test time-locked within-person signal first. [Wall chapter](https://anttiluode.github.io/Genealogy/#dec08-11-frames) · [Curated pass](data/passes/december-8-11-frames.json).
+
 ## 8 December 2026 — Offset-resolved steering and a CPU memory check
 
 OffsetResolvedJspaceLens gives separate causal advantages for the immediate and later token horizons in all three models under fixed intervening text. The synthetic P33 result limits what the earlier depth fingerprints establish. FFTformerStudy tests phase binding and selective overwrite with supplied keys at equal stored state size. Its phase-delta rule erases unrelated bindings, while real matrix delta works at moderate competing-write load and degrades at 200 writes. The learned, cue-gated Fourier sequence mixer is still an experiment to run. [Activity links, numbers, and earlier work](README.md#78-december-2026--when-does-an-earlier-detail-matter).

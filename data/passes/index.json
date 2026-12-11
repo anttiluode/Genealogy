@@ -710,5 +710,9 @@
   {
     "path": "december-7-8-staging.json",
     "enabled": true
+  },
+  {
+    "path": "december-8-11-frames.json",
+    "enabled": true
   }
 ]

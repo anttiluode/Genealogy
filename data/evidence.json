@@ -17572,5 +17572,318 @@
     "motifs": [
       "nov30-residue-lens-and-procedural-memory"
     ]
+  },
+  {
+    "id": "dec09-topic-frame-steering",
+    "node": "SelfSteeringAI",
+    "claim": "A rotated self-read frame can preserve topic after interruption.",
+    "design": "56 distractor items; paired steering arms.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "baseline retention",
+        "value": 0.2
+      },
+      {
+        "name": "rotated thermostat retention",
+        "value": 0.68
+      },
+      {
+        "name": "native L9 retention",
+        "value": 0.48
+      },
+      {
+        "name": "cosine after rotation",
+        "value": 0.9
+      },
+      {
+        "name": "wrong-plane cosine",
+        "value": 0.03
+      }
+    ],
+    "controls": [
+      "Unsteered",
+      "native L9",
+      "wrong planes"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Task-specific; fluency cost increases; no timed release demonstrated."
+    ],
+    "source": "https://github.com/anttiluode/SelfSteeringAI/blob/cf615094dbdb4b7fa9688cf5747a4d63c14e0a45/README.md",
+    "motifs": [
+      "dec08-11-frame-alarm-brake"
+    ]
+  },
+  {
+    "id": "dec10-event-memory-release",
+    "node": "InnerSpeech2",
+    "claim": "Event memory recovers detail but does not schedule a final-sentence release.",
+    "design": "Window-cut, single-layer event memory, Build 1 and 1b.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "Build 1 fact recovery",
+        "value": 0.87
+      },
+      {
+        "name": "window alone",
+        "value": 0.48
+      },
+      {
+        "name": "partner memory",
+        "value": 0.2
+      },
+      {
+        "name": "Build 1 last-sentence release",
+        "value": 0
+      },
+      {
+        "name": "Build 1 absent",
+        "value": 0.96
+      },
+      {
+        "name": "Build 1b last-sentence release",
+        "value": 0
+      }
+    ],
+    "controls": [
+      "window alone",
+      "partner memory",
+      "full context"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Distillation, not learned executive control."
+    ],
+    "source": "https://github.com/anttiluode/InnerSpeech2/blob/8471470201b38f01b7aeecb893036fc4a176fae2/README.md",
+    "motifs": [
+      "dec08-11-frame-alarm-brake",
+      "dec08-11-pooling-content"
+    ]
+  },
+  {
+    "id": "dec10-slow-field-null",
+    "node": "InnerSpeech2",
+    "claim": "Slow multi-depth field does not retain the instructed item.",
+    "design": "128-dimensional leaky state, read every four tokens; reciprocal and severed arms.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "story accuracy",
+        "value": 0.44
+      },
+      {
+        "name": "window alone",
+        "value": 0.48
+      },
+      {
+        "name": "own minus partner nats",
+        "value": -0.01
+      }
+    ],
+    "controls": [
+      "severed loop",
+      "partner field",
+      "window baseline"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Short-window distillation; state carries task genre rather than particular nouns."
+    ],
+    "source": "https://github.com/anttiluode/InnerSpeech2/blob/8471470201b38f01b7aeecb893036fc4a176fae2/README.md",
+    "motifs": [
+      "dec08-11-pooling-content"
+    ]
+  },
+  {
+    "id": "dec10-lookahead-alarm",
+    "node": "InnerSpeech2",
+    "claim": "Lookahead is more useful as a drift alarm than a steering direction.",
+    "design": "56 items; 48-token silent future compared with 100-token generation.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "unsteered",
+        "value": 0.2
+      },
+      {
+        "name": "past frame",
+        "value": 0.88
+      },
+      {
+        "name": "past minus future",
+        "value": 0.61
+      },
+      {
+        "name": "shuffled future",
+        "value": 0.7
+      },
+      {
+        "name": "rumination",
+        "value": 0.68
+      },
+      {
+        "name": "lookahead drift agreement",
+        "value": 0.95
+      }
+    ],
+    "controls": [
+      "shuffled future",
+      "past only",
+      "unsteered"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "limitations": [
+      "Shared greedy prefix makes agreement partly built in; gate check exploratory; repeated past term confounds rumination."
+    ],
+    "source": "https://github.com/anttiluode/InnerSpeech2/blob/8471470201b38f01b7aeecb893036fc4a176fae2/README.md",
+    "motifs": [
+      "dec08-11-frame-alarm-brake"
+    ]
+  },
+  {
+    "id": "dec11-field-lock-brake",
+    "node": "FieldAndTheNeuron",
+    "claim": "A spatial positive field can hold a local group; changing inhibition changes the attractor regime.",
+    "design": "Chosen-parameter toy, 200 neurons, four groups, three seeds.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "cued burst rate Hz",
+        "value": 6.75
+      },
+      {
+        "name": "neighbor handoff fraction",
+        "value": 0.67
+      },
+      {
+        "name": "neighbor chance",
+        "value": 0.5
+      }
+    ],
+    "controls": [
+      "opposite sign",
+      "spatial versus mean field",
+      "distributed versus localized patterns",
+      "inhibition and transient perturbation"
+    ],
+    "held_out": false,
+    "external_data": false,
+    "limitations": [
+      "Toy parameters not biologically fitted; no demonstration of a real cortical mechanism."
+    ],
+    "source": "https://github.com/anttiluode/FieldAndTheNeuron/blob/647c8665d93be225325f61ae806b879c95a030ba/README.md",
+    "motifs": [
+      "dec08-11-frame-alarm-brake",
+      "dec08-11-pooling-content"
+    ]
+  },
+  {
+    "id": "dec11-gist-brake-round2",
+    "node": "LilBuddy3",
+    "claim": "Centered gist fatigue reduces long grooves but does not establish circling.",
+    "design": "Two matched seeds of 120 thoughts per condition.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "brake fraction",
+        "value": 0.1
+      },
+      {
+        "name": "baseline groove share",
+        "value": 0.58
+      },
+      {
+        "name": "brake groove share",
+        "value": 0.35
+      },
+      {
+        "name": "baseline mean longest groove",
+        "value": 18.5
+      },
+      {
+        "name": "brake mean longest groove",
+        "value": 7
+      },
+      {
+        "name": "baseline return fraction",
+        "value": 0.38
+      },
+      {
+        "name": "brake return fraction",
+        "value": 0.28
+      }
+    ],
+    "controls": [
+      "matched brake off",
+      "centering correction after Round 1"
+    ],
+    "held_out": false,
+    "external_data": false,
+    "limitations": [
+      "Two seeds; summary and per-seed absolute returns disagree; return fraction does not increase."
+    ],
+    "source": "https://github.com/anttiluode/LilBuddy3/blob/e13e7ad442b83688297070b59dfbd35559020d65/README.md",
+    "motifs": [
+      "dec08-11-frame-alarm-brake",
+      "dec08-11-pooling-content"
+    ]
+  },
+  {
+    "id": "dec11-ubm-bridge-null",
+    "node": "PlatonicBrain",
+    "claim": "UBM features do not give above-chance held-out EEG-to-Qwen concept alignment in this pilot.",
+    "design": "40 concepts, four trials per concept, two EEG subjects; train 30 concepts on subject 01 and test 10 on subject 02.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "UBM 1s Gram correlation",
+        "value": 0.016
+      },
+      {
+        "name": "UBM 8s Gram correlation",
+        "value": -0.146
+      },
+      {
+        "name": "UBM 1s top1",
+        "value": 0.1
+      },
+      {
+        "name": "chance top1",
+        "value": 0.1
+      },
+      {
+        "name": "EEG steering nats",
+        "value": -0.015
+      },
+      {
+        "name": "shuffled steering nats",
+        "value": 0.033
+      },
+      {
+        "name": "native oracle nats",
+        "value": 3.783
+      }
+    ],
+    "controls": [
+      "pre-onset EEG",
+      "raw EEG",
+      "shuffled bridge",
+      "native oracle"
+    ],
+    "held_out": true,
+    "external_data": true,
+    "limitations": [
+      "Small cross-subject split; 10 Hz RSVP pooling mixes stimuli; within-subject time-locked decoding not yet established."
+    ],
+    "source": "https://github.com/anttiluode/PlatonicBrain/blob/11257bce72c920e7667ebd85636125802d35148d/README.md",
+    "motifs": [
+      "dec08-11-pooling-content"
+    ]
   }
 ]

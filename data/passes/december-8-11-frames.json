@@ -1,0 +1,272 @@
+{
+  "id": "december-8-11-frames",
+  "title": "December 8–11 — From delayed influence to a frame, a brake and a brain bridge",
+  "reviewed_at": "2026-12-11",
+  "order": 222,
+  "summary": "Activity snapshot: 16 reported commits Dec 8, 12 Dec 9, 9 Dec 10, 13 Dec 11 (50 total, with Dec 8 also covered in the preceding chapter). Seven newly curated repositories and a follow-up on PlatonicBrain. Specific memory, slow genre gist, steering and lookahead separate experimentally. LilBuddy operationalizes these; the field toy inspires a fatigue brake. EEG–Qwen alignment remains null.",
+  "nodes": [
+    {
+      "id": "InnerSpeech",
+      "url": "https://github.com/anttiluode/InnerSpeech",
+      "family": "transformer-interpretability",
+      "status": "ledger",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 8–11 — Frames, foresight and fatigue",
+      "era_order": 222,
+      "claim": "Can a concept have immediate and delayed routes through a transformer?",
+      "survived": "Documents the offset-resolved lens: matched pushes favor different horizons, and selected relay heads carry much of the delayed causal effect across three models.",
+      "killed": "A single later push does not reliably schedule a word in free generation. This is a write-up of the offset experiments, not independent replication.",
+      "evidence": "https://github.com/anttiluode/InnerSpeech/blob/74f0ffd3c91d2dedf3b4a08bfda8be7b53782766/README.md",
+      "tags": [
+        "2026-12-08",
+        "now-later",
+        "attention"
+      ]
+    },
+    {
+      "id": "SelfSteeringAI",
+      "url": "https://github.com/anttiluode/SelfSteeringAI",
+      "family": "transformer-interpretability",
+      "status": "survivor",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 8–11 — Frames, foresight and fatigue",
+      "era_order": 222,
+      "claim": "Can a model steer its own topic using its earlier frame?",
+      "survived": "Layer-15 to layer-9 rotation into later-orthogonal geometry raises topic retention from 20% to 68% on 56 distractor items; wrong planes fail the rotation check.",
+      "killed": "Not a general executive or fluent long-term memory; direct steering remains competitive and fluency costs increase.",
+      "evidence": "https://github.com/anttiluode/SelfSteeringAI/blob/cf615094dbdb4b7fa9688cf5747a4d63c14e0a45/README.md",
+      "tags": [
+        "2026-12-09",
+        "frame",
+        "steering"
+      ]
+    },
+    {
+      "id": "InnerSpeech2",
+      "url": "https://github.com/anttiluode/InnerSpeech2",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 8–11 — Frames, foresight and fatigue",
+      "era_order": 222,
+      "claim": "Can event memory, a reciprocal slow field or muted lookahead schedule a later action?",
+      "survived": "Build 1 recovers 87% of facts; Build 2 isolates a genre-level gist; Build 3 uses remembered past for direction (88% topic retention) and lookahead as a drift alarm.",
+      "killed": "Builds 1/1b fail timed final release. Build 2 loses content and severing the loop changes nothing. Own future subtraction (61%) loses to shuffled future (70%); 95% drift agreement shares the greedy prefix.",
+      "evidence": "https://github.com/anttiluode/InnerSpeech2/blob/8471470201b38f01b7aeecb893036fc4a176fae2/README.md",
+      "tags": [
+        "2026-12-09",
+        "2026-12-10",
+        "memory",
+        "foresight",
+        "slow-field"
+      ]
+    },
+    {
+      "id": "LilBuddy",
+      "url": "https://github.com/anttiluode/LilBuddy",
+      "family": "continuous-agents",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "era": "December 8–11 — Frames, foresight and fatigue",
+      "era_order": 222,
+      "claim": "Can the self-read frame and future drift alarm be made visible in a continuously running local model?",
+      "survived": "Frozen Qwen3-1.7B generates notebook thoughts, discarded lookaheads, receives messages, tracks frames and conditionally steers in later geometry.",
+      "killed": "Diary imitation, hallucinated events, noisy J-lens labels and repetitive grooves; persistent text is a major driver. No demonstration of consciousness or autonomous goal formation.",
+      "evidence": "https://github.com/anttiluode/LilBuddy/blob/548381f5fa86f19a0a8184e3cd738ddd4a27e6a9/README.md",
+      "tags": [
+        "2026-12-10",
+        "notebook",
+        "rumination"
+      ]
+    },
+    {
+      "id": "LilBuddy2",
+      "url": "https://github.com/anttiluode/LilBuddy2",
+      "family": "continuous-agents",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "era": "December 8–11 — Frames, foresight and fatigue",
+      "era_order": 222,
+      "claim": "Can the continuous-thought prototype be packaged for easier use?",
+      "survived": "Packages the LilBuddy mechanism and its observable frame and thought interface for local use.",
+      "killed": "Packaging is not an independent efficacy test; persistent context and loop limitations remain.",
+      "evidence": "https://github.com/anttiluode/LilBuddy2/blob/a66ef3368dd83c58cb1f0dd4106fd2fc8f7b8d42/README.md",
+      "tags": [
+        "2026-12-11",
+        "local-ai",
+        "packaging"
+      ]
+    },
+    {
+      "id": "FieldAndTheNeuron",
+      "url": "https://github.com/anttiluode/FieldAndTheNeuron",
+      "family": "neural-dynamics",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 8–11 — Frames, foresight and fatigue",
+      "era_order": 222,
+      "claim": "Can a slow spatial field and inhibitory brake sustain or circulate activity without direct excitatory synapses?",
+      "survived": "Toy 200-neuron model holds a cued spatial group; opposite field sign removes persistence. Strong inhibition creates handoffs biased toward neighboring groups (67% vs 50%).",
+      "killed": "Distributed patterns cannot be separated by the chosen field. Veto can starve the field source. A perturbation changes the occupant, not necessarily the stuck regime. No evidence that this toy reproduces real cortical dynamics or sustained spirals.",
+      "evidence": "https://github.com/anttiluode/FieldAndTheNeuron/blob/647c8665d93be225325f61ae806b879c95a030ba/README.md",
+      "tags": [
+        "2026-12-11",
+        "ephaptic",
+        "inhibition",
+        "attractors"
+      ]
+    },
+    {
+      "id": "LilBuddy3",
+      "url": "https://github.com/anttiluode/LilBuddy3",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 8–11 — Frames, foresight and fatigue",
+      "era_order": 222,
+      "claim": "Does a fatigue brake on centered gist reduce repetition and induce returns?",
+      "survived": "Round 2: two matched seeds of 120 thoughts; brake fires about 10%; groove share 0.58→0.35 and longest grooves 13→5 and 24→9. More switches and distinct topics.",
+      "killed": "No increase in return fraction; circling not demonstrated. Round 1 was confounded by shared gist direction. Small sample and discrepancy in absolute return counts.",
+      "evidence": "https://github.com/anttiluode/LilBuddy3/blob/e13e7ad442b83688297070b59dfbd35559020d65/README.md",
+      "tags": [
+        "2026-12-11",
+        "gist",
+        "fatigue",
+        "grooves"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "OffsetResolvedJspaceLens",
+      "target": "InnerSpeech",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "InnerSpeech documents the now/later geometry and relay results.",
+      "evidence": "https://github.com/anttiluode/InnerSpeech/blob/74f0ffd3c91d2dedf3b4a08bfda8be7b53782766/README.md"
+    },
+    {
+      "source": "OffsetResolvedJspaceLens",
+      "target": "SelfSteeringAI",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Delayed directions motivate a less immediate topic actuator.",
+      "evidence": "https://github.com/anttiluode/SelfSteeringAI/blob/cf615094dbdb4b7fa9688cf5747a4d63c14e0a45/README.md"
+    },
+    {
+      "source": "InnerSpeech",
+      "target": "InnerSpeech2",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The follow-up asks whether the reported timing channels can support controlled memory and release.",
+      "evidence": "https://github.com/anttiluode/InnerSpeech2/blob/8471470201b38f01b7aeecb893036fc4a176fae2/README.md"
+    },
+    {
+      "source": "SelfSteeringAI",
+      "target": "InnerSpeech2",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The existing rotated actuator becomes a control and rumination write route.",
+      "evidence": "https://github.com/anttiluode/InnerSpeech2/blob/8471470201b38f01b7aeecb893036fc4a176fae2/README.md"
+    },
+    {
+      "source": "InnerSpeech2",
+      "target": "LilBuddy",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Build 3 separates remembered direction from lookahead alarm; the app makes both visible.",
+      "evidence": "https://github.com/anttiluode/LilBuddy/blob/548381f5fa86f19a0a8184e3cd738ddd4a27e6a9/README.md"
+    },
+    {
+      "source": "SelfSteeringAI",
+      "target": "LilBuddy",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Uses the measured L15-to-L9 later rotation and frame thermostat.",
+      "evidence": "https://github.com/anttiluode/LilBuddy/blob/548381f5fa86f19a0a8184e3cd738ddd4a27e6a9/README.md"
+    },
+    {
+      "source": "LilBuddy",
+      "target": "LilBuddy2",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "Packages the same prototype for easier local use.",
+      "evidence": "https://github.com/anttiluode/LilBuddy2/blob/a66ef3368dd83c58cb1f0dd4106fd2fc8f7b8d42/README.md"
+    },
+    {
+      "source": "InnerSpeech2",
+      "target": "FieldAndTheNeuron",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Both ask what a coarse reciprocal field can preserve; the toy imposes a spatial source, unlike transient language states.",
+      "evidence": "https://github.com/anttiluode/FieldAndTheNeuron/blob/647c8665d93be225325f61ae806b879c95a030ba/README.md"
+    },
+    {
+      "source": "LilBuddy",
+      "target": "FieldAndTheNeuron",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "The casebook relates field/brake balance to the notebook's self-reinforcing grooves; analogy, not a biological identification.",
+      "evidence": "https://github.com/anttiluode/FieldAndTheNeuron/blob/647c8665d93be225325f61ae806b879c95a030ba/README.md"
+    },
+    {
+      "source": "FieldAndTheNeuron",
+      "target": "LilBuddy3",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The casebook motivates a brake on the gist rather than the surface words.",
+      "evidence": "https://github.com/anttiluode/LilBuddy3/blob/e13e7ad442b83688297070b59dfbd35559020d65/README.md"
+    },
+    {
+      "source": "LilBuddy2",
+      "target": "LilBuddy3",
+      "type": "forks",
+      "confidence": "high",
+      "why": "Continues the earlier continuous-thought application with a tested gist brake.",
+      "evidence": "https://github.com/anttiluode/LilBuddy3/blob/e13e7ad442b83688297070b59dfbd35559020d65/README.md"
+    },
+    {
+      "source": "InnerSpeech2",
+      "target": "PlatonicBrain",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Coarse pooling loses specific content in Build 2; averaging unrelated RSVP events is a distinct possible explanation for the EEG null, not a demonstrated shared mechanism.",
+      "evidence": "https://github.com/anttiluode/PlatonicBrain/blob/11257bce72c920e7667ebd85636125802d35148d/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec08-11-frame-alarm-brake",
+      "title": "The frame supplies direction, foresight supplies an alarm, fatigue supplies a brake",
+      "description": "The offset lens separates immediate and delayed influence; an endogenous frame can steer, silent lookahead can flag drift, and gist fatigue can end grooves. None of these alone establishes executive scheduling or recurrent topic return.",
+      "nodes": [
+        "OffsetResolvedJspaceLens",
+        "InnerSpeech",
+        "SelfSteeringAI",
+        "InnerSpeech2",
+        "LilBuddy",
+        "LilBuddy2",
+        "FieldAndTheNeuron",
+        "LilBuddy3"
+      ]
+    },
+    {
+      "id": "dec08-11-pooling-content",
+      "title": "A coarse field retains a shared regime more easily than a particular item",
+      "description": "The language-field null and the spatial toy distinguish persistent shared structure from transient or distributed items. EEG pooling over unrelated stimuli is a candidate explanation for the UBM null, requiring a time-locked decoding control.",
+      "nodes": [
+        "InnerSpeech2",
+        "FieldAndTheNeuron",
+        "LilBuddy3",
+        "PlatonicBrain"
+      ]
+    }
+  ]
+}
