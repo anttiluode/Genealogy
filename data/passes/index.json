@@ -714,5 +714,9 @@
   {
     "path": "december-8-11-frames.json",
     "enabled": true
+  },
+  {
+    "path": "december-11-12-embodied.json",
+    "enabled": true
   }
 ]

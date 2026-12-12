@@ -1,0 +1,276 @@
+{
+  "id": "december-11-12-embodied",
+  "title": "From inner speech to an embodied, history-dependent frame",
+  "reviewed_at": "2026-12-12",
+  "order": 223,
+  "summary": "December 11 contribution list: ten repositories, three already covered; no commit counts supplied for the seven new entries. December 12: 21 reported commits across six repositories. Nine new curated nodes.",
+  "nodes": [
+    {
+      "id": "LilBuddy4",
+      "url": "https://github.com/anttiluode/LilBuddy4",
+      "family": "continuous-agents",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "era": "December 11–12 — Embodied frames",
+      "era_order": 223,
+      "claim": "Can a continuous notebook access its past and external observations?",
+      "survived": "Adds centered-gist recall, elapsed-time fatigue decay, clock, peer and news tools with host provenance.",
+      "killed": "Round 3 is a paired protocol, not a reported result; generated speech can still invent events.",
+      "evidence": "https://github.com/anttiluode/LilBuddy4/blob/main/README.md",
+      "tags": [
+        "2026-12-11",
+        "embodiment",
+        "frame"
+      ]
+    },
+    {
+      "id": "LilBuddy5",
+      "url": "https://github.com/anttiluode/LilBuddy5",
+      "family": "continuous-agents",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "era": "December 11–12 — Embodied frames",
+      "era_order": 223,
+      "claim": "Can a camera frame enter Qwen without caption text?",
+      "survived": "Permission-gated webcam capture; DeiT class-gradient alignment maps reference-subtracted patch activity into Qwen's later channel.",
+      "killed": "Scene-dependent calibration; held-out grounding and steering efficacy unestablished.",
+      "evidence": "https://github.com/anttiluode/LilBuddy5/blob/main/README.md",
+      "tags": [
+        "2026-12-11",
+        "embodiment",
+        "frame"
+      ]
+    },
+    {
+      "id": "LilBuddy6",
+      "url": "https://github.com/anttiluode/LilBuddy6",
+      "family": "continuous-agents",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "era": "December 11–12 — Embodied frames",
+      "era_order": 223,
+      "claim": "Can the agent preserve selected thoughts across interruptions?",
+      "survived": "Four persistent text cards, bounded tail, camera event IDs and paired river-song recall protocol.",
+      "killed": "Cards are text, not image vectors; no reported controlled recall win.",
+      "evidence": "https://github.com/anttiluode/LilBuddy6/blob/main/README.md",
+      "tags": [
+        "2026-12-11",
+        "embodiment",
+        "frame"
+      ]
+    },
+    {
+      "id": "Experiment",
+      "url": "https://github.com/anttiluode/Experiment",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 11–12 — Embodied frames",
+      "era_order": 223,
+      "claim": "Can a visual direction drive movement without decoded text?",
+      "survived": "Reuses LilBuddy6 with VideoMAE gradients, inverse dynamics and real/shuffled/zero comparison protocol.",
+      "killed": "Synthetic clips and unverified full run; no learned intention or persistent Qwen state.",
+      "evidence": "https://github.com/anttiluode/Experiment/blob/main/README.md",
+      "tags": [
+        "2026-12-11",
+        "embodiment",
+        "frame"
+      ]
+    },
+    {
+      "id": "Experiment2",
+      "url": "https://github.com/anttiluode/Experiment2",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 11–12 — Embodied frames",
+      "era_order": 223,
+      "claim": "Can the body modify its visual surroundings?",
+      "survived": "Open gallery with DeiT, Qwen and SDXL-Turbo; fixed diffusion prompt and rotated conditioning; persistent artwork.",
+      "killed": "Label-based calibration and no validated semantic transfer or end-to-end result.",
+      "evidence": "https://github.com/anttiluode/Experiment2/blob/main/README.md",
+      "tags": [
+        "2026-12-11",
+        "embodiment",
+        "frame"
+      ]
+    },
+    {
+      "id": "Experiment3",
+      "url": "https://github.com/anttiluode/Experiment3",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 11–12 — Embodied frames",
+      "era_order": 223,
+      "claim": "Can two separate histories inhabit one frozen model?",
+      "survived": "Separate histories, fatigue, bodies and speech channels share Qwen; explicit approach and spatial telemetry.",
+      "killed": "Programmed movement and privileged geometry confound grounding; not learned social recognition.",
+      "evidence": "https://github.com/anttiluode/Experiment3/blob/main/README.md",
+      "tags": [
+        "2026-12-11",
+        "embodiment",
+        "frame"
+      ]
+    },
+    {
+      "id": "Experiment4",
+      "url": "https://github.com/anttiluode/Experiment4",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 11–12 — Embodied frames",
+      "era_order": 223,
+      "claim": "Can novelty selectively enter an early sensory layer while a workspace guides action?",
+      "survived": "Early layer-4 bridge, layer-15 readout, novelty gate, visual outcome scoring; no-radar and held-out photograph probes.",
+      "killed": "Renderer lookahead and engineered motor skills; proposed tests are not demonstrated results.",
+      "evidence": "https://github.com/anttiluode/Experiment4/blob/main/README.md",
+      "tags": [
+        "2026-12-11",
+        "embodiment",
+        "frame"
+      ]
+    },
+    {
+      "id": "Experiment5",
+      "url": "https://github.com/anttiluode/Experiment5",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 11–12 — Embodied frames",
+      "era_order": 223,
+      "claim": "Can a visual history persist independently of conversation?",
+      "survived": "Class-logit-weighted J-lens directions replace patch bridge; eye/silent/talk modes separate clean, image-only and feedback responses, with passive average and same-view controls.",
+      "killed": "Supervised shared labels and externally programmed feedback; no learned motor policy or validated biological field.",
+      "evidence": "https://github.com/anttiluode/Experiment5/blob/main/README.md",
+      "tags": [
+        "2026-12-12",
+        "embodiment",
+        "frame"
+      ]
+    },
+    {
+      "id": "Experiment6",
+      "url": "https://github.com/anttiluode/Experiment6",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "era": "December 11–12 — Embodied frames",
+      "era_order": 223,
+      "claim": "Does aligned feedback preserve the right earlier photo in the immediate response after six identical exposures?",
+      "survived": "Ten scenes: immediate earlier-photo cosine margin +0.078857 aligned, 0 off, −0.002705 mean shuffled; aligned beats each of three shuffles in 10/10. Top action differs in only 1/10 aligned scenes.",
+      "killed": "Repeated photos, not independent trials; direct vector carryover could explain the effect. Shuffled vote gaps exceed aligned on average; no correct action or semantic recall established.",
+      "evidence": "https://github.com/anttiluode/Experiment6/blob/main/results/2026-12-12.md",
+      "tags": [
+        "2026-12-12",
+        "embodiment",
+        "frame"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "LilBuddy3",
+      "target": "LilBuddy4",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Documented continuation: tools and recall.",
+      "evidence": "https://github.com/anttiluode/LilBuddy4/blob/main/README.md"
+    },
+    {
+      "source": "LilBuddy4",
+      "target": "LilBuddy5",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Documented continuation: eyes.",
+      "evidence": "https://github.com/anttiluode/LilBuddy5/blob/main/README.md"
+    },
+    {
+      "source": "LilBuddy5",
+      "target": "LilBuddy6",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Documented continuation: desk.",
+      "evidence": "https://github.com/anttiluode/LilBuddy6/blob/main/README.md"
+    },
+    {
+      "source": "LilBuddy6",
+      "target": "Experiment",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Documented continuation: silent body.",
+      "evidence": "https://github.com/anttiluode/Experiment/blob/main/README.md"
+    },
+    {
+      "source": "Experiment",
+      "target": "Experiment2",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Documented continuation: gallery.",
+      "evidence": "https://github.com/anttiluode/Experiment2/blob/main/README.md"
+    },
+    {
+      "source": "Experiment2",
+      "target": "Experiment3",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Documented continuation: two explorers.",
+      "evidence": "https://github.com/anttiluode/Experiment3/blob/main/README.md"
+    },
+    {
+      "source": "Experiment3",
+      "target": "Experiment4",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Documented continuation: sensory / workspace / motor.",
+      "evidence": "https://github.com/anttiluode/Experiment4/blob/main/README.md"
+    },
+    {
+      "source": "Experiment4",
+      "target": "Experiment5",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Documented continuation: slow frame.",
+      "evidence": "https://github.com/anttiluode/Experiment5/blob/main/README.md"
+    },
+    {
+      "source": "Experiment5",
+      "target": "Experiment6",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Documented continuation: history in the present.",
+      "evidence": "https://github.com/anttiluode/Experiment6/blob/main/results/2026-12-12.md"
+    },
+    {
+      "source": "FieldAndTheNeuron",
+      "target": "Experiment6",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Collective state feeding back into computation is an engineering analogy, not a biological identification.",
+      "evidence": "https://github.com/anttiluode/Experiment6/blob/main/results/frame.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec11-12-storage-access-use",
+      "title": "Storage, access and use are distinct",
+      "description": "A slow average mechanically retains history; aligned feedback brings it into the immediate computation; task-relevant use remains untested. Different ballots alone are insufficient.",
+      "nodes": [
+        "InnerSpeech2",
+        "FieldAndTheNeuron",
+        "LilBuddy6",
+        "Experiment5",
+        "Experiment6"
+      ]
+    }
+  ]
+}
