@@ -1,0 +1,163 @@
+{
+  "id": "december-13-concept-eye",
+  "title": "Pulsating heads, concept eyes and the meaning of the past",
+  "reviewed_at": "2026-12-13",
+  "order": 225,
+  "summary": "34 user-reported commits across six repositories; five new research nodes and one existing atlas maintenance entry. Separates persistent operation features, intervention controls, aperture-based concept exploration, planned taxonomy trees and retrospective memory.",
+  "nodes": [
+    {
+      "id": "PulsatingConceptHead",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can slow residual directions identify and steer what Qwen is doing rather than what it is about?",
+      "survived": "Unlabeled lag-16 residual patterns distinguish calculation, recall, planning and explanation across crossed subjects and wording. Block-14 signed steering shifts calculation 29% → 75% and recall 17% → 88% (24 continuations per condition); unsteered surprise increases from 1.31 to 2.0–2.4 nats.",
+      "killed": "Writing style and operation are not correctness or executive control; slow directions are nearly constant within passages, so stable context could explain much of the persistence.",
+      "tags": [
+        "2026-12-13",
+        "residual-stream",
+        "temporal-persistence",
+        "steering"
+      ],
+      "url": "https://github.com/anttiluode/PulsatingConceptHead",
+      "era": "December 13 — Pulsating heads, concept eyes and retrospective memory",
+      "era_order": 225,
+      "evidence": "https://github.com/anttiluode/PulsatingConceptHead/blob/main/OPS.md"
+    },
+    {
+      "id": "PulsatingConceptHead2",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can a learned controller exploit temporal directions to improve answer correctness and choose interventions?",
+      "survived": "Matched ordered, shuffled, passage, token-PCA and random intervention banks test actual answers. Ordered learned control gives 123/192 versus clean 121/192; a reassigned policy 126/192 and token PCA 129/192. Primary signed-arrow margin +0.00757 (p=0.1254).",
+      "killed": "No demonstrated advantage for temporal order or individual adaptive control. First subtotal transplant used an invalid native answer position; revised protocol awaits results.",
+      "tags": [
+        "2026-12-13",
+        "controls",
+        "temporal-order",
+        "steering"
+      ],
+      "url": "https://github.com/anttiluode/PulsatingConceptHead2",
+      "era": "December 13 — Pulsating heads, concept eyes and retrospective memory",
+      "era_order": 225,
+      "evidence": "https://github.com/anttiluode/PulsatingConceptHead2/blob/main/FOLLOWUP.md"
+    },
+    {
+      "id": "ConceptEye",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can an oscillating aperture over unlabeled concept vectors reveal individual concepts and categories?",
+      "survived": "An unchanged ecg.json loop zooms a Gaussian, label-free neighborhood of Qwen vectors and writes averaged states back into Qwen. The first eye view has family purity 0.23 versus 0.84 for four nearest plus cue; replayed aperture matches the eye, and five of six flights share the same q trajectory.",
+      "killed": "Initial kind/name scores are invalidated by two scoring bugs; rerun required. Timing appears clock-like, not attention driven by what is seen.",
+      "tags": [
+        "2026-12-13",
+        "geometric-neuron",
+        "aperture",
+        "concepts"
+      ],
+      "url": "https://github.com/anttiluode/ConceptEye",
+      "era": "December 13 — Pulsating heads, concept eyes and retrospective memory",
+      "era_order": 225,
+      "evidence": "https://github.com/anttiluode/ConceptEye/blob/main/README.md"
+    },
+    {
+      "id": "ConceptEyeTaxonomy",
+      "family": "transformer-interpretability",
+      "status": "active",
+      "usefulness": "scientific",
+      "confidence": "low",
+      "claim": "Can ConceptEye generate a hierarchy of concept neighborhoods?",
+      "survived": "Work in progress: build taxonomy trees using ConceptEye, moving from local concept neighborhoods toward hierarchical organization.",
+      "killed": "User-described plan only; no completed implementation or taxonomy evaluation yet. Compare held-out hierarchy recovery to static clustering and fixed apertures.",
+      "tags": [
+        "2026-12-13",
+        "taxonomy",
+        "work-in-progress"
+      ],
+      "url": "https://github.com/anttiluode/ConceptEyeTaxonomy",
+      "era": "December 13 — Pulsating heads, concept eyes and retrospective memory",
+      "era_order": 225,
+      "evidence": "https://github.com/anttiluode/ConceptEyeTaxonomy"
+    },
+    {
+      "id": "BalloonWorld",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can a creature discover the significance of a past cue after a failed prediction, with thinking costing world time?",
+      "survived": "A simulated creature chooses move, imagine or remember while time advances. Threshold-triggered review learns the wobble cue in every test life; turn-back catch rate improves 0.35 → 0.58 over episodes, versus 0.26 → 0.36 without memory. The geometric controller catches 0.33 vs 0.32 with replayed actions and 0.42 with threshold or fixed schedule.",
+      "killed": "The world and retrospective review mechanism are engineered; reward-trained policy does not discover recall. Qwen encoder is proposed, not implemented; unchanged pulse loop spends 46% of time thinking and remains clock-like.",
+      "tags": [
+        "2026-12-13",
+        "retrospective-memory",
+        "planning",
+        "reward"
+      ],
+      "url": "https://github.com/anttiluode/BalloonWorld",
+      "era": "December 13 — Pulsating heads, concept eyes and retrospective memory",
+      "era_order": 225,
+      "evidence": "https://github.com/anttiluode/BalloonWorld/blob/main/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "PulsatingConceptHead",
+      "target": "PulsatingConceptHead2",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Head2 explicitly reuses Head1's Qwen loader and crossed residual harvest.",
+      "evidence": "https://github.com/anttiluode/PulsatingConceptHead2/blob/main/README.md"
+    },
+    {
+      "source": "PulsatingConceptHead",
+      "target": "ConceptEye",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "ConceptEye imports the archived ecg.json loop through PulsatingConceptHead and replaces the sensor with a moving concept aperture.",
+      "evidence": "https://github.com/anttiluode/ConceptEye/blob/main/README.md"
+    },
+    {
+      "source": "ConceptEye",
+      "target": "ConceptEyeTaxonomy",
+      "type": "inherits",
+      "confidence": "low",
+      "why": "User describes the new project as taxonomy trees built with ConceptEye; implementation still being written.",
+      "evidence": "https://github.com/anttiluode/ConceptEyeTaxonomy"
+    },
+    {
+      "source": "ConceptEye",
+      "target": "BalloonWorld",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "BalloonWorld proposes a ConceptEye-like writeback for future Qwen encoders; both test the archived geometric-neuron loop against replay controls.",
+      "evidence": "https://github.com/anttiluode/BalloonWorld/blob/main/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec13-clock-versus-adaptive-eye",
+      "title": "A pulse is not yet an adaptive decision",
+      "description": "The archived coupler's replay controls in ConceptEye and BalloonWorld weaken claims that its own timing is state-dependent; useful apertures and retrospective lookups must be separated from a periodic clock.",
+      "nodes": [
+        "PulsatingConceptHead",
+        "ConceptEye",
+        "BalloonWorld"
+      ]
+    },
+    {
+      "id": "dec13-steering-versus-executive-control",
+      "title": "Steering a mode differs from choosing when it helps",
+      "description": "Slow directions can causally shift the style of generated text, yet matched multiple-choice controls have not shown that such features uniquely improve correct decisions.",
+      "nodes": [
+        "PulsatingConceptHead",
+        "PulsatingConceptHead2"
+      ]
+    }
+  ]
+}
