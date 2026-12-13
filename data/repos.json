@@ -2621,11 +2621,11 @@
     "name": "Genealogy",
     "url": "https://github.com/anttiluode/Genealogy",
     "default_branch": "main",
-    "size": 6809,
+    "size": 7132,
     "visibility": "public",
     "description": "My repo genealogy. Sol repo. ",
     "created_at": "2026-09-15T14:42:27Z",
-    "updated_at": "2026-11-23T23:48:39Z",
+    "updated_at": "2026-12-12T11:47:36Z",
     "inventory_status": "reviewed"
   },
   {
@@ -3861,6 +3861,28 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "LilBud",
+    "url": "https://github.com/anttiluode/LilBud",
+    "default_branch": "main",
+    "size": 37,
+    "visibility": "public",
+    "description": "Astra",
+    "created_at": "2026-12-12T14:21:01Z",
+    "updated_at": "2026-12-12T14:22:24Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "LilBud2",
+    "url": "https://github.com/anttiluode/LilBud2",
+    "default_branch": "main",
+    "size": 160,
+    "visibility": "public",
+    "description": "Astra 6.3",
+    "created_at": "2026-12-12T15:00:51Z",
+    "updated_at": "2026-12-12T15:22:54Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "LilBuddy",
     "url": "https://github.com/anttiluode/LilBuddy",
     "default_branch": "main",
@@ -4639,6 +4661,17 @@
     "description": "AI inspired by random thoughts on neurons. Sol repo. ",
     "created_at": "2026-09-15T02:56:00Z",
     "updated_at": "2026-09-15T04:44:50Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "Next",
+    "url": "https://github.com/anttiluode/Next",
+    "default_branch": "main",
+    "size": 1433,
+    "visibility": "public",
+    "description": "Opus",
+    "created_at": "2026-12-12T16:19:58Z",
+    "updated_at": "2026-12-12T16:49:16Z",
     "inventory_status": "reviewed"
   },
   {
@@ -5563,6 +5596,17 @@
     "description": "Opus",
     "created_at": "2026-11-17T16:20:53Z",
     "updated_at": "2026-11-17T16:45:58Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "QwenMotorCircuit",
+    "url": "https://github.com/anttiluode/QwenMotorCircuit",
+    "default_branch": "main",
+    "size": 13922,
+    "visibility": "public",
+    "description": "Astra",
+    "created_at": "2026-12-12T11:07:02Z",
+    "updated_at": "2026-12-12T11:12:01Z",
     "inventory_status": "reviewed"
   },
   {
