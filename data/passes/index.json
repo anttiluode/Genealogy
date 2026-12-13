@@ -718,5 +718,9 @@
   {
     "path": "december-11-12-embodied.json",
     "enabled": true
+  },
+  {
+    "path": "december-12-spatial-motor.json",
+    "enabled": true
   }
 ]
