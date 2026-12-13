@@ -4,6 +4,20 @@ Evidence-backed archaeology of Antti Luode's research repositories.
 
 The central premise is that hundreds of repositories are not hundreds of independent ideas. The project separates raw repository inventory from curated scientific interpretation, then records explicit inheritance, corrections, rediscoveries, convergences, extracted mechanisms, empirical evidence, and the scientific questions that remain unresolved.
 
+## 12 December 2026 — Motor words, forest puzzles, and memory that moves
+
+**Previously missing December 12 contributions:** [QwenMotorCircuit](https://github.com/anttiluode/QwenMotorCircuit) · [LilBud](https://github.com/anttiluode/LilBud) · [LilBud2](https://github.com/anttiluode/LilBud2) · [Next](https://github.com/anttiluode/Next). Experiment5 and Experiment6 already occur in the prior chapter; they are not double-counted.
+
+- **MOTOR CIRCUIT — QwenMotorCircuit.** Tests prefix-dependent relative-turn readouts and attention/MLP motor writes with mirror, pronoun, goal and head intervention controls. This tests a motor-language circuit, not learned embodied navigation.
+- **FOREST A/B — LilBud.** Two frozen-Qwen bodies can run matched head ablations, optional text plans and memory. Mirror-averaged scoring and externally coded exclusions improve some puzzles, so assisted success cannot be credited to Qwen alone.
+- **SCHOOL — LilBud2.** Same five forest rooms and mirrored seeds for ray-only rules, a map oracle, direct/imagined Qwen action scores, muted relay heads and trained probes. Qwen probe_L10 succeeds on 36/60, but 0/12 in each of Glass Gap and U-Turn; simple ray rules win 52/60. Unassisted action-word and imagined-action methods are 0/60.
+- **MOVING MEMORY — Next.** The non-LLM navigation loop learns motor effects from visual babbling; a heading ring, grid-place code, map and visual reafference let it carry the target's location as it turns. Across LilBud's same five rooms it scores 60/60 (180/180 in the wider run). Without efference copy, 0/60; with vision-only relocalization, 45/60. A wrong 60° turn belief scores 12/60 until visual correction restores 60/60. Theta sweeps make no difference on this discrete grid. These are engineering and navigation controls, not evidence of consciousness or a newly learned model-based policy.
+- **MEANING + PLACE — Next Riddle Garden.** Qwen meaning vectors bound to grid-coded places are queried by riddles. Late J21 + a post-hoc patience rule scores 72/72 on 72 gardens; earlier J14 gets 58/72. J21 direct name-choice also gets 72/72: spatial binding has not surpassed direct semantic readout, and J21 was not the predeclared headline readout.
+
+**Lineage:** OffsetResolvedJspaceLens → QwenMotorCircuit → LilBud / LilBud2 → Next. Experiment6 → Next is a separate **correction**, from an unmoving slow history to an action-transported spatial map. Test the advantage on unnamed or moving objects with matched non-spatial controls before claiming a fused cognitive workspace.
+
+[Visible wall chapter](https://anttiluode.github.io/Genealogy/#dec12-motor-spatial) · [Curated pass](data/passes/december-12-spatial-motor.json).
+
 ## 11–12 December 2026 — From inner speech to an embodied, history-dependent frame
 
 **December 11 repository contributions** (counts not supplied): [LilBuddy4](https://github.com/anttiluode/LilBuddy4) · [LilBuddy5](https://github.com/anttiluode/LilBuddy5) · [LilBuddy6](https://github.com/anttiluode/LilBuddy6) · [Experiment](https://github.com/anttiluode/Experiment) · [Experiment2](https://github.com/anttiluode/Experiment2) · [Experiment3](https://github.com/anttiluode/Experiment3) · [Experiment4](https://github.com/anttiluode/Experiment4) · [LilBuddy3](https://github.com/anttiluode/LilBuddy3) · [FieldAndTheNeuron](https://github.com/anttiluode/FieldAndTheNeuron) · [LilBuddy2](https://github.com/anttiluode/LilBuddy2).
