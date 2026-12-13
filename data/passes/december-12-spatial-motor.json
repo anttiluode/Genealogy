@@ -1,0 +1,171 @@
+{
+  "id": "december-12-spatial-motor",
+  "title": "Motor words, forest puzzles, and memory that moves with the body",
+  "reviewed_at": "2026-12-13",
+  "order": 224,
+  "summary": "December 12 contributions QwenMotorCircuit, LilBud, LilBud2, Next; Experiment5 and Experiment6 already curated. Adds a four-repo motor/forest/spatial branch; distinguish neural choices from calibrated external controllers and static versus action-updated memory.",
+  "nodes": [
+    {
+      "id": "QwenMotorCircuit",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can frozen Qwen express or reverse relative left/right turns across grammatical motor prefixes, and which circuit writes the answer?",
+      "survived": "Layer/head-level motor-direction, prompt, mirror and intervention controls (P41 onward); Round 5 probes candidate suppressive heads and motor-token writes without treating a change of wording as a learned motor controller.",
+      "killed": "A mirrored-word answer is not embodied spatial understanding. Head attribution, future-control and suppression mechanisms remain hypotheses until independently replicated.",
+      "tags": [
+        "2026-12-12",
+        "motor",
+        "causal-intervention",
+        "now-later"
+      ],
+      "url": "https://github.com/anttiluode/QwenMotorCircuit",
+      "era": "December 12 — Motor choices and moving maps",
+      "era_order": 224,
+      "evidence": "https://github.com/anttiluode/QwenMotorCircuit/blob/main/README.md"
+    },
+    {
+      "id": "LilBud",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Does a frozen Qwen's measured motor preference survive contact with five embodied forest puzzles?",
+      "survived": "Two matched Qwen-driven creatures, head-silencing A/B, memory and optional text plan, explicit raw versus calibrated controllers. Mirror subtraction cancels option bias on selected tasks; navigation filters make the glass/key rooms playable.",
+      "killed": "Hand-engineered obstacle/repeat filters and remapped motor choices are external help, not Qwen discovering paths. A head edit is not evidence of intention or consciousness.",
+      "tags": [
+        "2026-12-12",
+        "motor",
+        "forest",
+        "ablations"
+      ],
+      "url": "https://github.com/anttiluode/LilBud",
+      "era": "December 12 — Motor choices and moving maps",
+      "era_order": 224,
+      "evidence": "https://github.com/anttiluode/LilBud/blob/main/README.md"
+    },
+    {
+      "id": "LilBud2",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Which Qwen motor readout—action logits, counterfactual yes/no, muted relay heads or learned probes—helps in matched maze trials?",
+      "survived": "Live four-lane forest comparison and six-seed mirrored School benchmark with full-map oracle, ray-only rules, raw Qwen, relay-off, text and linear hidden-state probes. Qwen stays frozen; probes train on teacher and DAgger samples.",
+      "killed": "The School's Glass Gap and U-Turn are 0/12 for trained Qwen probes, versus 8/12 for ray-only rules; qwen_say and qwen_imagine score 0/60. Demonstration seeds do not prove generality; map-reflex gets privileged information.",
+      "tags": [
+        "2026-12-12",
+        "motor",
+        "forest",
+        "benchmarks"
+      ],
+      "url": "https://github.com/anttiluode/LilBud2",
+      "era": "December 12 — Motor choices and moving maps",
+      "era_order": 224,
+      "evidence": "https://github.com/anttiluode/LilBud2/blob/main/README.md"
+    },
+    {
+      "id": "Next",
+      "family": "continuous-agents",
+      "status": "survivor",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can a moving self-location code and slowly written map support detours that a static slow frame and ray-only Qwen agent cannot?",
+      "survived": "Heading ring, grid-place code, learned motor efference copy, vision reafference, relocalization and memory-driven route cost. Across the same 60 five-room layouts, Next wins 60/60 versus 0/60 with efference copy removed; wrong turn gain is repaired by seeing the turn. On 72 Riddle Gardens, a Qwen J21 semantic query bound to a place yields 72/72 with patience, matching direct name readout.",
+      "killed": "This first moving-map brain has no LLM; modules are familiar navigation machinery. On the four-direction rooms theta sweeps offer no benefit; the vision-only control still wins 45/60. In Riddle Garden, J14 only gets 58/72 with patience, and spatial field never beats direct semantic lookup; J21 and patience were post-hoc refinements.",
+      "tags": [
+        "2026-12-12",
+        "embodiment",
+        "spatial-memory",
+        "efference-copy",
+        "j-space",
+        "negative-controls"
+      ],
+      "url": "https://github.com/anttiluode/Next",
+      "era": "December 12 — Motor choices and moving maps",
+      "era_order": 224,
+      "evidence": "https://github.com/anttiluode/Next/blob/main/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "OffsetResolvedJspaceLens",
+      "target": "QwenMotorCircuit",
+      "type": "inherits",
+      "confidence": "medium",
+      "why": "Motor-token/head work extends the NOW/LATER circuit probes.",
+      "evidence": "https://github.com/anttiluode/QwenMotorCircuit/blob/main/README.md"
+    },
+    {
+      "source": "QwenMotorCircuit",
+      "target": "LilBud",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "LilBud explicitly uses motor prefixes and head candidates from QwenMotorCircuit Round 5.",
+      "evidence": "https://github.com/anttiluode/LilBud/blob/main/README.md"
+    },
+    {
+      "source": "QwenMotorCircuit",
+      "target": "LilBud2",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "LilBud2 explicitly cites motor-prefix Round 5 and reuses NOW/LATER relay-head ablation.",
+      "evidence": "https://github.com/anttiluode/LilBud2/blob/main/README.md"
+    },
+    {
+      "source": "LilBud",
+      "target": "Next",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "Next tests the five forest tasks with a controller whose map updates under sensed and commanded movement.",
+      "evidence": "https://github.com/anttiluode/Next/blob/main/README.md"
+    },
+    {
+      "source": "LilBud2",
+      "target": "Next",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "Next directly scores the LilBud School rooms, reuses eye/reflex baselines, and remedies detour failure using moving spatial memory.",
+      "evidence": "https://github.com/anttiluode/Next/blob/main/README.md"
+    },
+    {
+      "source": "Experiment6",
+      "target": "Next",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "Next explicitly contrasts its action-transported slow memory with Experiment6's slow vector that blended but never moved.",
+      "evidence": "https://github.com/anttiluode/Next/blob/main/README.md"
+    },
+    {
+      "source": "MathematicalQualiaClaude2",
+      "target": "Next",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "The riddle experiment reuses layer-wise Qwen J-space meaning/gradient readouts as spatial word vectors.",
+      "evidence": "https://github.com/anttiluode/Next/blob/main/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec12-move-the-memory",
+      "title": "Memory needs a body-relative address to guide detours",
+      "description": "A static slow vector may store a trace, but Next tests the stronger mechanism: efference copy moves the memory with action, while visual reafference checks the prediction. The result is a controlled navigation success, not evidence of an emergent cognitive self.",
+      "nodes": [
+        "Experiment6",
+        "LilBud",
+        "LilBud2",
+        "Next"
+      ]
+    },
+    {
+      "id": "dec12-separate-semantics-from-routing",
+      "title": "Semantic recognition is not improved by spatial binding yet",
+      "description": "Qwen's late semantic representation can be placed in a grid-coded memory and queried. J21 field and direct choice agree, whereas earlier J14 suffers crosstalk; the spatial field has not yet been shown to improve semantic inference.",
+      "nodes": [
+        "QwenMotorCircuit",
+        "Next"
+      ]
+    }
+  ]
+}
