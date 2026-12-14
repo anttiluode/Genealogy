@@ -1554,11 +1554,11 @@
     "name": "ConceptEyeTaxonomy",
     "url": "https://github.com/anttiluode/ConceptEyeTaxonomy",
     "default_branch": "main",
-    "size": 0,
+    "size": 3228,
     "visibility": "public",
     "description": "Opus 5 5",
     "created_at": "2026-12-13T15:26:35Z",
-    "updated_at": "2026-12-13T15:26:38Z",
+    "updated_at": "2026-12-13T15:50:28Z",
     "inventory_status": "reviewed"
   },
   {
@@ -2709,7 +2709,7 @@
     "name": "Genealogy",
     "url": "https://github.com/anttiluode/Genealogy",
     "default_branch": "main",
-    "size": 7409,
+    "size": 7740,
     "visibility": "public",
     "description": "My repo genealogy. Sol repo. ",
     "created_at": "2026-09-15T14:42:27Z",
