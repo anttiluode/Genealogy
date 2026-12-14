@@ -399,7 +399,7 @@
     "name": "AnttisBrainIV",
     "url": "https://github.com/anttiluode/AnttisBrainIV",
     "default_branch": "main",
-    "size": 0,
+    "size": 338,
     "visibility": "public",
     "description": "Astra",
     "created_at": "2026-12-14T04:33:29Z",
@@ -911,6 +911,17 @@
     "created_at": "2024-11-01T07:55:27Z",
     "updated_at": "2024-11-04T07:55:03Z",
     "inventory_status": "reviewed"
+  },
+  {
+    "name": "Builder",
+    "url": "https://github.com/anttiluode/Builder",
+    "default_branch": "main",
+    "size": 49,
+    "visibility": "public",
+    "description": "Opus",
+    "created_at": "2026-12-14T17:35:07Z",
+    "updated_at": "2026-12-14T17:45:29Z",
+    "inventory_status": "unread"
   },
   {
     "name": "ButSeriously",
@@ -2709,7 +2720,7 @@
     "name": "Genealogy",
     "url": "https://github.com/anttiluode/Genealogy",
     "default_branch": "main",
-    "size": 7740,
+    "size": 8304,
     "visibility": "public",
     "description": "My repo genealogy. Sol repo. ",
     "created_at": "2026-09-15T14:42:27Z",
@@ -3396,6 +3407,17 @@
     "description": "Yesh. ",
     "created_at": "2026-06-07T13:00:00Z",
     "updated_at": "2026-06-08T05:16:35Z",
+    "inventory_status": "unread"
+  },
+  {
+    "name": "InnerSpace",
+    "url": "https://github.com/anttiluode/InnerSpace",
+    "default_branch": "main",
+    "size": 131,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-14T15:59:33Z",
+    "updated_at": "2026-12-14T16:18:11Z",
     "inventory_status": "unread"
   },
   {
@@ -4554,6 +4576,28 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "MotorCircuitLLM2",
+    "url": "https://github.com/anttiluode/MotorCircuitLLM2",
+    "default_branch": "main",
+    "size": 288,
+    "visibility": "public",
+    "description": "Astra",
+    "created_at": "2026-12-14T05:22:47Z",
+    "updated_at": "2026-12-14T05:34:24Z",
+    "inventory_status": "unread"
+  },
+  {
+    "name": "MotorCircuitLLM2Claude",
+    "url": "https://github.com/anttiluode/MotorCircuitLLM2Claude",
+    "default_branch": "main",
+    "size": 675,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-14T06:08:42Z",
+    "updated_at": "2026-12-14T06:16:39Z",
+    "inventory_status": "unread"
+  },
+  {
     "name": "MovingProblem",
     "url": "https://github.com/anttiluode/MovingProblem",
     "default_branch": "main",
@@ -4992,6 +5036,17 @@
     "created_at": "2026-03-15T11:16:43Z",
     "updated_at": "2026-03-15T11:23:17Z",
     "inventory_status": "reviewed"
+  },
+  {
+    "name": "OneMoreFish",
+    "url": "https://github.com/anttiluode/OneMoreFish",
+    "default_branch": "main",
+    "size": 599,
+    "visibility": "public",
+    "description": "Astra",
+    "created_at": "2026-12-14T13:37:01Z",
+    "updated_at": "2026-12-14T13:50:18Z",
+    "inventory_status": "unread"
   },
   {
     "name": "OneTinyTransformer",
@@ -5698,6 +5753,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "QwenDungeon",
+    "url": "https://github.com/anttiluode/QwenDungeon",
+    "default_branch": "main",
+    "size": 637,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-14T08:12:05Z",
+    "updated_at": "2026-12-14T08:23:17Z",
+    "inventory_status": "unread"
+  },
+  {
     "name": "Qwenimagination",
     "url": "https://github.com/anttiluode/Qwenimagination",
     "default_branch": "main",
@@ -5718,6 +5784,17 @@
     "created_at": "2026-12-12T11:07:02Z",
     "updated_at": "2026-12-12T11:12:01Z",
     "inventory_status": "reviewed"
+  },
+  {
+    "name": "QwenWarehouse",
+    "url": "https://github.com/anttiluode/QwenWarehouse",
+    "default_branch": "main",
+    "size": 407,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-14T08:34:36Z",
+    "updated_at": "2026-12-14T08:47:16Z",
+    "inventory_status": "unread"
   },
   {
     "name": "RajapintaFable",
