@@ -385,6 +385,28 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "AnttisBrain3",
+    "url": "https://github.com/anttiluode/AnttisBrain3",
+    "default_branch": "main",
+    "size": 296,
+    "visibility": "public",
+    "description": "Astra 63",
+    "created_at": "2026-12-13T18:25:50Z",
+    "updated_at": "2026-12-14T04:11:55Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "AnttisBrainIV",
+    "url": "https://github.com/anttiluode/AnttisBrainIV",
+    "default_branch": "main",
+    "size": 0,
+    "visibility": "public",
+    "description": "Astra",
+    "created_at": "2026-12-14T04:33:29Z",
+    "updated_at": "2026-12-14T05:06:09Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "AnttisDeepfake",
     "url": "https://github.com/anttiluode/AnttisDeepfake",
     "default_branch": "main",
@@ -1133,6 +1155,17 @@
     "inventory_status": "unread"
   },
   {
+    "name": "ClockfieldAstra63",
+    "url": "https://github.com/anttiluode/ClockfieldAstra63",
+    "default_branch": "main",
+    "size": 1223,
+    "visibility": "public",
+    "description": "Lol",
+    "created_at": "2026-12-13T17:52:17Z",
+    "updated_at": "2026-12-13T18:01:02Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "ClockfieldAsUniversalOperator",
     "url": "https://github.com/anttiluode/ClockfieldAsUniversalOperator",
     "default_branch": "main",
@@ -1342,6 +1375,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "ClockfieldVortex",
+    "url": "https://github.com/anttiluode/ClockfieldVortex",
+    "default_branch": "main",
+    "size": 10,
+    "visibility": "public",
+    "description": "Astra",
+    "created_at": "2026-12-13T17:41:07Z",
+    "updated_at": "2026-12-13T17:41:59Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "ClockfieldWaveParticleDualityAndUncertaintyPrinciple",
     "url": "https://github.com/anttiluode/ClockfieldWaveParticleDualityAndUncertaintyPrinciple",
     "default_branch": "main",
@@ -1515,6 +1559,17 @@
     "description": "Opus 5 5",
     "created_at": "2026-12-13T15:26:35Z",
     "updated_at": "2026-12-13T15:26:38Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "ConceptEyeTaxonomy2",
+    "url": "https://github.com/anttiluode/ConceptEyeTaxonomy2",
+    "default_branch": "main",
+    "size": 10478,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-13T16:44:11Z",
+    "updated_at": "2026-12-13T16:54:48Z",
     "inventory_status": "reviewed"
   },
   {

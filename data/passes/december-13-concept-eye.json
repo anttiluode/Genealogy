@@ -3,7 +3,7 @@
   "title": "Pulsating heads, concept eyes and the meaning of the past",
   "reviewed_at": "2026-12-13",
   "order": 225,
-  "summary": "34 user-reported commits across six repositories; five new research nodes and one existing atlas maintenance entry. Separates persistent operation features, intervention controls, aperture-based concept exploration, planned taxonomy trees and retrospective memory.",
+  "summary": "34 user-reported commits across six repositories; five new research nodes and one existing atlas maintenance entry. Separates persistent operation features, intervention controls, aperture-based concept exploration, measured taxonomy trees and retrospective memory.",
   "nodes": [
     {
       "id": "PulsatingConceptHead",
@@ -33,7 +33,7 @@
       "confidence": "high",
       "claim": "Can a learned controller exploit temporal directions to improve answer correctness and choose interventions?",
       "survived": "Matched ordered, shuffled, passage, token-PCA and random intervention banks test actual answers. Ordered learned control gives 123/192 versus clean 121/192; a reassigned policy 126/192 and token PCA 129/192. Primary signed-arrow margin +0.00757 (p=0.1254).",
-      "killed": "No demonstrated advantage for temporal order or individual adaptive control. First subtotal transplant used an invalid native answer position; revised protocol awaits results.",
+      "killed": "No demonstrated advantage for temporal order or individual adaptive control. The corrected subtotal run solves all 40 clean receiver/donor/hybrid triples but transfers no native hybrid answers at the boundary across 28 blocks; block 14 shifts hybrid-minus-original logits by +0.1359 relative to same-sum control.",
       "tags": [
         "2026-12-13",
         "controls",
@@ -68,21 +68,21 @@
     {
       "id": "ConceptEyeTaxonomy",
       "family": "transformer-interpretability",
-      "status": "active",
+      "status": "experiment",
       "usefulness": "scientific",
-      "confidence": "low",
+      "confidence": "high",
       "claim": "Can ConceptEye generate a hierarchy of concept neighborhoods?",
-      "survived": "Work in progress: build taxonomy trees using ConceptEye, moving from local concept neighborhoods toward hierarchical organization.",
-      "killed": "User-described plan only; no completed implementation or taxonomy evaluation yet. Compare held-out hierarchy recovery to static clustering and fixed apertures.",
+      "survived": "8,000 nouns and 59,214 combinations in Qwen3-1.7B. Branch-category AMI is 0.175 at block 8 versus 0.120 at the embedding; branch top names match WordNet ancestry 17.7% versus 5.9% shuffled. Real compounds show greater outside-word-span novelty (0.688 vs 0.531 for matched control pairs).",
+      "killed": "Tree agreement remains modest; zero top-1 ancestry hits for branches of 101+ words, generic naming and contextual familiarity confound meaning. Static clustering is the instrument, not evidence of an adaptive eye.",
       "tags": [
         "2026-12-13",
         "taxonomy",
-        "work-in-progress"
+        "composition"
       ],
       "url": "https://github.com/anttiluode/ConceptEyeTaxonomy",
       "era": "December 13 — Pulsating heads, concept eyes and retrospective memory",
       "era_order": 225,
-      "evidence": "https://github.com/anttiluode/ConceptEyeTaxonomy"
+      "evidence": "https://github.com/anttiluode/ConceptEyeTaxonomy/blob/main/runs/report.md"
     },
     {
       "id": "BalloonWorld",
@@ -126,9 +126,9 @@
       "source": "ConceptEye",
       "target": "ConceptEyeTaxonomy",
       "type": "inherits",
-      "confidence": "low",
-      "why": "User describes the new project as taxonomy trees built with ConceptEye; implementation still being written.",
-      "evidence": "https://github.com/anttiluode/ConceptEyeTaxonomy"
+      "confidence": "high",
+      "why": "The README explicitly takes ConceptEye’s aperture and write-back into Ward clustering and names each branch with Qwen.",
+      "evidence": "https://github.com/anttiluode/ConceptEyeTaxonomy/blob/main/README.md"
     },
     {
       "source": "ConceptEye",

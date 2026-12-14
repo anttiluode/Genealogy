@@ -1,0 +1,170 @@
+{
+  "id": "december-13-14-listening-loops",
+  "title": "Concept residues, vortex thresholds and listening loops",
+  "reviewed_at": "2026-12-14",
+  "order": 226,
+  "summary": "Five missing nodes from the December 13–14 contribution list; seven reported December 14 commits across Brain III and IV. Earlier December 13 entries remain counted once; taxonomy and subtotal results update their existing records.",
+  "nodes": [
+    {
+      "id": "ConceptEyeTaxonomy2",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can the residual outside a phrase’s word span be separated into familiarity and phrase-specific information?",
+      "survived": "Among 4,464 matched non-compositional pairs, real-compound residue wins 84.12%, and 78.34% after removing the shared chunk direction. Specific-residue category cosine gain is +0.0482; patched KIND category log-probability lift is +3.631 versus −0.3744 for random residue (1,500 pairs each).",
+      "killed": "The specific patch retains an average phrase baseline; WordNet categories and random modifiers are imperfect semantic controls. Full-state kinship rho 0.2244 exceeds specific-residue rho 0.1285. One frozen model; no general semantic factorization established.",
+      "tags": [
+        "2026-12-13",
+        "composition"
+      ],
+      "url": "https://github.com/anttiluode/ConceptEyeTaxonomy2",
+      "era": "December 13–14 — Concept residue, vortices and listening loops",
+      "era_order": 226,
+      "evidence": "https://github.com/anttiluode/ConceptEyeTaxonomy2/blob/main/runs/report.md"
+    },
+    {
+      "id": "ClockfieldVortex",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "When does the winding-one amplitude-sector tail stop supporting an accumulating radial spectrum?",
+      "survived": "Modified radial tail coefficient C=(4t−2)/(1+t) predicts the end of tail-driven accumulation at τ≈0.19642857. At τ=0.05 the ratio of last threshold nodes is 15.358 versus predicted 15.360; matched threshold shooting estimates final crossing near τ≈0.20596.",
+      "killed": "Radial undamped calculation only; finite-box shifts are delicate. No new 2D evolution, useful local clock, nonlinear lifetime, or priority claim.",
+      "tags": [
+        "2026-12-13",
+        "observability"
+      ],
+      "url": "https://github.com/anttiluode/ClockfieldVortex",
+      "era": "December 13–14 — Concept residue, vortices and listening loops",
+      "era_order": 226,
+      "evidence": "https://github.com/anttiluode/ClockfieldVortex/blob/main/README.md"
+    },
+    {
+      "id": "ClockfieldAstra63",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can an actual field supply rotational transport, and can waves detect the resulting geometry?",
+      "survived": "Original nearest-neighbor force has trivial rotational transport; a curved-target tangent interaction gives the predicted κ≈1/3 index crossing. Opposite semicircle pulses nearly cancel at κ=1/3 (paired squared signal / sum of singles 0.00839 fine nonlinear grid; flat control 1.99993 standard grid). Later weak probe timing depends on the active speed law.",
+      "killed": "Winding and index depend on operator and rim; the Wilson probe is external. Annular equilibrium is not the original pinning well, and delayed effects occur while the field is still ringing. No emergent spinor or particle physics.",
+      "tags": [
+        "2026-12-13",
+        "observability"
+      ],
+      "url": "https://github.com/anttiluode/ClockfieldAstra63",
+      "era": "December 13–14 — Concept residue, vortices and listening loops",
+      "era_order": 226,
+      "evidence": "https://github.com/anttiluode/ClockfieldAstra63/blob/main/README.md"
+    },
+    {
+      "id": "AnttisBrain3",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can a transiently written trace be queried with waves after the fast state is cleared?",
+      "survived": "In the 300-trial seeded window sweep, turn-only identifies the written ring 300/300 at ticks 108–207 but 78/300 at 180–279; neither coupling gives 100/300. In the initial 90 trials direct mean-trace readout already gets 90/90, as does turn-only.",
+      "killed": "Engineered trace and decision rule; matched source triplets, overlapping windows, noise-free range. Late misread does not imply forgetting; no advantage over direct readout or autonomous learning.",
+      "tags": [
+        "2026-12-13",
+        "observability"
+      ],
+      "url": "https://github.com/anttiluode/AnttisBrain3",
+      "era": "December 13–14 — Concept residue, vortices and listening loops",
+      "era_order": 226,
+      "evidence": "https://github.com/anttiluode/AnttisBrain3/blob/main/README.md"
+    },
+    {
+      "id": "AnttisBrainIV",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can locally updated hidden gates store order that no pair of gate snapshots reveals, and can different wave probes expose it?",
+      "survived": "Exact masked rotation construction has 576 gate triples per product; any two final gates are uninformative about balanced AB versus BA with fresh hidden frames. Ordinary symmetric probe merges inverse products; adding an analyzer separates all 24 products in enumeration (ordinary 17 classes). SmolLM2-135M: linear reworded order readout 66.88%, rotation contrast 55.21%, own two-token answer 50% in all causal interventions.",
+      "killed": "Engineered finite-group sharing; product is not full history, writes must remain hidden, and multiplying matrices is cheaper. Transformer results are a separate negative transfer test, not evidence of a wave mechanism inside an LLM or arithmetic tensor theory.",
+      "tags": [
+        "2026-12-14",
+        "observability"
+      ],
+      "url": "https://github.com/anttiluode/AnttisBrainIV",
+      "era": "December 13–14 — Concept residue, vortices and listening loops",
+      "era_order": 226,
+      "evidence": "https://github.com/anttiluode/AnttisBrainIV/blob/main/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "ConceptEyeTaxonomy",
+      "target": "ConceptEyeTaxonomy2",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Explicitly reuses Taxonomy’s word and compound cache, and separates the common chunk direction and specific residue.",
+      "evidence": "https://github.com/anttiluode/ConceptEyeTaxonomy2/blob/main/README.md"
+    },
+    {
+      "source": "ClockfieldRedux",
+      "target": "ClockfieldVortex",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Uses the original Redux radial routines to study the amplitude-sector spectral thresholds.",
+      "evidence": "https://github.com/anttiluode/ClockfieldVortex/blob/main/README.md"
+    },
+    {
+      "source": "ClockfieldMeetsGeometricNeuron",
+      "target": "ClockfieldAstra63",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "Re-runs the original pinned vortex and demonstrates that winding does not uniquely fix the chosen probe index.",
+      "evidence": "https://github.com/anttiluode/ClockfieldAstra63/blob/main/README.md"
+    },
+    {
+      "source": "ClockfieldRedux",
+      "target": "ClockfieldAstra63",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "README identifies Redux as source of the separate radial solver.",
+      "evidence": "https://github.com/anttiluode/ClockfieldAstra63/blob/main/README.md"
+    },
+    {
+      "source": "ClockfieldAstra63",
+      "target": "AnttisBrain3",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "README explicitly describes the three-ring toy as a reduced model inspired by the curved-target wave experiment.",
+      "evidence": "https://github.com/anttiluode/AnttisBrain3/blob/main/README.md"
+    },
+    {
+      "source": "AnttisBrain3",
+      "target": "AnttisBrainIV",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "README links the earlier hosted listening loop in Brain3; IV extends it with group-valued history and complementary probes.",
+      "evidence": "https://github.com/anttiluode/AnttisBrainIV/blob/main/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec14-probe-dependent-history",
+      "title": "Stored history is not identical to what a particular probe can read",
+      "description": "Vortex transport, ring timing and complementary rotation probes distinguish a state’s information from what a receiver can observe. The toy-state success does not imply improved LLM decoding.",
+      "nodes": [
+        "ClockfieldAstra63",
+        "AnttisBrain3",
+        "AnttisBrainIV"
+      ]
+    },
+    {
+      "id": "dec14-phrase-specific-residue",
+      "title": "Remove the shared component, then test what remains",
+      "description": "Matched random-modifier controls and held-out chunk-direction subtraction distinguish compound familiarity from phrase-related residual evidence.",
+      "nodes": [
+        "ConceptEyeTaxonomy",
+        "ConceptEyeTaxonomy2"
+      ]
+    }
+  ]
+}

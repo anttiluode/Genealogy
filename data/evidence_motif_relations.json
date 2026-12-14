@@ -1118,5 +1118,26 @@
   },
   "dec11-ubm-bridge-null": {
     "dec08-11-pooling-content": "limits"
+  },
+  "dec13-taxonomy-branch-and-compound": {
+    "dec14-phrase-specific-residue": "supports"
+  },
+  "dec13-specific-residue": {
+    "dec14-phrase-specific-residue": "supports"
+  },
+  "dec13-subtotal-transfer-null": {
+    "dec13-steering-versus-executive-control": "limits"
+  },
+  "dec13-clockfield-transport-probes": {
+    "dec14-probe-dependent-history": "supports"
+  },
+  "dec13-echo-window": {
+    "dec14-probe-dependent-history": "supports"
+  },
+  "dec14-listening-loop": {
+    "dec14-probe-dependent-history": "supports"
+  },
+  "dec14-transformer-rotation-null": {
+    "dec14-probe-dependent-history": "limits"
   }
 }

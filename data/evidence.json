@@ -203,7 +203,7 @@
     "metrics": [
       {
         "name": "median first query after rapid switch MSE",
-        "treatment": 0.000015198,
+        "treatment": 1.5198e-05,
         "control": 0.016539331,
         "comparison": "FusionMachine vs generic RNN"
       },
@@ -215,7 +215,7 @@
       },
       {
         "name": "median training-query MSE",
-        "treatment": 0.000011991,
+        "treatment": 1.1991e-05,
         "control": 0.000383249,
         "comparison": "FusionMachine vs generic RNN"
       },
@@ -2826,15 +2826,15 @@
     "metrics": [
       {
         "name": "held-out tanh probe prediction error",
-        "value": 5e-8
+        "value": 5e-08
       },
       {
         "name": "general-gauge invariant grammar distance",
-        "value": 3.5e-8
+        "value": 3.5e-08
       },
       {
         "name": "orthogonal-gauge invariant grammar distance",
-        "value": 1.2e-8
+        "value": 1.2e-08
       },
       {
         "name": "same-endpoint A-vs-B held-out R2",
@@ -2846,11 +2846,11 @@
       },
       {
         "name": "invariant grammar distance A vs gauged A",
-        "value": 3.7e-8
+        "value": 3.7e-08
       },
       {
         "name": "residual/shared-gauge eigenvalue grammar distance",
-        "value": 5.1e-8
+        "value": 5.1e-08
       },
       {
         "name": "per-interface gauge eigenvalue grammar distance",
@@ -3129,7 +3129,7 @@
       },
       {
         "name": "mean native minus crossed cosine",
-        "value": 0.00009612507710260859,
+        "value": 9.612507710260859e-05,
         "comparison": "small positive margin; insufficient for all-criteria gate"
       },
       {
@@ -4204,7 +4204,7 @@
       },
       {
         "name": "absolute main adaptive-versus-threshold-only MSE difference",
-        "value": 0.00000191455,
+        "value": 1.91455e-06,
         "display": "95% paired interval [-0.0000128747, 0.0000159265]"
       },
       {
@@ -4613,7 +4613,7 @@
       {
         "name": "maximum harmonic Laplacian, weighted / unweighted",
         "value": [
-          0.000001,
+          1e-06,
           0.87
         ]
       }
@@ -5941,7 +5941,7 @@
     "metrics": [
       {
         "name": "max complex ratio identity error",
-        "value": 0.0000011
+        "value": 1.1e-06
       },
       {
         "name": "seed 41 raw paired classification",
@@ -6318,7 +6318,7 @@
     "metrics": [
       {
         "name": "72B and 896B phase-indexed 64-rewrite MSE",
-        "value": 0.00002016
+        "value": 2.016e-05
       },
       {
         "name": "48B float exact keyed delta MSE",
@@ -6414,7 +6414,7 @@
       },
       {
         "name": "first-order repeat-16 drift",
-        "treatment": 0.0000010145873,
+        "treatment": 1.0145873e-06,
         "control": 0.0080028639,
         "comparison": "raw calibrated vs RMS reference"
       },
@@ -6456,7 +6456,7 @@
     "metrics": [
       {
         "name": "SGD Q/K charge identity residual",
-        "value": 5e-8
+        "value": 5e-08
       },
       {
         "name": "first-order cancellation residual",
@@ -8836,7 +8836,7 @@
       },
       {
         "name": "energy-force max check error",
-        "treatment": 2.0688377677657854e-9
+        "treatment": 2.0688377677657854e-09
       }
     ],
     "controls": [
@@ -11951,7 +11951,7 @@
       },
       {
         "name": "smallest normalized observation singular value, delta=0.0001",
-        "value": 0.00000725
+        "value": 7.25e-06
       }
     ],
     "controls": [
@@ -16021,11 +16021,11 @@
     "metrics": [
       {
         "name": "max RK4 relative error",
-        "value": 0.0000016
+        "value": 1.6e-06
       },
       {
         "name": "isometry relative change",
-        "value": 7e-7
+        "value": 7e-07
       },
       {
         "name": "nonisometric stretch relative change",
@@ -16033,7 +16033,7 @@
       },
       {
         "name": "same speed different turning clock difference",
-        "value": 0.000005
+        "value": 5e-06
       },
       {
         "name": "clock speed bit accuracy",
@@ -17885,5 +17885,328 @@
     "motifs": [
       "dec08-11-pooling-content"
     ]
+  },
+  {
+    "id": "dec13-taxonomy-branch-and-compound",
+    "node": "ConceptEyeTaxonomy",
+    "claim": "Qwen geometry and readback contain partial taxonomy and compound structure.",
+    "design": "8,000 nouns and 59,214 combinations, Ward tree at block 8; category agreement and matched modifier controls.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "block 8 AMI",
+        "value": 0.175
+      },
+      {
+        "name": "embedding AMI",
+        "value": 0.12
+      },
+      {
+        "name": "branch top-1 ancestry",
+        "value": 0.177
+      },
+      {
+        "name": "shuffled ancestry",
+        "value": 0.059
+      },
+      {
+        "name": "WordNet pair novelty",
+        "value": 0.688
+      },
+      {
+        "name": "control pair novelty",
+        "value": 0.531
+      }
+    ],
+    "controls": [
+      "embedding tree",
+      "shuffled branch names",
+      "same-head random modifiers"
+    ],
+    "limitations": [
+      "Generic high-level labels and moderate clustering agreement; no adaptive aperture test."
+    ],
+    "source": "https://github.com/anttiluode/ConceptEyeTaxonomy/blob/main/runs/report.md",
+    "motifs": [
+      "dec14-phrase-specific-residue"
+    ],
+    "held_out": false,
+    "external_data": true
+  },
+  {
+    "id": "dec13-specific-residue",
+    "node": "ConceptEyeTaxonomy2",
+    "claim": "Phrase-specific residue carries category evidence after subtracting a held-out chunk direction.",
+    "design": "4,464 matched non-compositional pairs for geometric comparison; 1,500 of each compound type for readback. Chunk direction estimated from disjoint last words.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "non-compositional original residue wins",
+        "value": 0.8412
+      },
+      {
+        "name": "specific residue wins",
+        "value": 0.7834
+      },
+      {
+        "name": "specific category cosine gain",
+        "value": 0.0482
+      },
+      {
+        "name": "specific KIND lift",
+        "value": 3.631
+      },
+      {
+        "name": "random KIND lift",
+        "value": -0.3744
+      },
+      {
+        "name": "specific kinship rho",
+        "value": 0.1285
+      },
+      {
+        "name": "full-state kinship rho",
+        "value": 0.2244
+      }
+    ],
+    "controls": [
+      "same-head random modifiers",
+      "shared chunk subtraction",
+      "random outside-span patch",
+      "full state"
+    ],
+    "limitations": [
+      "Readback adds residue to an average phrase baseline. One model, imperfect WordNet categories; not proof of uniquely separated meaning."
+    ],
+    "source": "https://github.com/anttiluode/ConceptEyeTaxonomy2/blob/main/runs/report.md",
+    "motifs": [
+      "dec14-phrase-specific-residue"
+    ],
+    "held_out": true,
+    "external_data": true
+  },
+  {
+    "id": "dec13-subtotal-transfer-null",
+    "node": "PulsatingConceptHead2",
+    "claim": "Boundary patching transfers a donor subtotal into a new final calculation.",
+    "design": "Corrected native-answer prompt; 40 receiver/donor/literal-hybrid triples all clean-correct; sweep 28 block boundaries.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "clean eligible triples",
+        "value": 40
+      },
+      {
+        "name": "native hybrid boundary successes",
+        "value": 0
+      },
+      {
+        "name": "block 14 extra hybrid-minus-original logit shift",
+        "value": 0.1359
+      }
+    ],
+    "controls": [
+      "same-sum patch",
+      "self patch",
+      "answer-site donor patch"
+    ],
+    "limitations": [
+      "Repeated terms; null specific to this prompt, site and intervention. Initial prompt was invalid."
+    ],
+    "source": "https://github.com/anttiluode/PulsatingConceptHead2/blob/main/runs/transplant_v2/transplant.md",
+    "motifs": [
+      "dec13-steering-versus-executive-control"
+    ],
+    "held_out": false,
+    "external_data": false
+  },
+  {
+    "id": "dec13-vortex-radial-thresholds",
+    "node": "ClockfieldVortex",
+    "claim": "The modified winding-one radial sector has distinct accumulation and last-bound-state thresholds.",
+    "design": "Asymptotic inverse-square coefficient and threshold shooting with finite-box eigenvalues.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "tail threshold tau",
+        "value": 0.19642857
+      },
+      {
+        "name": "observed node ratio",
+        "value": 15.358
+      },
+      {
+        "name": "predicted node ratio",
+        "value": 15.36
+      },
+      {
+        "name": "estimated final crossing tau",
+        "value": 0.20596
+      }
+    ],
+    "controls": [
+      "tau=0 global vortex baseline",
+      "mesh and radius sweeps"
+    ],
+    "limitations": [
+      "Undamped radial sector; tiny finite-box shifts, no 2D evolution."
+    ],
+    "source": "https://github.com/anttiluode/ClockfieldVortex/blob/main/README.md",
+    "motifs": [],
+    "held_out": false,
+    "external_data": false
+  },
+  {
+    "id": "dec13-clockfield-transport-probes",
+    "node": "ClockfieldAstra63",
+    "claim": "Which transport is supplied by the interaction changes the probe index and pulse cancellation.",
+    "design": "Pinned disk force derivative, curved-target tangent links, annular two-path wave packets.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "original force polar rotation flux",
+        "value": 0
+      },
+      {
+        "name": "fine nonlinear paired squared signal / sum singles",
+        "value": 0.00839
+      },
+      {
+        "name": "flat standard-grid ratio",
+        "value": 1.99993
+      }
+    ],
+    "controls": [
+      "flat target",
+      "rim counterfactual",
+      "phase removal",
+      "frozen speed law"
+    ],
+    "limitations": [
+      "External Wilson operator; compared wave ratios use different grids; annulus not original pinned disk, transient ringing."
+    ],
+    "source": "https://github.com/anttiluode/ClockfieldAstra63/blob/main/README.md",
+    "motifs": [
+      "dec14-probe-dependent-history"
+    ],
+    "held_out": false,
+    "external_data": false
+  },
+  {
+    "id": "dec13-echo-window",
+    "node": "AnttisBrain3",
+    "claim": "The same retained trace can be identified or misidentified solely by changing the probe window.",
+    "design": "100 parameter settings × 3 source rings, identical written states copied for each condition.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "early turn-only correct",
+        "value": 300
+      },
+      {
+        "name": "late turn-only correct",
+        "value": 78
+      },
+      {
+        "name": "neither correct",
+        "value": 100
+      },
+      {
+        "name": "initial direct-trace correct of 90",
+        "value": 90
+      }
+    ],
+    "controls": [
+      "turn-only",
+      "inertia-only",
+      "neither",
+      "direct trace",
+      "rotated trace"
+    ],
+    "limitations": [
+      "Noise-free, matched settings and overlapping time windows; simple direct trace already solves task."
+    ],
+    "source": "https://github.com/anttiluode/AnttisBrain3/blob/main/README.md",
+    "motifs": [
+      "dec14-probe-dependent-history"
+    ],
+    "held_out": false,
+    "external_data": false
+  },
+  {
+    "id": "dec14-listening-loop",
+    "node": "AnttisBrainIV",
+    "claim": "A complementary active probe distinguishes products ambiguous under a symmetric receiver.",
+    "design": "Enumerate 24 proper signed permutation rotations; 576 masked triples per product; a fixed Gaussian launch with and without fourth rotation.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "ordinary return classes",
+        "value": 17
+      },
+      {
+        "name": "combined return classes",
+        "value": 24
+      },
+      {
+        "name": "minimum Euclidean separation",
+        "value": 0.2206
+      }
+    ],
+    "controls": [
+      "inverse-product ambiguity",
+      "gate cuts",
+      "magnitude readout"
+    ],
+    "limitations": [
+      "Engineered secret sharing with hidden fresh frames, product compresses histories; no computational advantage over multiplying gates."
+    ],
+    "source": "https://github.com/anttiluode/AnttisBrainIV/blob/main/README.md",
+    "motifs": [
+      "dec14-probe-dependent-history"
+    ],
+    "held_out": false,
+    "external_data": false
+  },
+  {
+    "id": "dec14-transformer-rotation-null",
+    "node": "AnttisBrainIV",
+    "claim": "Noncommuting rotation contrast improves word-order readout or causal use in a frozen transformer.",
+    "design": "SmolLM2-135M block 22 at three split seeds, 64 training pairs and 40 held-out word pairs per seed; separate causal intervention.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "linear original accuracy %",
+        "value": 99.38
+      },
+      {
+        "name": "linear reworded accuracy %",
+        "value": 66.88
+      },
+      {
+        "name": "MLP rotation contrast reworded accuracy %",
+        "value": 55.21
+      },
+      {
+        "name": "causal two-token accuracy %",
+        "value": 50
+      }
+    ],
+    "controls": [
+      "linear decoder",
+      "quadratic kernel",
+      "unchanged MLP",
+      "single-plane control",
+      "random intervention"
+    ],
+    "limitations": [
+      "Repetition distance may solve task; test word pairs can recur across seeds; single-model test; calibration exploratory."
+    ],
+    "source": "https://github.com/anttiluode/AnttisBrainIV/blob/main/TRANSFORMER.md",
+    "motifs": [
+      "dec14-probe-dependent-history"
+    ],
+    "held_out": true,
+    "external_data": false
   }
 ]
