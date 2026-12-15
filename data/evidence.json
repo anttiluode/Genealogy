@@ -18208,5 +18208,109 @@
     ],
     "held_out": true,
     "external_data": false
+  },
+  {
+    "id": "dec14-motorcircuitllm2",
+    "node": "MotorCircuitLLM2",
+    "claim": "Does a readable compass plane implement turning?",
+    "design": "Recorded frozen Qwen3-1.7B experiments; Explicit heading plane cosine 0.980; turn prompts align 0.978 with the start, not the endpoint. Mean prefix shift improves final answers from 5/32 to 21/32; equal-norm random shift 5/32. Text-heading loop stops correctly 64/64 but shortest paths only 40/64, with no correct first right among 24 unique-right cases.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "baseline correct final /32",
+        "value": 5
+      },
+      {
+        "name": "prefix shift correct final /32",
+        "value": 21
+      },
+      {
+        "name": "random shift correct final /32",
+        "value": 5
+      },
+      {
+        "name": "text loop correct stops /64",
+        "value": 64
+      },
+      {
+        "name": "shortest stops /64",
+        "value": 40
+      },
+      {
+        "name": "correct first right /24",
+        "value": 0
+      }
+    ],
+    "controls": [
+      "equal-norm random shift",
+      "text baseline"
+    ],
+    "limitations": [
+      "Simple reflection fails; prefix shift is exploratory and fails toward/away transfer. The closed-loop replay has fixed wording and left-first action bias; arrival alone does not establish a motor controller."
+    ],
+    "source": "https://github.com/anttiluode/MotorCircuitLLM2/blob/main/README.md",
+    "motifs": [
+      "dec14-language-body-contract"
+    ],
+    "held_out": true,
+    "external_data": false
+  },
+  {
+    "id": "dec14-motorcircuitllm2claude",
+    "node": "MotorCircuitLLM2Claude",
+    "claim": "Can a fixed compass readout and separate heading ring close the motor loop?",
+    "design": "Recorded frozen Qwen3-1.7B experiments; Run 3 plane + ring: 25/32 walks versus 11/32 text, 1/32 shuffled plane and 0/32 no ring. Direct compass wording: 22/22. Two-token sensory projector reports held-out objects 376/384 versus 58/384 text, and 94/96 after secret spins versus 9/96.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "ring walks /32",
+        "value": 25
+      },
+      {
+        "name": "text walks /32",
+        "value": 11
+      },
+      {
+        "name": "shuffled walks /32",
+        "value": 1
+      },
+      {
+        "name": "no-ring walks /32",
+        "value": 0
+      },
+      {
+        "name": "felt location /384",
+        "value": 376
+      },
+      {
+        "name": "text location /384",
+        "value": 58
+      },
+      {
+        "name": "felt after spins /96",
+        "value": 94
+      },
+      {
+        "name": "text after spins /96",
+        "value": 9
+      },
+      {
+        "name": "between angles /48",
+        "value": 13
+      }
+    ],
+    "controls": [
+      "shuffled plane and no ring",
+      "text baseline"
+    ],
+    "limitations": [
+      "Untrained side 144/288, turn 128/288 (always left), and between-angle 13/48; trained-format sensation is not general reasoning. Indirect cues only 3/10 without thinking, 6/10 after thinking. Exact rotation is external."
+    ],
+    "source": "https://github.com/anttiluode/MotorCircuitLLM2Claude/blob/main/README.md",
+    "motifs": [
+      "dec14-language-body-contract"
+    ],
+    "held_out": true,
+    "external_data": false
   }
 ]

@@ -1,0 +1,225 @@
+{
+  "id": "december-14-read-rotate-act",
+  "title": "Read, rotate, act and build",
+  "reviewed_at": "2026-12-15",
+  "order": 227,
+  "summary": "Seven previously unread repositories from December 14; AnttisBrainIV already has a curated node. Commit counts were not provided for these seven.",
+  "nodes": [
+    {
+      "id": "MotorCircuitLLM2",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Does a readable compass plane implement turning?",
+      "survived": "Explicit heading plane cosine 0.980; turn prompts align 0.978 with the start, not the endpoint. Mean prefix shift improves final answers from 5/32 to 21/32; equal-norm random shift 5/32. Text-heading loop stops correctly 64/64 but shortest paths only 40/64, with no correct first right among 24 unique-right cases.",
+      "killed": "Simple reflection fails; prefix shift is exploratory and fails toward/away transfer. The closed-loop replay has fixed wording and left-first action bias; arrival alone does not establish a motor controller.",
+      "tags": [
+        "2026-12-14",
+        "embodiment"
+      ],
+      "url": "https://github.com/anttiluode/MotorCircuitLLM2",
+      "era": "December 14 — Read, rotate, act and build",
+      "era_order": 227,
+      "evidence": "https://github.com/anttiluode/MotorCircuitLLM2/blob/main/README.md"
+    },
+    {
+      "id": "MotorCircuitLLM2Claude",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can a fixed compass readout and separate heading ring close the motor loop?",
+      "survived": "Run 3 plane + ring: 25/32 walks versus 11/32 text, 1/32 shuffled plane and 0/32 no ring. Direct compass wording: 22/22. Two-token sensory projector reports held-out objects 376/384 versus 58/384 text, and 94/96 after secret spins versus 9/96.",
+      "killed": "Untrained side 144/288, turn 128/288 (always left), and between-angle 13/48; trained-format sensation is not general reasoning. Indirect cues only 3/10 without thinking, 6/10 after thinking. Exact rotation is external.",
+      "tags": [
+        "2026-12-14",
+        "embodiment"
+      ],
+      "url": "https://github.com/anttiluode/MotorCircuitLLM2Claude",
+      "era": "December 14 — Read, rotate, act and build",
+      "era_order": 227,
+      "evidence": "https://github.com/anttiluode/MotorCircuitLLM2Claude/blob/main/README.md"
+    },
+    {
+      "id": "QwenDungeon",
+      "family": "continuous-agents",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "medium",
+      "claim": "Can frozen Qwen agents choose quests and exchange knowledge using an external body?",
+      "survived": "Three agents get decoded sensation sentences, choose goals and dialogue; named known objects propagate to another memory. Ring steers and breadth-first search routes through rooms.",
+      "killed": "Engineered visibility, quest and inventory rules; offline tiny-model tests check plumbing, not autonomous task quality. No pixel vision.",
+      "tags": [
+        "2026-12-14",
+        "embodiment"
+      ],
+      "url": "https://github.com/anttiluode/QwenDungeon",
+      "era": "December 14 — Read, rotate, act and build",
+      "era_order": 227,
+      "evidence": "https://github.com/anttiluode/QwenDungeon/blob/main/README.md"
+    },
+    {
+      "id": "QwenWarehouse",
+      "family": "continuous-agents",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "medium",
+      "claim": "Can a small frozen model dispatch work while exact geometry handles motion?",
+      "survived": "Four workers choose items and aisles from orders, keep shelf memories, talk and deliver. Dock records throughput, wait and abandonment; the body handles pathfinding and pickup.",
+      "killed": "No pixel vision, learned navigation or reported controlled throughput benchmark. Model can duplicate tasks, wait unnecessarily and repeat speech.",
+      "tags": [
+        "2026-12-14",
+        "embodiment"
+      ],
+      "url": "https://github.com/anttiluode/QwenWarehouse",
+      "era": "December 14 — Read, rotate, act and build",
+      "era_order": 227,
+      "evidence": "https://github.com/anttiluode/QwenWarehouse/blob/main/README.md"
+    },
+    {
+      "id": "OneMoreFish",
+      "family": "continuous-agents",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "medium",
+      "claim": "Can the agent/body split support a persistent simulated winter?",
+      "survived": "Four maintenance robots share one frozen model with separate short memories; valid choices can select fishing, helping or returning. Optional sensation projector, seeded offline cast, weather drift, charge and rescue rules.",
+      "killed": "Movement, energy, threats, news and some dialogue are scripted; fallback is not model behavior. No across-season learning, pixel vision or controlled model-quality result.",
+      "tags": [
+        "2026-12-14",
+        "embodiment"
+      ],
+      "url": "https://github.com/anttiluode/OneMoreFish",
+      "era": "December 14 — Read, rotate, act and build",
+      "era_order": 227,
+      "evidence": "https://github.com/anttiluode/OneMoreFish/blob/main/README.md"
+    },
+    {
+      "id": "InnerSpace",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "medium",
+      "claim": "Can a frozen Qwen explore its own residual-space concept landscape?",
+      "survived": "Explorer walks in planes of the 2048-dimensional block-8 space of 8,000 nouns, reads spots by residual writeback and compares LISTEN steering with clean and equal-size random directions.",
+      "killed": "README reports offline tiny-model plumbing and exact geometry tests only; no Qwen3-1.7B flight benchmark reported there. Naming crossings are instrument events, not discoveries by themselves.",
+      "tags": [
+        "2026-12-14",
+        "embodiment"
+      ],
+      "url": "https://github.com/anttiluode/InnerSpace",
+      "era": "December 14 — Read, rotate, act and build",
+      "era_order": 227,
+      "evidence": "https://github.com/anttiluode/InnerSpace/blob/main/README.md"
+    },
+    {
+      "id": "Builder",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "practical",
+      "confidence": "medium",
+      "claim": "Can discrete model choices modify a procedural landscape that evolves without the builder?",
+      "survived": "Living landscapes include a fixed circuit bench where the supplied Divide operation changes half-rate score from 30/40 to 40/40; Qwen receives measured trials and chooses constrained edits. InnerSpace-inspired mode mixes procedural strokes using block-8 anchor similarities.",
+      "killed": "Circuit primitives and wiring are provided; demo search is not Qwen. No evidence that the frozen model invents counting, general circuits or code; no pixel vision.",
+      "tags": [
+        "2026-12-14",
+        "embodiment"
+      ],
+      "url": "https://github.com/anttiluode/Builder",
+      "era": "December 14 — Read, rotate, act and build",
+      "era_order": 227,
+      "evidence": "https://github.com/anttiluode/Builder/blob/main/living/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "QwenMotorCircuit",
+      "target": "MotorCircuitLLM2",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "Re-evaluates restricted direction-token scores using parsed final answers and explicit geometry.",
+      "evidence": "https://github.com/anttiluode/MotorCircuitLLM2/blob/main/README.md"
+    },
+    {
+      "source": "MotorCircuitLLM2",
+      "target": "MotorCircuitLLM2Claude",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "Moves exact heading and rotation into a 64-neuron Fourier-shifted ring; tests a trained sensory interface.",
+      "evidence": "https://github.com/anttiluode/MotorCircuitLLM2Claude/blob/main/README.md"
+    },
+    {
+      "source": "MotorCircuitLLM2Claude",
+      "target": "QwenDungeon",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Uses the trained two-token sensation projector and heading ring.",
+      "evidence": "https://github.com/anttiluode/QwenDungeon/blob/main/README.md"
+    },
+    {
+      "source": "MotorCircuitLLM2Claude",
+      "target": "QwenWarehouse",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Uses the same sensation projector and ring; separates messy language decisions from exact movement.",
+      "evidence": "https://github.com/anttiluode/QwenWarehouse/blob/main/README.md"
+    },
+    {
+      "source": "QwenWarehouse",
+      "target": "OneMoreFish",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "README credits Warehouse sensory and model helpers; extends them to a hybrid energy-constrained simulation.",
+      "evidence": "https://github.com/anttiluode/OneMoreFish/blob/main/README.md"
+    },
+    {
+      "source": "ConceptEyeTaxonomy2",
+      "target": "InnerSpace",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Reuses taxonomy word map and category names; reads and writes block-8 directions.",
+      "evidence": "https://github.com/anttiluode/InnerSpace/blob/main/README.md"
+    },
+    {
+      "source": "InnerSpace",
+      "target": "Builder",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Explicitly inspired by InnerSpace block-8 concept readout; does not replay its map or logs.",
+      "evidence": "https://github.com/anttiluode/Builder/blob/main/living/README.md"
+    },
+    {
+      "source": "MotorCircuitLLM2Claude",
+      "target": "InnerSpace",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The explorer reuses the heading ring for local planes in residual space.",
+      "evidence": "https://github.com/anttiluode/InnerSpace/blob/main/README.md"
+    },
+    {
+      "source": "QwenDungeon",
+      "target": "QwenWarehouse",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Both use the same ring/projector motor architecture with different application rules.",
+      "evidence": "https://github.com/anttiluode/QwenWarehouse/blob/main/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec14-language-body-contract",
+      "title": "Separate language decisions from exact state and action",
+      "description": "Readable geometric state does not guarantee a usable policy. Explicit bodies supply turns and trajectories while Qwen chooses language-level goals; simulations test the interface, not general autonomous intelligence.",
+      "nodes": [
+        "MotorCircuitLLM2",
+        "MotorCircuitLLM2Claude",
+        "QwenDungeon",
+        "QwenWarehouse",
+        "OneMoreFish",
+        "InnerSpace",
+        "Builder"
+      ]
+    }
+  ]
+}

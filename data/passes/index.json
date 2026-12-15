@@ -730,5 +730,9 @@
   {
     "path": "december-13-14-listening-loops.json",
     "enabled": true
+  },
+  {
+    "path": "december-14-read-rotate-act.json",
+    "enabled": true
   }
 ]

@@ -1139,5 +1139,11 @@
   },
   "dec14-transformer-rotation-null": {
     "dec14-probe-dependent-history": "limits"
+  },
+  "dec14-motorcircuitllm2": {
+    "dec14-language-body-contract": "supports"
+  },
+  "dec14-motorcircuitllm2claude": {
+    "dec14-language-body-contract": "supports"
   }
 }
