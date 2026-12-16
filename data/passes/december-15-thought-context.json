@@ -1,0 +1,109 @@
+{
+  "id": "december-15-thought-context",
+  "title": "Thought operations, selective retention and context lenses",
+  "reviewed_at": "2026-12-16",
+  "order": 228,
+  "summary": "December 15: ThoughtBuilder 17, ProprioceptionQwen 10, Another 9, Genealogy maintenance 1; 37 reported commits, 3 new research nodes.",
+  "nodes": [
+    {
+      "id": "ThoughtBuilder",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can a frozen model select useful thought operations using a geometric loop alarm?",
+      "survived": "Across two rewind runs Question improves valid escape over other operations by +0.26 and +0.15; model chooses Zoom out 91–92% in blind runs and its actual choice underperforms the mean by −0.07 and −0.13.",
+      "killed": "Alarm fires on 79–83% of random-operation steps; sense probe fails preregistered threshold; candidate ranking does not beat random. No autonomous executive control.",
+      "tags": [
+        "2026-12-15",
+        "context"
+      ],
+      "url": "https://github.com/anttiluode/ThoughtBuilder",
+      "era": "December 15 — Thought operations, selective retention and context lenses",
+      "era_order": 228,
+      "evidence": "https://github.com/anttiluode/ThoughtBuilder/blob/main/README.md"
+    },
+    {
+      "id": "ProprioceptionQwen",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can a frozen model selectively carry a concept through identical visible text?",
+      "survived": "With prompt attention cut, clue selection shifts logits +1.27 [0.95,1.59], positive in 8/8 sentences; sealed control zero. Held-out slot intervention raises two-choice accuracy from 0.59 to 0.69.",
+      "killed": "Only 24 words; trace may reflect attention rather than deliberate retention. Slot top-token success 0.5%, below usable-memory criterion.",
+      "tags": [
+        "2026-12-15",
+        "context"
+      ],
+      "url": "https://github.com/anttiluode/ProprioceptionQwen",
+      "era": "December 15 — Thought operations, selective retention and context lenses",
+      "era_order": 228,
+      "evidence": "https://github.com/anttiluode/ProprioceptionQwen/blob/main/README.md"
+    },
+    {
+      "id": "Another",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can local averaging and semantic shifts of passage activations change retelling without changing the source text?",
+      "survived": "At layer 14 zoom-all cosine 0.681→0.729 versus exact-angle random 0.681→0.902. Random preserves story; local averaging loses detail progressively and preserves more structure than shuffled averaging at similar cosine. Semantic pan introduces storm.",
+      "killed": "One passage and layer; shuffle also survives downstream; no general semantic scale or novelty claim. Original zoo transfer was a fixed fixture.",
+      "tags": [
+        "2026-12-15",
+        "context"
+      ],
+      "url": "https://github.com/anttiluode/Another",
+      "era": "December 15 — Thought operations, selective retention and context lenses",
+      "era_order": 228,
+      "evidence": "https://github.com/anttiluode/Another/blob/main/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "OffsetResolvedJspaceLens",
+      "target": "ProprioceptionQwen",
+      "type": "inherits",
+      "confidence": "medium",
+      "why": "README explicitly reuses offset lens slices.",
+      "evidence": "https://github.com/anttiluode/ProprioceptionQwen/blob/main/README.md"
+    },
+    {
+      "source": "SelfSteeringAI",
+      "target": "ProprioceptionQwen",
+      "type": "inherits",
+      "confidence": "medium",
+      "why": "README identifies SelfSteeringAI as a starting point, not a replication.",
+      "evidence": "https://github.com/anttiluode/ProprioceptionQwen/blob/main/README.md"
+    },
+    {
+      "source": "Builder",
+      "target": "ThoughtBuilder",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Conceptual extension of building into thought space; code ancestry not established.",
+      "evidence": "https://github.com/anttiluode/ThoughtBuilder/blob/main/README.md"
+    },
+    {
+      "source": "ThoughtBuilder",
+      "target": "Another",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Shared local model environment and interest in abstraction; context lens edits states rather than choosing a text operation.",
+      "evidence": "https://github.com/anttiluode/Another/blob/main/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec15-read-versus-control",
+      "title": "Reading internal state is not the same as controlling it",
+      "description": "Thought operation selection fails despite useful individual operations; selective carry is measurable but weak; structured context edits survive where random perturbations wash out.",
+      "nodes": [
+        "ThoughtBuilder",
+        "ProprioceptionQwen",
+        "Another"
+      ]
+    }
+  ]
+}
