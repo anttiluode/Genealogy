@@ -302,7 +302,9 @@
     "default_branch": "main",
     "size": 385,
     "visibility": "public",
-    "description": "",
+    "description": "Astra",
+    "created_at": "2026-12-15T16:14:52Z",
+    "updated_at": "2026-12-15T19:35:42Z",
     "inventory_status": "reviewed"
   },
   {
@@ -1153,17 +1155,6 @@
     "inventory_status": "reviewed"
   },
   {
-    "name": "Clockfield_Gemini",
-    "url": "https://github.com/anttiluode/Clockfield_Gemini",
-    "default_branch": "main",
-    "size": 445,
-    "visibility": "public",
-    "description": "Sonnet compares our clockfield theory to scientists growing crystals inside neurons.",
-    "created_at": "2026-04-08T17:00:55Z",
-    "updated_at": "2026-04-08T17:01:36Z",
-    "inventory_status": "unread"
-  },
-  {
     "name": "Clockfield-Anti-Radar-Jamming-Attention",
     "url": "https://github.com/anttiluode/Clockfield-Anti-Radar-Jamming-Attention",
     "default_branch": "main",
@@ -1172,6 +1163,17 @@
     "description": "Perhaps is jamming resistant. ",
     "created_at": "2026-03-31T04:35:35Z",
     "updated_at": "2026-03-31T04:38:20Z",
+    "inventory_status": "unread"
+  },
+  {
+    "name": "Clockfield_Gemini",
+    "url": "https://github.com/anttiluode/Clockfield_Gemini",
+    "default_branch": "main",
+    "size": 445,
+    "visibility": "public",
+    "description": "Sonnet compares our clockfield theory to scientists growing crystals inside neurons.",
+    "created_at": "2026-04-08T17:00:55Z",
+    "updated_at": "2026-04-08T17:01:36Z",
     "inventory_status": "unread"
   },
   {
@@ -2729,7 +2731,7 @@
     "name": "Genealogy",
     "url": "https://github.com/anttiluode/Genealogy",
     "default_branch": "main",
-    "size": 8356,
+    "size": 8925,
     "visibility": "public",
     "description": "My repo genealogy. Sol repo. ",
     "created_at": "2026-09-15T14:42:27Z",
@@ -2781,17 +2783,6 @@
     "inventory_status": "unread"
   },
   {
-    "name": "GeometricNeuron_V20",
-    "url": "https://github.com/anttiluode/GeometricNeuron_V20",
-    "default_branch": "main",
-    "size": 186,
-    "visibility": "public",
-    "description": "A curation of older ones by opus 48",
-    "created_at": "2026-06-30T02:53:15Z",
-    "updated_at": "2026-07-01T05:25:11Z",
-    "inventory_status": "reviewed"
-  },
-  {
     "name": "GeometricNeuron10",
     "url": "https://github.com/anttiluode/GeometricNeuron10",
     "default_branch": "main",
@@ -2800,6 +2791,17 @@
     "description": "Weird take by opus. ",
     "created_at": "2026-06-27T15:45:27Z",
     "updated_at": "2026-06-27T17:33:20Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "GeometricNeuron_V20",
+    "url": "https://github.com/anttiluode/GeometricNeuron_V20",
+    "default_branch": "main",
+    "size": 186,
+    "visibility": "public",
+    "description": "A curation of older ones by opus 48",
+    "created_at": "2026-06-30T02:53:15Z",
+    "updated_at": "2026-07-01T05:25:11Z",
     "inventory_status": "reviewed"
   },
   {
@@ -4328,7 +4330,7 @@
     "visibility": "public",
     "description": "Opus 55",
     "created_at": "2026-12-06T07:35:07Z",
-    "updated_at": "2026-12-07T07:24:01Z",
+    "updated_at": "2026-12-15T19:27:44Z",
     "inventory_status": "reviewed"
   },
   {
@@ -5646,7 +5648,9 @@
     "default_branch": "main",
     "size": 1591,
     "visibility": "public",
-    "description": "",
+    "description": "Astra",
+    "created_at": "2026-12-15T03:53:02Z",
+    "updated_at": "2026-12-15T03:58:21Z",
     "inventory_status": "reviewed"
   },
   {
@@ -7300,17 +7304,6 @@
     "inventory_status": "unread"
   },
   {
-    "name": "The_Ping_And_The_Listener",
-    "url": "https://github.com/anttiluode/The_Ping_And_The_Listener",
-    "default_branch": "main",
-    "size": 200,
-    "visibility": "public",
-    "description": "A paper that fell out of recent papers inspired by some past thoughts and paper 'Action potential waveforms are state dependent' by Burgos & al. Opus 5.5 repo. ",
-    "created_at": "2026-09-26T07:06:34Z",
-    "updated_at": "2026-09-26T07:10:59Z",
-    "inventory_status": "reviewed"
-  },
-  {
     "name": "The-Aether-Of-Time",
     "url": "https://github.com/anttiluode/The-Aether-Of-Time",
     "default_branch": "main",
@@ -7342,6 +7335,17 @@
     "created_at": "2026-02-12T06:59:37Z",
     "updated_at": "2026-02-12T09:18:42Z",
     "inventory_status": "unread"
+  },
+  {
+    "name": "The_Ping_And_The_Listener",
+    "url": "https://github.com/anttiluode/The_Ping_And_The_Listener",
+    "default_branch": "main",
+    "size": 200,
+    "visibility": "public",
+    "description": "A paper that fell out of recent papers inspired by some past thoughts and paper 'Action potential waveforms are state dependent' by Burgos & al. Opus 5.5 repo. ",
+    "created_at": "2026-09-26T07:06:34Z",
+    "updated_at": "2026-09-26T07:10:59Z",
+    "inventory_status": "reviewed"
   },
   {
     "name": "TheClutch",
@@ -7547,7 +7551,9 @@
     "default_branch": "main",
     "size": 2087,
     "visibility": "public",
-    "description": "",
+    "description": "Claude Opus ",
+    "created_at": "2026-12-15T06:02:45Z",
+    "updated_at": "2026-12-15T14:11:37Z",
     "inventory_status": "reviewed"
   },
   {
