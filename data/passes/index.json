@@ -734,5 +734,9 @@
   {
     "path": "december-14-read-rotate-act.json",
     "enabled": true
+  },
+  {
+    "path": "december-15-thought-context.json",
+    "enabled": true
   }
 ]
