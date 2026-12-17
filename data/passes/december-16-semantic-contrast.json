@@ -1,0 +1,84 @@
+{
+  "id": "december-16-semantic-contrast",
+  "title": "Semantic contrast and painted concept space",
+  "reviewed_at": "2026-12-17",
+  "order": 229,
+  "summary": "December 16: SemanticControlKnob 10, Genealogy maintenance 4, LooseQualia 1; 15 reported commits, two new research nodes.",
+  "nodes": [
+    {
+      "id": "SemanticControlKnob",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "medium",
+      "claim": "Can contrast between internal token or image-position directions be controlled without changing prompts or training?",
+      "survived": "Sealed 48-passage role task: one note 0.50–0.52, matched random 0.81–0.87, 16 notes 0.77–0.92 across layers 7, 11, 14. Beta 2 improves margin at layer 14 but lowers it at 7 and 11. SDXL-Turbo and FLUX.2 klein demos use fixed-seed comparisons.",
+      "killed": "Open layer-19 recovery was a clean-passage leak; splitting nouns alone does not restore roles. Image demos are not a quantified general semantic-control benchmark.",
+      "tags": [
+        "2026-12-16",
+        "context"
+      ],
+      "url": "https://github.com/anttiluode/SemanticControlKnob",
+      "era": "December 16 — Semantic contrast and painted concept space",
+      "era_order": 229,
+      "evidence": "https://github.com/anttiluode/SemanticControlKnob/blob/main/README.md"
+    },
+    {
+      "id": "LooseQualia",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "medium",
+      "claim": "Can an explorer's continuous Qwen concept-space position directly condition an image generator without selecting a word?",
+      "survived": "README reports real-weight operation on RTX 3060 12 GB: shared Qwen3 4B block-8 state is written into a carrier prompt for FLUX.2 klein; spot, nearest-word and thought painting modes plus contrast controls.",
+      "killed": "Tiny random-model tests check wiring only; no quantitative image-grounding benchmark. Restless escape is externally selected, not autonomous; no consciousness claim.",
+      "tags": [
+        "2026-12-16",
+        "context"
+      ],
+      "url": "https://github.com/anttiluode/LooseQualia",
+      "era": "December 16 — Semantic contrast and painted concept space",
+      "era_order": 229,
+      "evidence": "https://github.com/anttiluode/LooseQualia/blob/main/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Another",
+      "target": "SemanticControlKnob",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "README explicitly identifies Another as the original context lens.",
+      "evidence": "https://github.com/anttiluode/SemanticControlKnob/blob/main/README.md"
+    },
+    {
+      "source": "InnerSpace",
+      "target": "LooseQualia",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Explorer and concept galaxy code reused unchanged.",
+      "evidence": "https://github.com/anttiluode/LooseQualia/blob/main/README.md"
+    },
+    {
+      "source": "SemanticControlKnob",
+      "target": "LooseQualia",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "FLUX and image knob modules reused unchanged.",
+      "evidence": "https://github.com/anttiluode/LooseQualia/blob/main/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec16-semantic-contrast",
+      "title": "From context contrast to painted concept space",
+      "description": "Structured contrast changes relational information in text; the same intervention is extended to image generation and a continuous concept-space explorer.",
+      "nodes": [
+        "Another",
+        "InnerSpace",
+        "SemanticControlKnob",
+        "LooseQualia"
+      ]
+    }
+  ]
+}

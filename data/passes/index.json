@@ -738,5 +738,9 @@
   {
     "path": "december-15-thought-context.json",
     "enabled": true
+  },
+  {
+    "path": "december-16-semantic-contrast.json",
+    "enabled": true
   }
 ]
