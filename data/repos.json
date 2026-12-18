@@ -4235,6 +4235,28 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "LooseQualia2",
+    "url": "https://github.com/anttiluode/LooseQualia2",
+    "default_branch": "main",
+    "size": 588528,
+    "visibility": "public",
+    "description": "",
+    "created_at": null,
+    "updated_at": null,
+    "inventory_status": "unread"
+  },
+  {
+    "name": "LooseQualia3",
+    "url": "https://github.com/anttiluode/LooseQualia3",
+    "default_branch": "main",
+    "size": 65471,
+    "visibility": "public",
+    "description": "",
+    "created_at": null,
+    "updated_at": null,
+    "inventory_status": "unread"
+  },
+  {
     "name": "Luotain",
     "url": "https://github.com/anttiluode/Luotain",
     "default_branch": "main",
@@ -5189,6 +5211,17 @@
     "description": "Weird test. Sol. ",
     "created_at": "2026-09-02T16:49:23Z",
     "updated_at": "2026-09-03T02:15:37Z",
+    "inventory_status": "unread"
+  },
+  {
+    "name": "PaintBySlidingConcepts",
+    "url": "https://github.com/anttiluode/PaintBySlidingConcepts",
+    "default_branch": "main",
+    "size": 156,
+    "visibility": "public",
+    "description": "",
+    "created_at": null,
+    "updated_at": null,
     "inventory_status": "unread"
   },
   {
