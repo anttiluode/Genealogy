@@ -5038,6 +5038,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "NotARepo",
+    "url": "https://github.com/anttiluode/NotARepo",
+    "default_branch": "main",
+    "size": 3566,
+    "visibility": "public",
+    "description": "Test cross-model operation effects on a different operand",
+    "created_at": null,
+    "updated_at": null,
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "Note",
     "url": "https://github.com/anttiluode/Note",
     "default_branch": "main",
@@ -5706,6 +5717,17 @@
     "description": "Opus 55 ",
     "created_at": "2026-10-26T15:44:55Z",
     "updated_at": "2026-10-26T16:06:13Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "PortablePlatonicLLMoperations",
+    "url": "https://github.com/anttiluode/PortablePlatonicLLMoperations",
+    "default_branch": "main",
+    "size": 16177,
+    "visibility": "public",
+    "description": "Install two cue-selected relations in two native SwiGLU units",
+    "created_at": null,
+    "updated_at": null,
     "inventory_status": "reviewed"
   },
   {
