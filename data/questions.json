@@ -2647,5 +2647,43 @@
         }
       ]
     }
+  },
+  {
+    "id": "dec19-platonic-verb-transport",
+    "title": "Do executable operation responses align across independently pretrained models?",
+    "state": "open",
+    "motifs": [
+      "dec18-19-callable-computation"
+    ],
+    "evidence": [
+      "dec18-operation-depth",
+      "dec19-capital-pulse",
+      "dec19-bridge-rotation-null",
+      "dec18-register-null"
+    ],
+    "competing_explanations": [
+      "Shared concept geometry extends to a portable causal instruction or operation response.",
+      "Similar concept and output-sensitivity geometry hides model-specific binding, routing and state transitions."
+    ],
+    "known": [
+      "Within Qwen, held-out capital donor identity appears at B20–21 attention; past has a different response profile.",
+      "Generic ordinary-text rotation replacing B19–21 gives 4/107 versus intact 97/107.",
+      "Cross-language J-space directions are output sensitivities, not residual-state maps."
+    ],
+    "missing_discriminator": "An alignment frozen before any operation examples, followed by matched residual-pulse transport and causal output tests on unseen families.",
+    "candidate_experiment": {
+      "design": "Fit neutral-text residual maps Qwen3↔SmolLM2↔OLMo-2 without relation examples. Calibrate native task competence and pre-/post-binding windows separately. Transfer source instruction pulses and compare native target, wrong task, same-norm random, shuffled and untrained controls; report recipient task behavior and input-specific response geometry. Separate vocabulary-mediated snap from token-free re-entry.",
+      "cost": "Sequential model loading; begin with two models and two operations on the RTX 3060.",
+      "outcomes": [
+        {
+          "if": "Transferred pulses outperform matched controls and preserve operand-specific responses on held-out families",
+          "then": "Support limited cross-model causal operation portability, not universal or novel task learning."
+        },
+        {
+          "if": "Alignment transfers lexical steering but fails native-normalized operation behavior",
+          "then": "Shared keys do not imply shared operative state under this map; test address, depth and context before a stronger negative claim."
+        }
+      ]
+    }
   }
 ]

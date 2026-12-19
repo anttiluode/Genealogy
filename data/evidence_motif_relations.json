@@ -1145,5 +1145,47 @@
   },
   "dec14-motorcircuitllm2claude": {
     "dec14-language-body-contract": "supports"
+  },
+  "dec18-memory-history": {
+    "dec18-19-callable-computation": "supports"
+  },
+  "dec18-compiler-cues": {
+    "dec18-19-callable-computation": "documents"
+  },
+  "dec18-register-null": {
+    "dec18-19-callable-computation": "limits"
+  },
+  "dec18-operation-depth": {
+    "dec18-19-callable-computation": "supports"
+  },
+  "dec18-thought-routing": {
+    "dec18-19-callable-computation": "documents"
+  },
+  "dec18-consolidation": {
+    "dec18-19-callable-computation": "documents"
+  },
+  "dec18-visual-noun-null": {
+    "dec17-19-visual-addresses": "limits"
+  },
+  "dec18-loose4-slides": {
+    "dec17-19-visual-addresses": "documents"
+  },
+  "dec19-loose5-distance": {
+    "dec17-19-visual-addresses": "documents"
+  },
+  "dec19-grid-navigator": {
+    "dec19-search-agreement-control": "supports"
+  },
+  "dec19-random-qwen-control": {
+    "dec19-search-agreement-control": "limits"
+  },
+  "dec19-separating-question": {
+    "dec19-search-agreement-control": "supports"
+  },
+  "dec19-capital-pulse": {
+    "dec18-19-callable-computation": "supports"
+  },
+  "dec19-bridge-rotation-null": {
+    "dec18-19-callable-computation": "limits"
   }
 }

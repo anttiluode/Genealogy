@@ -1,0 +1,577 @@
+{
+  "id": "december-17-19-platonic-operations",
+  "title": "From walking concepts to callable computations",
+  "reviewed_at": "2026-12-19",
+  "order": 230,
+  "summary": "Fifteen December 18–19 contributions and three December 17 predecessors; conceptual navigation, instruction compilation, re-entry, causal binding and external search controls. No commit counts supplied.",
+  "nodes": [
+    {
+      "id": "LooseQualia2",
+      "family": "transformer-interpretability",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "claim": "Close the painter's eye loop",
+      "survived": "SigLIP reads the painted image and moves the block-8 spot toward a blend of eight concepts; a fading trace discourages repeats. Shuffled eye and headless trip logging are implemented.",
+      "killed": "Base app runs on the real weights; the eye in this version was tested only with tiny random models. No evidence that it breaks loops.",
+      "tags": [
+        "2026-12-17",
+        "visual-reader"
+      ],
+      "url": "https://github.com/anttiluode/LooseQualia2",
+      "era": "December 17 — Walking the concept space",
+      "era_order": 230,
+      "evidence": "https://github.com/anttiluode/LooseQualia2/blob/main/README.md"
+    },
+    {
+      "id": "LooseQualia3",
+      "family": "transformer-interpretability",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "claim": "Keep the bearing while expanding the world",
+      "survived": "62,946 candidate places from WordNet, vocabulary and frequency list; real-weight eye and painter run. A heading ring turns rather than pulls; temporary MLP wear and fading footprints are implemented.",
+      "killed": "Turning versus pull and wear efficacy are not controlled results. The places are token/word probes; no independent evidence of autonomy.",
+      "tags": [
+        "2026-12-17",
+        "visual-reader"
+      ],
+      "url": "https://github.com/anttiluode/LooseQualia3",
+      "era": "December 17 — Walking the concept space",
+      "era_order": 230,
+      "evidence": "https://github.com/anttiluode/LooseQualia3/blob/main/README.md"
+    },
+    {
+      "id": "PaintBySlidingConcepts",
+      "family": "transformer-interpretability",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "claim": "Rest at an address, then slide between addresses",
+      "survived": "Human-controlled interpolation between two block-8 concept states using a fixed image seed, without the explorer, eye or wear; directly derived from LooseQualia3.",
+      "killed": "The 3-D projection is approximate and screen-neighbour blending depends on viewing angle. Instrument, not proof of semantic distance or visual operation composition.",
+      "tags": [
+        "2026-12-17",
+        "visual-reader"
+      ],
+      "url": "https://github.com/anttiluode/PaintBySlidingConcepts",
+      "era": "December 17 — Walking the concept space",
+      "era_order": 230,
+      "evidence": "https://github.com/anttiluode/PaintBySlidingConcepts/blob/main/README.md"
+    },
+    {
+      "id": "MemoryOfMemoryIndex",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "A journey is not just its destination",
+      "survived": "4,000 held-out-split journeys, 128 endpoints. Whole-walk held-out R² .60–.63 vs endpoint vector .27–.37; swapped histories −.20 to −.36. Fixed endpoint with different previous slots changes the answer more than a nearby endpoint step.",
+      "killed": "The six earlier positions are explicitly supplied after block 8; this is attention to written history, not intrinsic path memory of one vector. Random-pair distance analysis lacked range.",
+      "tags": [
+        "2026-12-18",
+        "from-state-to-computation"
+      ],
+      "url": "https://github.com/anttiluode/MemoryOfMemoryIndex",
+      "era": "December 18 — From thought to instruction",
+      "era_order": 231,
+      "evidence": "https://github.com/anttiluode/MemoryOfMemoryIndex/blob/main/README.md"
+    },
+    {
+      "id": "ReusableThoughtCompiler",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Compile one-step operations from Qwen's own examples",
+      "survived": "Six held-out-family cue-triggered compiled operations hit .44–.86 (random 0). Wrong cue worst .18; unseen KL .26, top-1 unchanged .756. LoRA is quieter but wrong-cue rate up to .95.",
+      "killed": "Neither method is both specific and silent; one-pass chains score ~0. Not a general procedure or new learned knowledge.",
+      "tags": [
+        "2026-12-18",
+        "from-state-to-computation"
+      ],
+      "url": "https://github.com/anttiluode/ReusableThoughtCompiler",
+      "era": "December 18 — From thought to instruction",
+      "era_order": 231,
+      "evidence": "https://github.com/anttiluode/ReusableThoughtCompiler/blob/main/README.md"
+    },
+    {
+      "id": "ProceduralAImemory",
+      "family": "transformer-interpretability",
+      "status": "negative",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "A readable answer is not yet a computable key",
+      "survived": "Corrected B20→B8 register copies 1.00 but iterated next .92→0 at step 2; true token-state snap can sustain the same-family sequence. Wide compiler reduces unseen KL to .14, with lower capital skill.",
+      "killed": "First run had contamination and a prompting bug; corrected run confirms failure. Use-trained register stopped at initialization; not a refutation of all continuous re-entry.",
+      "tags": [
+        "2026-12-18",
+        "from-state-to-computation"
+      ],
+      "url": "https://github.com/anttiluode/ProceduralAImemory",
+      "era": "December 18 — From thought to instruction",
+      "era_order": 231,
+      "evidence": "https://github.com/anttiluode/ProceduralAImemory/blob/main/README.md"
+    },
+    {
+      "id": "ComputationalPathAtlas",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Locate the depth window and transport the pulse",
+      "survived": "Capital mean/learned/oracle 1/1/1 at B18–19, .12/.08/1 at B20, 0/0/1 at B21. Ordinary-text map carries past B18→21 .88 vs raw 0 and capital B17→20 .58 vs .12. Held-out next k6 soft4 .28 vs text .22, ridge 0.",
+      "killed": "Intervening blocks still run; transport is a within-model operation-vector map, not a cross-model rotation. Small chained samples and token-mediated snap/soft handoffs.",
+      "tags": [
+        "2026-12-18",
+        "from-state-to-computation"
+      ],
+      "url": "https://github.com/anttiluode/ComputationalPathAtlas",
+      "era": "December 18 — From thought to instruction",
+      "era_order": 231,
+      "evidence": "https://github.com/anttiluode/ComputationalPathAtlas/blob/main/README.md"
+    },
+    {
+      "id": "ThoughtMachine",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Separate frames and route the handoff",
+      "survived": "150 held-out mixed programs: verbal .680 / 4.41 passes, snap .633 / 2.65, soft .673 / 2.65, aware+check .687 / 3.36. Latent list .120–.147.",
+      "killed": "One-task accuracy difference is not an accuracy gain; 1,113 shared lexicon lookups excluded from per-task passes. Uses token identities or probability mixtures, not vocabulary-free recursion.",
+      "tags": [
+        "2026-12-18",
+        "from-state-to-computation"
+      ],
+      "url": "https://github.com/anttiluode/ThoughtMachine",
+      "era": "December 18 — From thought to instruction",
+      "era_order": 231,
+      "evidence": "https://github.com/anttiluode/ThoughtMachine/blob/main/README.md"
+    },
+    {
+      "id": "ConsolidatingBrain",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Train only the re-entry adapter overnight",
+      "survived": "256 stones over 8 paired days: brain score .390 vs twin .360 (5 wins, 3 ties). Always-snap adapter beats plain snap on 4 days, loses 1, ties 3.",
+      "killed": "Small single-run difference, few gear shifts; gear-shift gap not measurably closing. Frozen base; no isolated accumulating native circuits.",
+      "tags": [
+        "2026-12-18",
+        "from-state-to-computation"
+      ],
+      "url": "https://github.com/anttiluode/ConsolidatingBrain",
+      "era": "December 18 — From thought to instruction",
+      "era_order": 231,
+      "evidence": "https://github.com/anttiluode/ConsolidatingBrain/blob/main/README.md"
+    },
+    {
+      "id": "VisualPathAtlas",
+      "family": "transformer-interpretability",
+      "status": "negative",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "The visual reader does not consume this noun-slot operation",
+      "survived": "1,396 renders: words hit 100% across 8 operations, exact per-noun oracle edit 0–33%, random 0–17%; best mean targeted shift .007. Depth transport and reader isolation did not rescue it.",
+      "killed": "Only noun-slot perturbations tested; adjective-slot knockout/edit remains open. A different picture is not evidence that the desired modifier was executed.",
+      "tags": [
+        "2026-12-18",
+        "visual-reader"
+      ],
+      "url": "https://github.com/anttiluode/VisualPathAtlas",
+      "era": "December 18 — From thought to instruction",
+      "era_order": 231,
+      "evidence": "https://github.com/anttiluode/VisualPathAtlas/blob/main/README.md"
+    },
+    {
+      "id": "LooseQualia4",
+      "family": "transformer-interpretability",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "claim": "Give each part of the picture an address",
+      "survived": "13 same-seed slides with four latent slots; sky, setting and subject sometimes change separately. Biggest step is 24–51% of a slide's total pixel change. Adaptive sampling adds frames around rapid changes.",
+      "killed": "Qualitative examples with interactions and weak slides; controlled slot-versus-word fidelity check not run. Does not demonstrate independent semantic factors.",
+      "tags": [
+        "2026-12-18",
+        "visual-reader"
+      ],
+      "url": "https://github.com/anttiluode/LooseQualia4",
+      "era": "December 18 — From thought to instruction",
+      "era_order": 231,
+      "evidence": "https://github.com/anttiluode/LooseQualia4/blob/main/README.md"
+    },
+    {
+      "id": "LooseQualia5",
+      "family": "transformer-interpretability",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "claim": "Make the four slots free conceptual addresses",
+      "survived": "11,706 harvested single-token words; five wander slides, concept distances .80–1.01 but picture change .035–.234. Slot 4 subject change is largest in these examples.",
+      "killed": "Five slides; last-slot and abstract/concrete interpretations are exploratory. Some latent interpolations are effectively crossfades. Distance-selected destinations are not the old heading-ring walk.",
+      "tags": [
+        "2026-12-19",
+        "visual-reader"
+      ],
+      "url": "https://github.com/anttiluode/LooseQualia5",
+      "era": "December 19 — Computational continuity and controls",
+      "era_order": 232,
+      "evidence": "https://github.com/anttiluode/LooseQualia5/blob/main/README.md"
+    },
+    {
+      "id": "GridPuzzles",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Calibrate tool effects and navigate toward goals",
+      "survived": "Saved Qwen 100-puzzle run: cosine 89/100, plane 88/100, shuffled 19/100; 66 solved by 30 checks. Fixed pixel toolbox is a strong baseline; full enumeration often cheaper.",
+      "killed": "Supplied executable primitives, visible examples and exact judge. Plane penalty does not improve over cosine. Does not establish learned skills or a pretrained advantage.",
+      "tags": [
+        "2026-12-19",
+        "tool-navigation"
+      ],
+      "url": "https://github.com/anttiluode/GridPuzzles",
+      "era": "December 19 — Computational continuity and controls",
+      "era_order": 232,
+      "evidence": "https://github.com/anttiluode/GridPuzzles/blob/main/runs/20261219-071118_nav/navigation.json"
+    },
+    {
+      "id": "GridPuzzlesOpus",
+      "family": "continuous-agents",
+      "status": "negative",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Random weights tie pretrained geometry on supplied search",
+      "survived": "60 depth-3 tasks, 300 checks: pretrained Qwen 47, random-weight Qwen 47, pixels 45; shuffled 5–8, blind 14. Exhaustive median 2,104 checks; Qwen calibration 427/423 s vs pixels 1.4 s.",
+      "killed": "Intermediate-budget pretrained advantage unresolved; different puzzles solved, and full enumeration cheaper here. Negative for a pretrained advantage in this supplied toolbox only.",
+      "tags": [
+        "2026-12-19",
+        "tool-navigation"
+      ],
+      "url": "https://github.com/anttiluode/GridPuzzlesOpus",
+      "era": "December 19 — Computational continuity and controls",
+      "era_order": 232,
+      "evidence": "https://github.com/anttiluode/GridPuzzlesOpus/blob/main/runs/20261219-074138/report.md"
+    },
+    {
+      "id": "Convergence",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Agreement is not a truth test",
+      "survived": "On 100 grids: combined Qwen replay + pixels 92, exhaustive audit 99, targeted separating question 100. Puzzle 39 unanimous initial tiling hypothesis is wrong; a separating input distinguishes tiling+crop.",
+      "killed": "63,390 extra checks for audit account for seven of eight gains; an oracle supplies the answer. Two larger 500-task controls use random feature transformations, not pretrained Qwen.",
+      "tags": [
+        "2026-12-19",
+        "tool-navigation"
+      ],
+      "url": "https://github.com/anttiluode/Convergence",
+      "era": "December 19 — Computational continuity and controls",
+      "era_order": 232,
+      "evidence": "https://github.com/anttiluode/Convergence/blob/main/README.md"
+    },
+    {
+      "id": "CircuitTrace",
+      "family": "transformer-interpretability",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "claim": "Inspect and interrupt real Qwen computation",
+      "survived": "Local interactive lab for residual replay, block/attention/MLP bypass, per-head gain, low-rank matrix replacement and paired KL/answer comparison.",
+      "killed": "An instrument, not evidence that a replacement is sufficient or fast. Random tiny model tests validate wiring only; no head-specific capital circuit established.",
+      "tags": [
+        "2026-12-19",
+        "from-state-to-computation"
+      ],
+      "url": "https://github.com/anttiluode/CircuitTrace",
+      "era": "December 19 — Computational continuity and controls",
+      "era_order": 232,
+      "evidence": "https://github.com/anttiluode/CircuitTrace/blob/main/README.md"
+    },
+    {
+      "id": "ComputationalContinuity",
+      "family": "transformer-interpretability",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "At B20–21 an instruction becomes operand-specific",
+      "survived": "Capital pulse transplant: donor top-1 0/26 through B19, 10/26 after B20 attention, 23/26 after B21 attention, 25/26 after B21 output. Past stays recipient top-1 on 25/26 but donor lift vs other +5.13 nats at B21. Earlier span replacement intact 97/107 vs ridge 19/107, response 15/107, generic Procrustes rotation 4/107.",
+      "killed": "One model, seed, first answer token, two transplant task families. Replacement fit uses only 620 tokens and is per-position; weak generic bridge does not refute task-specific transformations. No cross-model operation transfer.",
+      "tags": [
+        "2026-12-19",
+        "from-state-to-computation"
+      ],
+      "url": "https://github.com/anttiluode/ComputationalContinuity",
+      "era": "December 19 — Computational continuity and controls",
+      "era_order": 232,
+      "evidence": "https://github.com/anttiluode/ComputationalContinuity/blob/main/runs/20261219-123333_transplant/summary.json"
+    },
+    {
+      "id": "PlatonicQwen",
+      "family": "research-tools",
+      "status": "ledger",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Map shared concepts, executable instructions and open tests",
+      "survived": "41 sourced receipts across six strands, including Finnish–English held-out J-space transfer, negative controls, operation windows and causal donor swaps; separates J-sensitivity maps from residual-state maps.",
+      "killed": "Curated ledger, no independent model rerun or priority claim. Cross-model task-independent pulse transport and fully vocabulary-free re-entry remain open.",
+      "tags": [
+        "2026-12-19",
+        "research-ledger"
+      ],
+      "url": "https://github.com/anttiluode/PlatonicQwen",
+      "era": "December 19 — Computational continuity and controls",
+      "era_order": 232,
+      "evidence": "https://github.com/anttiluode/PlatonicQwen/blob/main/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "LooseQualia",
+      "target": "LooseQualia2",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "README explicitly closes LooseQualia's painter and eye loop.",
+      "evidence": "https://github.com/anttiluode/LooseQualia2/blob/main/README.md"
+    },
+    {
+      "source": "LooseQualia2",
+      "target": "LooseQualia3",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "README names v2 as predecessor and adds vocabulary, heading and wear.",
+      "evidence": "https://github.com/anttiluode/LooseQualia3/blob/main/README.md"
+    },
+    {
+      "source": "LooseQualia3",
+      "target": "PaintBySlidingConcepts",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "README explicitly removes explorer/eye/wear in favor of a manually reset slide.",
+      "evidence": "https://github.com/anttiluode/PaintBySlidingConcepts/blob/main/README.md"
+    },
+    {
+      "source": "LooseQualia3",
+      "target": "MemoryOfMemoryIndex",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "MemoryOfMemoryIndex explicitly distinguishes readout projection from history in LooseQualia3, then supplies six prior states.",
+      "evidence": "https://github.com/anttiluode/MemoryOfMemoryIndex/blob/main/README.md"
+    },
+    {
+      "source": "MemoryOfMemoryIndex",
+      "target": "ReusableThoughtCompiler",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "Compiler README frames the new question in terms of MemoryOfMemoryIndex's path history.",
+      "evidence": "https://github.com/anttiluode/ReusableThoughtCompiler/blob/main/README.md"
+    },
+    {
+      "source": "ReusableThoughtCompiler",
+      "target": "ProceduralAImemory",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "ProceduralAImemory explicitly extends its one-step compiler into register, looping and cue specificity tests.",
+      "evidence": "https://github.com/anttiluode/ProceduralAImemory/blob/main/README.md"
+    },
+    {
+      "source": "ProceduralAImemory",
+      "target": "ComputationalPathAtlas",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Atlas README extends the procedural register and operation-depth tests.",
+      "evidence": "https://github.com/anttiluode/ComputationalPathAtlas/blob/main/README.md"
+    },
+    {
+      "source": "ComputationalPathAtlas",
+      "target": "ThoughtMachine",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "ThoughtMachine explicitly uses the Atlas hand-off routes.",
+      "evidence": "https://github.com/anttiluode/ThoughtMachine/blob/main/README.md"
+    },
+    {
+      "source": "ThoughtMachine",
+      "target": "ConsolidatingBrain",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "ConsolidatingBrain directly extends ThoughtMachine with nightly adapter training.",
+      "evidence": "https://github.com/anttiluode/ConsolidatingBrain/blob/main/README.md"
+    },
+    {
+      "source": "PaintBySlidingConcepts",
+      "target": "VisualPathAtlas",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "VisualPathAtlas README explicitly uses the painter's same-seed reset.",
+      "evidence": "https://github.com/anttiluode/VisualPathAtlas/blob/main/README.md"
+    },
+    {
+      "source": "ComputationalPathAtlas",
+      "target": "VisualPathAtlas",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "VisualPathAtlas additionally tests the Atlas's ordinary-text transport on image modifiers.",
+      "evidence": "https://github.com/anttiluode/VisualPathAtlas/blob/main/README.md"
+    },
+    {
+      "source": "VisualPathAtlas",
+      "target": "LooseQualia4",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "LooseQualia4 explains why it gives the failed noun-slot modifier its own address.",
+      "evidence": "https://github.com/anttiluode/LooseQualia4/blob/main/README.md"
+    },
+    {
+      "source": "PaintBySlidingConcepts",
+      "target": "LooseQualia4",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "LooseQualia4 explicitly inherits clean, one-concept-at-a-time reset.",
+      "evidence": "https://github.com/anttiluode/LooseQualia4/blob/main/README.md"
+    },
+    {
+      "source": "SemanticControlKnob",
+      "target": "LooseQualia4",
+      "type": "converges",
+      "confidence": "high",
+      "why": "LooseQualia4 explicitly cites separate token representations as precedent for maintaining separate addresses.",
+      "evidence": "https://github.com/anttiluode/LooseQualia4/blob/main/README.md"
+    },
+    {
+      "source": "LooseQualia4",
+      "target": "LooseQualia5",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "README explicitly generalizes v4's four role slots to free conceptual addresses.",
+      "evidence": "https://github.com/anttiluode/LooseQualia5/blob/main/README.md"
+    },
+    {
+      "source": "LooseQualia3",
+      "target": "GridPuzzles",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "GridPuzzles explicitly adapts the LooseQualia3 plane for calibrated tool effects.",
+      "evidence": "https://github.com/anttiluode/GridPuzzles/blob/main/README.md"
+    },
+    {
+      "source": "GridPuzzles",
+      "target": "GridPuzzlesOpus",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "Opus explicitly extends depth and adds same-architecture random-weight control.",
+      "evidence": "https://github.com/anttiluode/GridPuzzlesOpus/blob/main/README.md"
+    },
+    {
+      "source": "GridPuzzles",
+      "target": "Convergence",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Convergence explicitly replays recorded GridPuzzles ranking and audits alternative programs.",
+      "evidence": "https://github.com/anttiluode/Convergence/blob/main/README.md"
+    },
+    {
+      "source": "ComputationalPathAtlas",
+      "target": "ComputationalContinuity",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "ComputationalContinuity explicitly separates vector transport from replacing the intervening computation.",
+      "evidence": "https://github.com/anttiluode/ComputationalContinuity/blob/main/README.md"
+    },
+    {
+      "source": "CircuitTrace",
+      "target": "ComputationalContinuity",
+      "type": "converges",
+      "confidence": "high",
+      "why": "ComputationalContinuity README names CircuitTrace as companion manual ablation instrument.",
+      "evidence": "https://github.com/anttiluode/ComputationalContinuity/blob/main/README.md"
+    },
+    {
+      "source": "Genealogy",
+      "target": "PlatonicQwen",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "PlatonicQwen explicitly draws on Genealogy's research lineage and links the atlas.",
+      "evidence": "https://github.com/anttiluode/PlatonicQwen/blob/main/README.md"
+    },
+    {
+      "source": "MathematicalQualiaClaude2",
+      "target": "PlatonicQwen",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "PlatonicQwen catalogs geometry and corrects the distinction between layer steering and cross-model operation transfer.",
+      "evidence": "https://github.com/anttiluode/PlatonicQwen/blob/main/README.md"
+    },
+    {
+      "source": "FinnishEnglishPlatonicAlignment",
+      "target": "PlatonicQwen",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "PlatonicQwen explicitly uses bilingual J-space transfer as a measured anchor.",
+      "evidence": "https://github.com/anttiluode/PlatonicQwen/blob/main/README.md"
+    },
+    {
+      "source": "ComputationalContinuity",
+      "target": "PlatonicQwen",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "PlatonicQwen incorporates the recorded donor-specific transition and separates it from the open cross-model test.",
+      "evidence": "https://github.com/anttiluode/PlatonicQwen/blob/main/README.md"
+    },
+    {
+      "source": "Convergence",
+      "target": "PlatonicQwen",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "PlatonicQwen incorporates the control against equating agreement with truth.",
+      "evidence": "https://github.com/anttiluode/PlatonicQwen/blob/main/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec17-19-visual-addresses",
+      "title": "A visual reader needs usable addresses, not just displaced vectors",
+      "description": "The painter can change images through distinct concept slots; an exact adjective-induced noun-state displacement nonetheless fails to express the modifier. Slot isolation and fidelity tests distinguish visual navigation from operation execution.",
+      "nodes": [
+        "LooseQualia2",
+        "LooseQualia3",
+        "PaintBySlidingConcepts",
+        "VisualPathAtlas",
+        "LooseQualia4",
+        "LooseQualia5"
+      ]
+    },
+    {
+      "id": "dec18-19-callable-computation",
+      "title": "A readout, instruction, bound answer and reusable key are different objects",
+      "description": "A frozen model can execute some cue-addressed operations and their effects change across depth; late states are not automatically competent operand keys. Test causal transports independently of representation alignment.",
+      "nodes": [
+        "MemoryOfMemoryIndex",
+        "ReusableThoughtCompiler",
+        "ProceduralAImemory",
+        "ComputationalPathAtlas",
+        "ThoughtMachine",
+        "ConsolidatingBrain",
+        "CircuitTrace",
+        "ComputationalContinuity",
+        "PlatonicQwen"
+      ]
+    },
+    {
+      "id": "dec19-search-agreement-control",
+      "title": "Calibrated tool geometry does not establish pretrained meaning or truth",
+      "description": "The tool-effect atlas can reorder supplied search cheaply in checks but not necessarily time. Random weights and pixels are essential controls; a separating intervention can challenge agreement when an oracle and candidate set exist.",
+      "nodes": [
+        "GridPuzzles",
+        "GridPuzzlesOpus",
+        "Convergence",
+        "PlatonicQwen"
+      ]
+    }
+  ]
+}

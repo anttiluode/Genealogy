@@ -203,7 +203,7 @@
     "metrics": [
       {
         "name": "median first query after rapid switch MSE",
-        "treatment": 1.5198e-05,
+        "treatment": 0.000015198,
         "control": 0.016539331,
         "comparison": "FusionMachine vs generic RNN"
       },
@@ -215,7 +215,7 @@
       },
       {
         "name": "median training-query MSE",
-        "treatment": 1.1991e-05,
+        "treatment": 0.000011991,
         "control": 0.000383249,
         "comparison": "FusionMachine vs generic RNN"
       },
@@ -2826,15 +2826,15 @@
     "metrics": [
       {
         "name": "held-out tanh probe prediction error",
-        "value": 5e-08
+        "value": 5e-8
       },
       {
         "name": "general-gauge invariant grammar distance",
-        "value": 3.5e-08
+        "value": 3.5e-8
       },
       {
         "name": "orthogonal-gauge invariant grammar distance",
-        "value": 1.2e-08
+        "value": 1.2e-8
       },
       {
         "name": "same-endpoint A-vs-B held-out R2",
@@ -2846,11 +2846,11 @@
       },
       {
         "name": "invariant grammar distance A vs gauged A",
-        "value": 3.7e-08
+        "value": 3.7e-8
       },
       {
         "name": "residual/shared-gauge eigenvalue grammar distance",
-        "value": 5.1e-08
+        "value": 5.1e-8
       },
       {
         "name": "per-interface gauge eigenvalue grammar distance",
@@ -3129,7 +3129,7 @@
       },
       {
         "name": "mean native minus crossed cosine",
-        "value": 9.612507710260859e-05,
+        "value": 0.00009612507710260859,
         "comparison": "small positive margin; insufficient for all-criteria gate"
       },
       {
@@ -4204,7 +4204,7 @@
       },
       {
         "name": "absolute main adaptive-versus-threshold-only MSE difference",
-        "value": 1.91455e-06,
+        "value": 0.00000191455,
         "display": "95% paired interval [-0.0000128747, 0.0000159265]"
       },
       {
@@ -4613,7 +4613,7 @@
       {
         "name": "maximum harmonic Laplacian, weighted / unweighted",
         "value": [
-          1e-06,
+          0.000001,
           0.87
         ]
       }
@@ -5941,7 +5941,7 @@
     "metrics": [
       {
         "name": "max complex ratio identity error",
-        "value": 1.1e-06
+        "value": 0.0000011
       },
       {
         "name": "seed 41 raw paired classification",
@@ -6318,7 +6318,7 @@
     "metrics": [
       {
         "name": "72B and 896B phase-indexed 64-rewrite MSE",
-        "value": 2.016e-05
+        "value": 0.00002016
       },
       {
         "name": "48B float exact keyed delta MSE",
@@ -6414,7 +6414,7 @@
       },
       {
         "name": "first-order repeat-16 drift",
-        "treatment": 1.0145873e-06,
+        "treatment": 0.0000010145873,
         "control": 0.0080028639,
         "comparison": "raw calibrated vs RMS reference"
       },
@@ -6456,7 +6456,7 @@
     "metrics": [
       {
         "name": "SGD Q/K charge identity residual",
-        "value": 5e-08
+        "value": 5e-8
       },
       {
         "name": "first-order cancellation residual",
@@ -8836,7 +8836,7 @@
       },
       {
         "name": "energy-force max check error",
-        "treatment": 2.0688377677657854e-09
+        "treatment": 2.0688377677657854e-9
       }
     ],
     "controls": [
@@ -11951,7 +11951,7 @@
       },
       {
         "name": "smallest normalized observation singular value, delta=0.0001",
-        "value": 7.25e-06
+        "value": 0.00000725
       }
     ],
     "controls": [
@@ -16021,11 +16021,11 @@
     "metrics": [
       {
         "name": "max RK4 relative error",
-        "value": 1.6e-06
+        "value": 0.0000016
       },
       {
         "name": "isometry relative change",
-        "value": 7e-07
+        "value": 7e-7
       },
       {
         "name": "nonisometric stretch relative change",
@@ -16033,7 +16033,7 @@
       },
       {
         "name": "same speed different turning clock difference",
-        "value": 5e-06
+        "value": 0.000005
       },
       {
         "name": "clock speed bit accuracy",
@@ -18312,5 +18312,648 @@
     ],
     "held_out": true,
     "external_data": false
+  },
+  {
+    "id": "dec18-memory-history",
+    "node": "MemoryOfMemoryIndex",
+    "claim": "A journey is not just its destination",
+    "design": "4,000 held-out-split journeys, 128 endpoints. Whole-walk held-out R² .60–.63 vs endpoint vector .27–.37; swapped histories −.20 to −.36. Fixed endpoint with different previous slots changes the answer more than a nearby endpoint step.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "whole walk R² (last)",
+        "value": 0.63
+      },
+      {
+        "name": "endpoint vector R²",
+        "value": 0.37
+      },
+      {
+        "name": "swapped history R²",
+        "value": -0.2
+      },
+      {
+        "name": "whole walk R² (about)",
+        "value": 0.6
+      },
+      {
+        "name": "whole walk R² (next)",
+        "value": 0.63
+      }
+    ],
+    "controls": [
+      "fixed endpoint, swapped history",
+      "blank slots and text"
+    ],
+    "limitations": [
+      "The six earlier positions are explicitly supplied after block 8; this is attention to written history, not intrinsic path memory of one vector. Random-pair distance analysis lacked range."
+    ],
+    "source": "https://github.com/anttiluode/MemoryOfMemoryIndex/blob/main/README.md",
+    "motifs": [
+      "dec18-19-callable-computation"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "journey",
+      "count": 4000
+    }
+  },
+  {
+    "id": "dec18-compiler-cues",
+    "node": "ReusableThoughtCompiler",
+    "claim": "Compile one-step operations from Qwen's own examples",
+    "design": "Six held-out-family cue-triggered compiled operations hit .44–.86 (random 0). Wrong cue worst .18; unseen KL .26, top-1 unchanged .756. LoRA is quieter but wrong-cue rate up to .95.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "min compiled held-out accuracy",
+        "value": 0.44
+      },
+      {
+        "name": "max compiled held-out accuracy",
+        "value": 0.86
+      },
+      {
+        "name": "random accuracy",
+        "value": 0
+      },
+      {
+        "name": "unseen KL",
+        "value": 0.26
+      },
+      {
+        "name": "wrong cue max",
+        "value": 0.18
+      },
+      {
+        "name": "LoRA wrong cue max",
+        "value": 0.95
+      }
+    ],
+    "controls": [
+      "random patch",
+      "wrong cue",
+      "unseen text",
+      "LoRA comparator"
+    ],
+    "limitations": [
+      "Neither method is both specific and silent; one-pass chains score ~0. Not a general procedure or new learned knowledge."
+    ],
+    "source": "https://github.com/anttiluode/ReusableThoughtCompiler/blob/main/README.md",
+    "motifs": [
+      "dec18-19-callable-computation"
+    ],
+    "held_out": true,
+    "external_data": false
+  },
+  {
+    "id": "dec18-register-null",
+    "node": "ProceduralAImemory",
+    "claim": "Does a learned late-to-early copying register provide a usable operand for the next operation?",
+    "design": "Corrected B20→B8 register copies 1.00 but iterated next .92→0 at step 2; true token-state snap can sustain the same-family sequence. Wide compiler reduces unseen KL to .14, with lower capital skill.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "copy held-out",
+        "value": 1
+      },
+      {
+        "name": "iteration step 1",
+        "value": 0.92
+      },
+      {
+        "name": "iteration step 2",
+        "value": 0
+      }
+    ],
+    "controls": [
+      "corrected disjoint fit",
+      "true word slot state",
+      "verbal baseline"
+    ],
+    "limitations": [
+      "First run had contamination and a prompting bug; corrected run confirms failure. Use-trained register stopped at initialization; not a refutation of all continuous re-entry."
+    ],
+    "source": "https://github.com/anttiluode/ProceduralAImemory/blob/main/README.md",
+    "motifs": [
+      "dec18-19-callable-computation"
+    ],
+    "held_out": true,
+    "external_data": false
+  },
+  {
+    "id": "dec18-operation-depth",
+    "node": "ComputationalPathAtlas",
+    "claim": "Locate the depth window and transport the pulse",
+    "design": "Capital mean/learned/oracle 1/1/1 at B18–19, .12/.08/1 at B20, 0/0/1 at B21. Ordinary-text map carries past B18→21 .88 vs raw 0 and capital B17→20 .58 vs .12. Held-out next k6 soft4 .28 vs text .22, ridge 0.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "capital at B19 mean",
+        "value": 1
+      },
+      {
+        "name": "capital B21 mean",
+        "value": 0
+      },
+      {
+        "name": "capital B21 oracle",
+        "value": 1
+      },
+      {
+        "name": "past B18→21 carried",
+        "value": 0.88
+      },
+      {
+        "name": "past B18→21 raw",
+        "value": 0
+      },
+      {
+        "name": "capital B17→20 carried",
+        "value": 0.58
+      }
+    ],
+    "controls": [
+      "raw pulse",
+      "native pulse",
+      "item-specific oracle"
+    ],
+    "limitations": [
+      "Intervening blocks still run; transport is a within-model operation-vector map, not a cross-model rotation. Small chained samples and token-mediated snap/soft handoffs."
+    ],
+    "source": "https://github.com/anttiluode/ComputationalPathAtlas/blob/main/README.md",
+    "motifs": [
+      "dec18-19-callable-computation"
+    ],
+    "held_out": true,
+    "external_data": false
+  },
+  {
+    "id": "dec18-thought-routing",
+    "node": "ThoughtMachine",
+    "claim": "Separate frames and route the handoff",
+    "design": "150 held-out mixed programs: verbal .680 / 4.41 passes, snap .633 / 2.65, soft .673 / 2.65, aware+check .687 / 3.36. Latent list .120–.147.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "verbal accuracy",
+        "value": 0.68
+      },
+      {
+        "name": "snap accuracy",
+        "value": 0.633
+      },
+      {
+        "name": "soft accuracy",
+        "value": 0.673
+      },
+      {
+        "name": "aware check accuracy",
+        "value": 0.687
+      },
+      {
+        "name": "verbal passes",
+        "value": 4.41
+      },
+      {
+        "name": "aware check passes",
+        "value": 3.36
+      },
+      {
+        "name": "soft passes",
+        "value": 2.65
+      }
+    ],
+    "controls": [
+      "matched examples and tasks",
+      "verbal and snap",
+      "separate routing fit"
+    ],
+    "limitations": [
+      "One-task accuracy difference is not an accuracy gain; 1,113 shared lexicon lookups excluded from per-task passes. Uses token identities or probability mixtures, not vocabulary-free recursion."
+    ],
+    "source": "https://github.com/anttiluode/ThoughtMachine/blob/main/README.md",
+    "motifs": [
+      "dec18-19-callable-computation"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "mixed program",
+      "count": 150
+    }
+  },
+  {
+    "id": "dec18-consolidation",
+    "node": "ConsolidatingBrain",
+    "claim": "Train only the re-entry adapter overnight",
+    "design": "256 stones over 8 paired days: brain score .390 vs twin .360 (5 wins, 3 ties). Always-snap adapter beats plain snap on 4 days, loses 1, ties 3.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "adapter brain score",
+        "value": 0.39
+      },
+      {
+        "name": "matched twin score",
+        "value": 0.36
+      },
+      {
+        "name": "days ahead",
+        "value": 5
+      },
+      {
+        "name": "days tied",
+        "value": 3
+      }
+    ],
+    "controls": [
+      "shared stones and twin without adapter",
+      "always snap",
+      "always snap with adapter"
+    ],
+    "limitations": [
+      "Small single-run difference, few gear shifts; gear-shift gap not measurably closing. Frozen base; no isolated accumulating native circuits."
+    ],
+    "source": "https://github.com/anttiluode/ConsolidatingBrain/blob/main/README.md",
+    "motifs": [
+      "dec18-19-callable-computation"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "stone",
+      "count": 256
+    }
+  },
+  {
+    "id": "dec18-visual-noun-null",
+    "node": "VisualPathAtlas",
+    "claim": "Does an exact modifier-induced noun-state edit reliably express the modifier in FLUX?",
+    "design": "1,396 renders: words hit 100% across 8 operations, exact per-noun oracle edit 0–33%, random 0–17%; best mean targeted shift .007. Depth transport and reader isolation did not rescue it.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "words hit",
+        "value": 1
+      },
+      {
+        "name": "max exact oracle hit",
+        "value": 0.33
+      },
+      {
+        "name": "max random hit",
+        "value": 0.17
+      },
+      {
+        "name": "max mean targeted shift",
+        "value": 0.007
+      }
+    ],
+    "controls": [
+      "same-size randomized pushes",
+      "per-item exact oracle",
+      "same-seed words",
+      "new seed"
+    ],
+    "limitations": [
+      "Only noun-slot perturbations tested; adjective-slot knockout/edit remains open. A different picture is not evidence that the desired modifier was executed."
+    ],
+    "source": "https://github.com/anttiluode/VisualPathAtlas/blob/main/README.md",
+    "motifs": [
+      "dec17-19-visual-addresses"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "image",
+      "count": 1396
+    }
+  },
+  {
+    "id": "dec18-loose4-slides",
+    "node": "LooseQualia4",
+    "claim": "Give each part of the picture an address",
+    "design": "13 same-seed slides with four latent slots; sky, setting and subject sometimes change separately. Biggest step is 24–51% of a slide's total pixel change. Adaptive sampling adds frames around rapid changes.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "slides",
+        "value": 13
+      },
+      {
+        "name": "min largest step fraction",
+        "value": 0.24
+      },
+      {
+        "name": "max largest step fraction",
+        "value": 0.51
+      }
+    ],
+    "controls": [
+      "fixed seed across slide"
+    ],
+    "limitations": [
+      "Qualitative examples with interactions and weak slides; controlled slot-versus-word fidelity check not run. Does not demonstrate independent semantic factors."
+    ],
+    "source": "https://github.com/anttiluode/LooseQualia4/blob/main/README.md",
+    "motifs": [
+      "dec17-19-visual-addresses"
+    ],
+    "held_out": false,
+    "external_data": false,
+    "sample": {
+      "unit": "slide",
+      "count": 13
+    }
+  },
+  {
+    "id": "dec19-loose5-distance",
+    "node": "LooseQualia5",
+    "claim": "Make the four slots free conceptual addresses",
+    "design": "11,706 harvested single-token words; five wander slides, concept distances .80–1.01 but picture change .035–.234. Slot 4 subject change is largest in these examples.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "single-token words",
+        "value": 11706
+      },
+      {
+        "name": "min concept distance",
+        "value": 0.8
+      },
+      {
+        "name": "max concept distance",
+        "value": 1.01
+      },
+      {
+        "name": "min picture change",
+        "value": 0.035
+      },
+      {
+        "name": "max picture change",
+        "value": 0.234
+      }
+    ],
+    "controls": [
+      "fixed-seed slides; no matched slot knockout"
+    ],
+    "limitations": [
+      "Five slides; last-slot and abstract/concrete interpretations are exploratory. Some latent interpolations are effectively crossfades. Distance-selected destinations are not the old heading-ring walk."
+    ],
+    "source": "https://github.com/anttiluode/LooseQualia5/blob/main/README.md",
+    "motifs": [
+      "dec17-19-visual-addresses"
+    ],
+    "held_out": false,
+    "external_data": false,
+    "sample": {
+      "unit": "slide",
+      "count": 5
+    }
+  },
+  {
+    "id": "dec19-grid-navigator",
+    "node": "GridPuzzles",
+    "claim": "Calibrate tool effects and navigate toward goals",
+    "design": "Saved Qwen 100-puzzle run: cosine 89/100, plane 88/100, shuffled 19/100; 66 solved by 30 checks. Fixed pixel toolbox is a strong baseline; full enumeration often cheaper.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "Qwen cosine solves",
+        "value": 89
+      },
+      {
+        "name": "Qwen plane solves",
+        "value": 88
+      },
+      {
+        "name": "shuffled solves",
+        "value": 19
+      },
+      {
+        "name": "solved by 30 checks",
+        "value": 66
+      }
+    ],
+    "controls": [
+      "same tool library",
+      "shuffled control",
+      "cosine ordering"
+    ],
+    "limitations": [
+      "Supplied executable primitives, visible examples and exact judge. Plane penalty does not improve over cosine. Does not establish learned skills or a pretrained advantage."
+    ],
+    "source": "https://github.com/anttiluode/GridPuzzles/blob/main/runs/20261219-071118_nav/navigation.json",
+    "motifs": [
+      "dec19-search-agreement-control"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "puzzle",
+      "count": 100
+    }
+  },
+  {
+    "id": "dec19-random-qwen-control",
+    "node": "GridPuzzlesOpus",
+    "claim": "Does pretrained knowledge confer a reliable advantage in the supplied depth-3 tool search?",
+    "design": "60 depth-3 tasks, 300 checks: pretrained Qwen 47, random-weight Qwen 47, pixels 45; shuffled 5–8, blind 14. Exhaustive median 2,104 checks; Qwen calibration 427/423 s vs pixels 1.4 s.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "pretrained solved /60",
+        "value": 47
+      },
+      {
+        "name": "random-weight solved /60",
+        "value": 47
+      },
+      {
+        "name": "pixels solved /60",
+        "value": 45
+      },
+      {
+        "name": "blind solved /60",
+        "value": 14
+      },
+      {
+        "name": "pretrained calibration s",
+        "value": 427
+      },
+      {
+        "name": "random calibration s",
+        "value": 423
+      },
+      {
+        "name": "pixel calibration s",
+        "value": 1.4
+      }
+    ],
+    "controls": [
+      "same architecture and search",
+      "pixels",
+      "shuffled directions",
+      "brute force"
+    ],
+    "limitations": [
+      "Intermediate-budget pretrained advantage unresolved; different puzzles solved, and full enumeration cheaper here. Negative for a pretrained advantage in this supplied toolbox only."
+    ],
+    "source": "https://github.com/anttiluode/GridPuzzlesOpus/blob/main/runs/20261219-074138/report.md",
+    "motifs": [
+      "dec19-search-agreement-control"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "puzzle",
+      "count": 60
+    }
+  },
+  {
+    "id": "dec19-separating-question",
+    "node": "Convergence",
+    "claim": "Agreement is not a truth test",
+    "design": "On 100 grids: combined Qwen replay + pixels 92, exhaustive audit 99, targeted separating question 100. Puzzle 39 unanimous initial tiling hypothesis is wrong; a separating input distinguishes tiling+crop.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "combined solved /100",
+        "value": 92
+      },
+      {
+        "name": "full audit solved /100",
+        "value": 99
+      },
+      {
+        "name": "separating question solved /100",
+        "value": 100
+      },
+      {
+        "name": "additional audit checks",
+        "value": 63390
+      }
+    ],
+    "controls": [
+      "full audit alone",
+      "matched random question",
+      "first separating input",
+      "random feature networks"
+    ],
+    "limitations": [
+      "63,390 extra checks for audit account for seven of eight gains; an oracle supplies the answer. Two larger 500-task controls use random feature transformations, not pretrained Qwen."
+    ],
+    "source": "https://github.com/anttiluode/Convergence/blob/main/README.md",
+    "motifs": [
+      "dec19-search-agreement-control"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "puzzle",
+      "count": 100
+    }
+  },
+  {
+    "id": "dec19-capital-pulse",
+    "node": "ComputationalContinuity",
+    "claim": "At B20–21 an instruction becomes operand-specific",
+    "design": "Capital pulse transplant: donor top-1 0/26 through B19, 10/26 after B20 attention, 23/26 after B21 attention, 25/26 after B21 output. Past stays recipient top-1 on 25/26 but donor lift vs other +5.13 nats at B21. Earlier span replacement intact 97/107 vs ridge 19/107, response 15/107, generic Procrustes rotation 4/107.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "B19 donor /26",
+        "value": 0
+      },
+      {
+        "name": "B20 attention donor /26",
+        "value": 10
+      },
+      {
+        "name": "B21 attention donor /26",
+        "value": 23
+      },
+      {
+        "name": "B21 output donor /26",
+        "value": 25
+      },
+      {
+        "name": "past recipient /26 at B21",
+        "value": 25
+      },
+      {
+        "name": "past donor vs alternate log-p lift nats",
+        "value": 5.13
+      }
+    ],
+    "controls": [
+      "own and other donor",
+      "norm-matched control",
+      "same shared pulse",
+      "held-out country families"
+    ],
+    "limitations": [
+      "One model, seed, first answer token, two transplant task families. Replacement fit uses only 620 tokens and is per-position; weak generic bridge does not refute task-specific transformations. No cross-model operation transfer."
+    ],
+    "source": "https://github.com/anttiluode/ComputationalContinuity/blob/main/runs/20261219-123333_transplant/summary.json",
+    "motifs": [
+      "dec18-19-callable-computation"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "held-out operand pair per task",
+      "count": 26
+    }
+  },
+  {
+    "id": "dec19-bridge-rotation-null",
+    "node": "ComputationalContinuity",
+    "claim": "Can an ordinary-text Procrustes rotation or response-matched linear replacement substitute for blocks 19–21?",
+    "design": "Saved 107 held-out trials; counted first-token hits across six tasks directly from recorded arms.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "intact hits /107",
+        "value": 97
+      },
+      {
+        "name": "bypass hits /107",
+        "value": 36
+      },
+      {
+        "name": "ridge hits /107",
+        "value": 19
+      },
+      {
+        "name": "response hits /107",
+        "value": 15
+      },
+      {
+        "name": "rotation hits /107",
+        "value": 4
+      }
+    ],
+    "controls": [
+      "intact",
+      "bypass",
+      "shuffled response",
+      "equal-norm random comparator"
+    ],
+    "limitations": [
+      "One model, seed, first answer token, two transplant task families. Replacement fit uses only 620 tokens and is per-position; weak generic bridge does not refute task-specific transformations. No cross-model operation transfer."
+    ],
+    "source": "https://github.com/anttiluode/ComputationalContinuity/blob/main/runs/20261219-112352/results.json",
+    "motifs": [
+      "dec18-19-callable-computation"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "held-out trial",
+      "count": 107
+    }
   }
 ]

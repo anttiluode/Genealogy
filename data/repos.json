@@ -1100,6 +1100,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "CircuitTrace",
+    "url": "https://github.com/anttiluode/CircuitTrace",
+    "default_branch": "main",
+    "size": 124,
+    "visibility": "public",
+    "description": "Astra 63",
+    "created_at": "2026-12-19T06:53:12Z",
+    "updated_at": "2026-12-19T06:53:58Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "CircularEEGMoirePatternVisualizer",
     "url": "https://github.com/anttiluode/CircularEEGMoirePatternVisualizer",
     "default_branch": "main",
@@ -1540,6 +1551,28 @@
     "inventory_status": "unread"
   },
   {
+    "name": "ComputationalContinuity",
+    "url": "https://github.com/anttiluode/ComputationalContinuity",
+    "default_branch": "main",
+    "size": 392,
+    "visibility": "public",
+    "description": "Astra",
+    "created_at": "2026-12-19T07:54:22Z",
+    "updated_at": "2026-12-19T10:13:28Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "ComputationalPathAtlas",
+    "url": "https://github.com/anttiluode/ComputationalPathAtlas",
+    "default_branch": "main",
+    "size": 137,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-18T07:38:24Z",
+    "updated_at": "2026-12-18T07:47:47Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "ComputingBeachClaude",
     "url": "https://github.com/anttiluode/ComputingBeachClaude",
     "default_branch": "main",
@@ -1648,6 +1681,28 @@
     "created_at": "2024-11-26T15:06:24Z",
     "updated_at": "2024-11-26T15:09:25Z",
     "inventory_status": "unread"
+  },
+  {
+    "name": "ConsolidatingBrain",
+    "url": "https://github.com/anttiluode/ConsolidatingBrain",
+    "default_branch": "main",
+    "size": 1577,
+    "visibility": "public",
+    "description": "Opus 55 ",
+    "created_at": "2026-12-18T10:06:16Z",
+    "updated_at": "2026-12-18T10:30:58Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "Convergence",
+    "url": "https://github.com/anttiluode/Convergence",
+    "default_branch": "main",
+    "size": 210,
+    "visibility": "public",
+    "description": "Astra 63",
+    "created_at": "2026-12-19T05:20:38Z",
+    "updated_at": "2026-12-19T06:33:09Z",
+    "inventory_status": "reviewed"
   },
   {
     "name": "CortexWaveguideLens",
@@ -3168,6 +3223,28 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "GridPuzzles",
+    "url": "https://github.com/anttiluode/GridPuzzles",
+    "default_branch": "main",
+    "size": 383,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-19T04:12:27Z",
+    "updated_at": "2026-12-19T05:38:44Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "GridPuzzlesOpus",
+    "url": "https://github.com/anttiluode/GridPuzzlesOpus",
+    "default_branch": "main",
+    "size": 64,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-19T05:26:10Z",
+    "updated_at": "2026-12-19T05:31:57Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "grokking-viscosity",
     "url": "https://github.com/anttiluode/grokking-viscosity",
     "default_branch": "main",
@@ -4240,21 +4317,43 @@
     "default_branch": "main",
     "size": 588528,
     "visibility": "public",
-    "description": "",
-    "created_at": null,
-    "updated_at": null,
-    "inventory_status": "unread"
+    "description": "Opus 55",
+    "created_at": "2026-12-17T04:47:28Z",
+    "updated_at": "2026-12-17T04:52:04Z",
+    "inventory_status": "reviewed"
   },
   {
     "name": "LooseQualia3",
     "url": "https://github.com/anttiluode/LooseQualia3",
     "default_branch": "main",
-    "size": 65471,
+    "size": 65494,
     "visibility": "public",
-    "description": "",
-    "created_at": null,
-    "updated_at": null,
-    "inventory_status": "unread"
+    "description": "Opus",
+    "created_at": "2026-12-17T11:20:47Z",
+    "updated_at": "2026-12-17T11:27:39Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "LooseQualia4",
+    "url": "https://github.com/anttiluode/LooseQualia4",
+    "default_branch": "main",
+    "size": 63008,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-18T18:30:09Z",
+    "updated_at": "2026-12-18T18:37:31Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "LooseQualia5",
+    "url": "https://github.com/anttiluode/LooseQualia5",
+    "default_branch": "main",
+    "size": 84385,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-19T03:28:22Z",
+    "updated_at": "2026-12-19T03:35:52Z",
+    "inventory_status": "reviewed"
   },
   {
     "name": "Luotain",
@@ -4442,6 +4541,17 @@
     "created_at": "2026-03-22T13:09:22Z",
     "updated_at": "2026-03-22T13:14:15Z",
     "inventory_status": "unread"
+  },
+  {
+    "name": "MemoryOfMemoryIndex",
+    "url": "https://github.com/anttiluode/MemoryOfMemoryIndex",
+    "default_branch": "main",
+    "size": 141,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-18T04:52:26Z",
+    "updated_at": "2026-12-18T05:06:25Z",
+    "inventory_status": "reviewed"
   },
   {
     "name": "Mittari",
@@ -5219,10 +5329,10 @@
     "default_branch": "main",
     "size": 156,
     "visibility": "public",
-    "description": "",
-    "created_at": null,
-    "updated_at": null,
-    "inventory_status": "unread"
+    "description": "Opus 55",
+    "created_at": "2026-12-17T16:58:10Z",
+    "updated_at": "2026-12-17T17:03:15Z",
+    "inventory_status": "reviewed"
   },
   {
     "name": "PaluuAikaIkkunaan",
@@ -5544,6 +5654,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "PlatonicQwen",
+    "url": "https://github.com/anttiluode/PlatonicQwen",
+    "default_branch": "main",
+    "size": 71,
+    "visibility": "public",
+    "description": "Sol",
+    "created_at": "2026-12-19T11:03:50Z",
+    "updated_at": "2026-12-19T11:33:11Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "PlatonicSense",
     "url": "https://github.com/anttiluode/PlatonicSense",
     "default_branch": "main",
@@ -5663,6 +5784,17 @@
     "created_at": "2026-04-24T10:58:07Z",
     "updated_at": "2026-04-24T16:58:32Z",
     "inventory_status": "unread"
+  },
+  {
+    "name": "ProceduralAImemory",
+    "url": "https://github.com/anttiluode/ProceduralAImemory",
+    "default_branch": "main",
+    "size": 196,
+    "visibility": "public",
+    "description": "Opus",
+    "created_at": "2026-12-18T05:51:47Z",
+    "updated_at": "2026-12-18T06:33:10Z",
+    "inventory_status": "reviewed"
   },
   {
     "name": "ProofSearchExperiment",
@@ -6113,6 +6245,17 @@
     "description": "Course correction. Sol repo. ",
     "created_at": "2026-09-27T04:34:42Z",
     "updated_at": "2026-09-27T04:55:04Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "ReusableThoughtCompiler",
+    "url": "https://github.com/anttiluode/ReusableThoughtCompiler",
+    "default_branch": "main",
+    "size": 157,
+    "visibility": "public",
+    "description": "Opus 55 ",
+    "created_at": "2026-12-18T05:13:40Z",
+    "updated_at": "2026-12-18T05:32:25Z",
     "inventory_status": "reviewed"
   },
   {
@@ -7612,6 +7755,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "ThoughtMachine",
+    "url": "https://github.com/anttiluode/ThoughtMachine",
+    "default_branch": "main",
+    "size": 312,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-18T07:39:36Z",
+    "updated_at": "2026-12-18T10:59:03Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "Thursday",
     "url": "https://github.com/anttiluode/Thursday",
     "default_branch": "main",
@@ -8071,6 +8225,17 @@
     "description": "TransformerX inspired image segmenting demo perhaps. Sol 6.",
     "created_at": "2026-09-25T07:12:36Z",
     "updated_at": "2026-09-25T07:32:47Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "VisualPathAtlas",
+    "url": "https://github.com/anttiluode/VisualPathAtlas",
+    "default_branch": "main",
+    "size": 55684,
+    "visibility": "public",
+    "description": "Opus 55",
+    "created_at": "2026-12-18T15:45:41Z",
+    "updated_at": "2026-12-18T19:23:37Z",
     "inventory_status": "reviewed"
   },
   {

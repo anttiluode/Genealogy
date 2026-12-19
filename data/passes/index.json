@@ -742,5 +742,9 @@
   {
     "path": "december-16-semantic-contrast.json",
     "enabled": true
+  },
+  {
+    "path": "december-17-19-platonic-operations.json",
+    "enabled": true
   }
 ]
