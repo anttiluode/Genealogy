@@ -18955,5 +18955,152 @@
       "unit": "held-out trial",
       "count": 107
     }
+  },
+  {
+    "id": "dec19-past-cross-model",
+    "node": "NotARepo",
+    "claim": "Mapped Qwen past-tense changes lift the recipient's own answer on different operands",
+    "design": "Five seeds, 12 trials per seed; ridge map fitted on neutral prose. Compare direct native, mapped same/different/third donor operands, lexical, wrong-operation and shuffled controls.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "native first-token hits /60",
+        "value": 59
+      },
+      {
+        "name": "different operand first-token hits /60",
+        "value": 15
+      },
+      {
+        "name": "different operand recipient-token lift nats",
+        "value": 3.46
+      },
+      {
+        "name": "shuffled first-token hits /60",
+        "value": 0
+      }
+    ],
+    "controls": [
+      "native",
+      "lexical vectors",
+      "wrong operation",
+      "shuffled map",
+      "random direction"
+    ],
+    "limitations": [
+      "Repeated words and shared models; possible response-level effect, not proof of portable instruction."
+    ],
+    "source": "https://github.com/anttiluode/NotARepo/blob/main/README.md",
+    "motifs": [
+      "dec18-19-callable-computation"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "past-tense trial",
+      "count": 60
+    }
+  },
+  {
+    "id": "dec19-native-two-unit-edit",
+    "node": "PortablePlatonicLLMoperations",
+    "claim": "A fixed native two-unit weight edit selects two city relations on fresh typed operands",
+    "design": "Fit on countries, freeze SmolLM2 block-15 patch, compare explicit state type and plain state names with ordinary prompting, bare cues and direct injection.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "typed both first tokens /33",
+        "value": 26
+      },
+      {
+        "name": "typed bare both /33",
+        "value": 0
+      },
+      {
+        "name": "typed direct both /33",
+        "value": 12
+      },
+      {
+        "name": "typed paired city crossovers /33",
+        "value": 27
+      },
+      {
+        "name": "plain both first tokens /33",
+        "value": 2
+      },
+      {
+        "name": "fresh prose KL nats/token",
+        "value": 0.000975
+      },
+      {
+        "name": "max typed novel-cue write ratio",
+        "value": 0.428
+      }
+    ],
+    "controls": [
+      "bare cues",
+      "ordinary English prompts",
+      "direct activation injection",
+      "fresh prose",
+      "unfamiliar cues"
+    ],
+    "limitations": [
+      "One native patch; first tokens, not whole names; typed wording critical; substantial unfamiliar-cue leakage. Foreign weight compilation untested."
+    ],
+    "source": "https://github.com/anttiluode/PortablePlatonicLLMoperations/blob/main/runs/20261219-190835_frozen_states/report.json",
+    "motifs": [
+      "dec19-gated-weight-operations",
+      "dec18-19-callable-computation"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "US state",
+      "count": 33
+    }
+  },
+  {
+    "id": "dec19-rotation-operation-transfer",
+    "node": "PortablePlatonicLLMoperations",
+    "claim": "Scaled orthogonal map transfers a task contrast better than ridge on two completed seeds",
+    "design": "Neutral prose alignment; contrast correction and native recipient magnitude calibration; compare compensated direction selectivity on test countries.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "rotation selectivity seed 1 nats",
+        "value": 3.19
+      },
+      {
+        "name": "ridge selectivity seed 1 nats",
+        "value": 0.75
+      },
+      {
+        "name": "rotation selectivity seed 4 nats",
+        "value": 3.11
+      },
+      {
+        "name": "ridge selectivity seed 4 nats",
+        "value": 0.77
+      }
+    ],
+    "controls": [
+      "ridge",
+      "native pulse",
+      "wrong operation",
+      "matched random angles"
+    ],
+    "limitations": [
+      "Two completed seeds of rerun; two failed original native pulse checks and earlier seed 0 not rerun. 18 country-seed trials, repeated operands. No independent proof of foreign weight editing."
+    ],
+    "source": "https://github.com/anttiluode/PortablePlatonicLLMoperations/blob/main/runs/20261219-192950_pulse_bridge_study/report.json",
+    "motifs": [
+      "dec18-19-callable-computation"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "country-seed trial",
+      "count": 18
+    }
   }
 ]
