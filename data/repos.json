@@ -2797,7 +2797,7 @@
     "name": "Genealogy",
     "url": "https://github.com/anttiluode/Genealogy",
     "default_branch": "main",
-    "size": 9214,
+    "size": 10326,
     "visibility": "public",
     "description": "My repo genealogy. Sol repo. ",
     "created_at": "2026-09-15T14:42:27Z",
@@ -5076,9 +5076,9 @@
     "default_branch": "main",
     "size": 3566,
     "visibility": "public",
-    "description": "Test cross-model operation effects on a different operand",
-    "created_at": null,
-    "updated_at": null,
+    "description": "Opus 5",
+    "created_at": "2026-12-19T12:46:30Z",
+    "updated_at": "2026-12-19T12:47:03Z",
     "inventory_status": "reviewed"
   },
   {
@@ -5756,11 +5756,11 @@
     "name": "PortablePlatonicLLMoperations",
     "url": "https://github.com/anttiluode/PortablePlatonicLLMoperations",
     "default_branch": "main",
-    "size": 16177,
+    "size": 16072,
     "visibility": "public",
-    "description": "Install two cue-selected relations in two native SwiGLU units",
-    "created_at": null,
-    "updated_at": null,
+    "description": "astra",
+    "created_at": "2026-12-19T14:14:35Z",
+    "updated_at": "2026-12-19T14:38:12Z",
     "inventory_status": "reviewed"
   },
   {
