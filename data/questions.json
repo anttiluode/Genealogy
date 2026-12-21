@@ -2685,5 +2685,79 @@
         }
       ]
     }
+  },
+  {
+    "id": "dec20-self-sorting-wiring-generalization",
+    "title": "Does context-conditioned structural growth work outside simple disjoint wiring worlds?",
+    "state": "open",
+    "motifs": [
+      "dec20-residue-to-wiring",
+      "dec20-budget-lifetime-plasticity"
+    ],
+    "evidence": [
+      "dec20-verso-context-growth",
+      "dec20-verso-lifetime-budget",
+      "dec20-haara-context-wiring",
+      "dec20-haara-move"
+    ],
+    "competing_explanations": [
+      "Shared hidden-state inference and residual-guided edge growth can support useful specialization even when task circuitry overlaps and signals are noisy.",
+      "The present effects follow from disjoint known-style generators, the one-wire restriction, engineered sorting and lifetime credit."
+    ],
+    "known": [
+      "Self-sorting Haara reaches 95% vs 52% unsorted; weight retraining alone stays at chance after a disjoint move.",
+      "Larger capacity or shorter memory restores late adaptation; age is not sufficient."
+    ],
+    "missing_discriminator": "A budget-matched test with overlapping multi-hop/nonlinear routes, hidden contexts, sensor noise and competing pruning policies.",
+    "candidate_experiment": {
+      "design": "Train newborn stacks on mixed predictive and supervised tasks with partly overlapping routes. Compare random, gradient/residual, context-conditioned and dense routing; allow multiple input wires and train controls with matched compute. Switch environments at several ages and ablate learned paths.",
+      "cost": "Small NumPy/PyTorch lattice; multi-seed GPU runs.",
+      "outcomes": [
+        {
+          "if": "Self-sorted residual growth maintains better transfer than matched controls across noisy overlapping tasks",
+          "then": "Supports a more general developmental routing mechanism."
+        },
+        {
+          "if": "The gap disappears when alternate paths or pruning rules are allowed",
+          "then": "The present effect is restricted to the engineered bottleneck or credit scheme."
+        }
+      ]
+    }
+  },
+  {
+    "id": "dec20-habit-vs-calibrated-evidence",
+    "title": "Does a use trace provide value beyond calibrated uncertainty and replay?",
+    "state": "open",
+    "motifs": [
+      "dec20-cortical-control"
+    ],
+    "evidence": [
+      "dec20-taipumus-trust",
+      "dec20-loosequalia6-unreliable",
+      "dec20-tottumus-replay"
+    ],
+    "competing_explanations": [
+      "Habit serves as a useful cheap prior when sensory evidence is unreliable or computation is scarce.",
+      "Habit merely compensates for overconfident perception, excessive exploration or limited replay."
+    ],
+    "known": [
+      "Adaptive trust misses its accuracy target; unreliable-eye gains are exploratory.",
+      "Tottumus with exhaustive replay does not benefit from habit."
+    ],
+    "missing_discriminator": "Compare matched inference compute and calibrated evidence uncertainty against the habit prior on unseen ecologies.",
+    "candidate_experiment": {
+      "design": "Pre-register and freeze per-operation signed trust vs scalar trace vs a calibrated uncertainty/replay-only policy; evaluate held-out photo corruptions, hidden rule switches and real task-call costs.",
+      "cost": "Cached image edits and synthetic traces; confirm selected cases with live FLUX.",
+      "outcomes": [
+        {
+          "if": "Habit improves held-out reward or code length at equal calibration and compute",
+          "then": "Supports an independent recency-prior benefit."
+        },
+        {
+          "if": "The gain vanishes under calibrated uncertainty",
+          "then": "Treat habit as a workaround for the existing inference policy."
+        }
+      ]
+    }
   }
 ]

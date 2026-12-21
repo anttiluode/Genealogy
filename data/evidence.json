@@ -19102,5 +19102,525 @@
       "unit": "country-seed trial",
       "count": 18
     }
+  },
+  {
+    "id": "dec20-cortex-cue-geometry",
+    "node": "CorticalTransformer",
+    "claim": "Uniform cue scaling is not equivalent to changing cue composition.",
+    "design": "Frozen-checkpoint directional and uniform stress on isolated controller, held spatial layout.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "uniform 0.25 accuracy",
+        "value": 0.992
+      },
+      {
+        "name": "fixed-norm direction-only accuracy",
+        "value": 0.025
+      },
+      {
+        "name": "query/rule-only accuracy",
+        "value": 0.026
+      }
+    ],
+    "controls": [
+      "Uniform all channels",
+      "Fixed L2 norm",
+      "Role flag alone"
+    ],
+    "limitations": [
+      "RMS normalization makes some scale invariance a built-in property; not a result about SmolLM residual writes."
+    ],
+    "source": "https://github.com/anttiluode/CorticalTransformer/blob/main/PHASE3.md",
+    "motifs": [
+      "dec20-cortical-control"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "seed",
+      "count": 3
+    }
+  },
+  {
+    "id": "dec20-cortex-feedback-switch",
+    "node": "CorticalTransformer",
+    "claim": "A persistent controller infers an uncued hidden rule from noisy binary outcome feedback.",
+    "design": "Frozen execution lattice; 0.04 reversal probability and 0.18 feedback corruption; compare adaptive and fixed learned gains.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "adaptive rule accuracy",
+        "value": 0.853
+      },
+      {
+        "name": "fixed rule accuracy",
+        "value": 0.852
+      },
+      {
+        "name": "state reset accuracy",
+        "value": 0.5
+      },
+      {
+        "name": "known-statistics Bayesian accuracy",
+        "value": 0.855
+      }
+    ],
+    "controls": [
+      "State reset",
+      "Shuffled feedback",
+      "Learned constant gain",
+      "Bayesian reference"
+    ],
+    "limitations": [
+      "Adaptive gain does not materially outperform fixed; synthetic two-operation task, body execution imperfect, designed evidence state."
+    ],
+    "source": "https://github.com/anttiluode/CorticalTransformer/blob/main/PHASE4A.md",
+    "motifs": [
+      "dec20-cortical-control"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "seed/body pair",
+      "count": 3
+    }
+  },
+  {
+    "id": "dec20-taipumus-habit",
+    "node": "Taipumus",
+    "claim": "A use trace helps where favourite operations return, but not universally.",
+    "design": "Six abstract operations and three switch ecologies; transplant trace without changing weights.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "home trace accuracy",
+        "value": 0.769
+      },
+      {
+        "name": "home no trace accuracy",
+        "value": 0.716
+      },
+      {
+        "name": "uniform change percentage points",
+        "value": -0.4
+      }
+    ],
+    "controls": [
+      "No trace",
+      "Uniform ecology",
+      "Stale ecology",
+      "Trace swap"
+    ],
+    "limitations": [
+      "Abstract operations and designed trace; not physiological layer 6b."
+    ],
+    "source": "https://github.com/anttiluode/Taipumus/blob/main/README.md",
+    "motifs": [
+      "dec20-cortical-control"
+    ],
+    "held_out": true,
+    "external_data": false
+  },
+  {
+    "id": "dec20-taipumus-trust",
+    "node": "Taipumus",
+    "claim": "Online habit trust adapts, but missed its preregistered choice-improvement target.",
+    "design": "Switching ecologies, compare constant trust and adaptive trust; failure-history and shuffled-credit controls.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "accuracy gain percentage points",
+        "value": 0.23
+      },
+      {
+        "name": "preregistered threshold percentage points",
+        "value": 0.5
+      },
+      {
+        "name": "final stale-world trust",
+        "value": 0.04
+      },
+      {
+        "name": "failed habit tried first adaptive",
+        "value": 0.32
+      },
+      {
+        "name": "failed habit tried first fixed",
+        "value": 0.6
+      }
+    ],
+    "controls": [
+      "Constant trust",
+      "No habits",
+      "Told ecology",
+      "Wrong-operation credit"
+    ],
+    "limitations": [
+      "One scalar trust dial; avoids relying on habit but does not learn negative trust in this run; small ceiling."
+    ],
+    "source": "https://github.com/anttiluode/Taipumus/blob/main/RESULTS_2.md",
+    "motifs": [
+      "dec20-cortical-control"
+    ],
+    "held_out": true,
+    "external_data": false
+  },
+  {
+    "id": "dec20-loosequalia6-twins",
+    "node": "LooseQualia6",
+    "claim": "Different training ecologies bias operation selection on unseen generated images.",
+    "design": "48 damaged or clean states on 12 generated photos; 288 FLUX edits cached for childhood, held-out photos for transfer.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "different first operation",
+        "value": 0.76
+      },
+      {
+        "name": "share of oracle best gain",
+        "value": 0.5
+      },
+      {
+        "name": "fully held predictions",
+        "value": 1
+      },
+      {
+        "name": "total predictions",
+        "value": 6
+      }
+    ],
+    "controls": [
+      "Best fixed hand",
+      "No habit",
+      "Habit swap",
+      "Same-twin stochastic repeats"
+    ],
+    "limitations": [
+      "Fixed wordings, teacher has hidden FLUX original; twin visual separation criterion failed."
+    ],
+    "source": "https://github.com/anttiluode/LooseQualia6/blob/main/RESULTS.md",
+    "motifs": [
+      "dec20-cortical-control"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "actual childhood edit",
+      "count": 288
+    }
+  },
+  {
+    "id": "dec20-loosequalia6-unreliable",
+    "node": "LooseQualia6",
+    "claim": "Habit improved choices most under artificially unreliable visual features in exploratory tuning.",
+    "design": "Tune curiosity first; add habit and compare clear, noisy and zeroed features.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "unreliable no habit gain",
+        "value": 0.33
+      },
+      {
+        "name": "unreliable habit gain",
+        "value": 1.65
+      },
+      {
+        "name": "blind no habit gain",
+        "value": 4.22
+      },
+      {
+        "name": "blind habit gain",
+        "value": 4.14
+      }
+    ],
+    "controls": [
+      "Tuned no habit",
+      "Clear eyes",
+      "Blind eyes"
+    ],
+    "limitations": [
+      "Post-hoc; unreliable remains worse than blind, indicating miscalibrated sensory trust."
+    ],
+    "source": "https://github.com/anttiluode/LooseQualia6/blob/main/RESULTS.md",
+    "motifs": [
+      "dec20-cortical-control"
+    ],
+    "held_out": true,
+    "external_data": false
+  },
+  {
+    "id": "dec20-tottumus-compression",
+    "node": "Tottumus",
+    "claim": "Synchronized rule learning can encode switching synthetic fields losslessly; habit marginally reduces code length.",
+    "design": "24 fresh home lives of 600 frames, one replay allowed; separately decode one actual archive.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "habit bpp",
+        "value": 5.09
+      },
+      {
+        "name": "no habit bpp",
+        "value": 5.105
+      },
+      {
+        "name": "hold-last bpp",
+        "value": 5.775
+      },
+      {
+        "name": "LZMA frame difference bpp",
+        "value": 6.53
+      },
+      {
+        "name": "true-law floor bpp",
+        "value": 4.972
+      },
+      {
+        "name": "matched discovered laws",
+        "value": 84
+      },
+      {
+        "name": "separate process decode bpp",
+        "value": 5.099
+      }
+    ],
+    "controls": [
+      "No habit",
+      "Hold-last with same coder",
+      "LZMA differences",
+      "True law"
+    ],
+    "limitations": [
+      "Only one full roundtrip reported; shared floating-point implementations and known grammar; synthetic worlds."
+    ],
+    "source": "https://github.com/anttiluode/Tottumus/blob/main/README.md",
+    "motifs": [
+      "dec20-residue-to-wiring"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "home life",
+      "count": 24
+    }
+  },
+  {
+    "id": "dec20-tottumus-replay",
+    "node": "Tottumus",
+    "claim": "Habit matters most when alternative predictors cannot all be checked.",
+    "design": "Known laws, 200 fresh lives per ecology, compare zero to five replay candidates.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "zero replay home habit delta bpp",
+        "value": -0.0205
+      },
+      {
+        "name": "one replay home habit delta bpp",
+        "value": -0.0126
+      },
+      {
+        "name": "five replay home delta bpp",
+        "value": 0
+      },
+      {
+        "name": "zero replay uniform delta bpp",
+        "value": 0.0056
+      }
+    ],
+    "controls": [
+      "Random-law trace",
+      "No habit",
+      "Full replay"
+    ],
+    "limitations": [
+      "Zero effect with all alternatives checked follows by construction; per-world tuning with known laws."
+    ],
+    "source": "https://github.com/anttiluode/Tottumus/blob/main/README.md",
+    "motifs": [
+      "dec20-cortical-control"
+    ],
+    "held_out": true,
+    "external_data": false,
+    "sample": {
+      "unit": "life per world",
+      "count": 200
+    }
+  },
+  {
+    "id": "dec20-verso-context-growth",
+    "node": "Verso",
+    "claim": "Sorting experiences by inferred rules makes long-wire discovery more effective.",
+    "design": "256 linear columns, four hidden rules and 96 true individual wires; 8 lives, 14 nights.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "self-sorted wires after seven nights",
+        "value": 68
+      },
+      {
+        "name": "unsorted wires after seven nights",
+        "value": 29
+      },
+      {
+        "name": "self-sorted wires after fourteen",
+        "value": 96
+      },
+      {
+        "name": "unsorted wires after fourteen",
+        "value": 84
+      }
+    ],
+    "controls": [
+      "Mixed experience",
+      "True rule supplied"
+    ],
+    "limitations": [
+      "Fully observed linear noiseless world; HMM and partial correlation are external; one life adds one false wire."
+    ],
+    "source": "https://github.com/anttiluode/Verso/blob/main/README.md",
+    "motifs": [
+      "dec20-residue-to-wiring"
+    ],
+    "held_out": false,
+    "external_data": false,
+    "sample": {
+      "unit": "life per arm",
+      "count": 8
+    }
+  },
+  {
+    "id": "dec20-verso-lifetime-budget",
+    "node": "Verso",
+    "claim": "With fixed wiring capacity and lifetime credit, adaptation slows after a longer earlier life.",
+    "design": "Switch between disjoint three-rule worlds at different ages; compare unlimited room and short memory.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "new wires age 12 small lifelong at night 12",
+        "value": 0
+      },
+      {
+        "name": "new wires age 12 ample",
+        "value": 72
+      },
+      {
+        "name": "new wires age 12 six-night memory",
+        "value": 64
+      }
+    ],
+    "controls": [
+      "Newborn",
+      "Extra room",
+      "Six-night memory"
+    ],
+    "limitations": [
+      "Designed lifetime-value pruning, exact past frames; biological critical period not established."
+    ],
+    "source": "https://github.com/anttiluode/Verso/blob/main/README.md",
+    "motifs": [
+      "dec20-budget-lifetime-plasticity"
+    ],
+    "held_out": false,
+    "external_data": false,
+    "sample": {
+      "unit": "life per move condition",
+      "count": 6
+    }
+  },
+  {
+    "id": "dec20-haara-context-wiring",
+    "node": "Haara",
+    "claim": "Latent rule sorting and error-guided growth recover useful routes in an attention-column task.",
+    "design": "32 columns, three hidden rules, 48 required long wires; eight lives of 12 nights.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "unsorted answer accuracy",
+        "value": 0.52
+      },
+      {
+        "name": "self-sorted answer accuracy",
+        "value": 0.95
+      },
+      {
+        "name": "rule-told answer accuracy",
+        "value": 0.99
+      },
+      {
+        "name": "chance",
+        "value": 0.2
+      },
+      {
+        "name": "self-sorted lives recovering all wires",
+        "value": 8
+      }
+    ],
+    "controls": [
+      "Never sorts",
+      "Told rule"
+    ],
+    "limitations": [
+      "HMM/statistical growth supplied, one wire per context/receiver, simple modulo-five supervised task."
+    ],
+    "source": "https://github.com/anttiluode/Haara/blob/main/README.md",
+    "motifs": [
+      "dec20-residue-to-wiring"
+    ],
+    "held_out": false,
+    "external_data": false,
+    "sample": {
+      "unit": "life per arm",
+      "count": 8
+    }
+  },
+  {
+    "id": "dec20-haara-move",
+    "node": "Haara",
+    "claim": "A small budget and retained lifetime value limit later rewiring even when the arithmetic skill remains.",
+    "design": "Six lives per condition, different disjoint wiring requirements; accuracy twelve nights after move.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "age 0 lifelong small accuracy",
+        "value": 0.95
+      },
+      {
+        "name": "age 12 lifelong small accuracy",
+        "value": 0.42
+      },
+      {
+        "name": "age 12 ample accuracy",
+        "value": 0.95
+      },
+      {
+        "name": "age 12 forgetful accuracy",
+        "value": 0.96
+      },
+      {
+        "name": "age 12 sealed weight retraining accuracy",
+        "value": 0.2
+      }
+    ],
+    "controls": [
+      "Newborn",
+      "Room for both worlds",
+      "Six-night memory",
+      "No new wires, retrain weights"
+    ],
+    "limitations": [
+      "Selected pruning rule creates the lifetime bias; single long wire per context creates a strict information-access bottleneck; no sensor noise."
+    ],
+    "source": "https://github.com/anttiluode/Haara/blob/main/README.md",
+    "motifs": [
+      "dec20-budget-lifetime-plasticity"
+    ],
+    "held_out": false,
+    "external_data": false,
+    "sample": {
+      "unit": "life per move condition",
+      "count": 6
+    }
   }
 ]

@@ -746,5 +746,9 @@
   {
     "path": "december-17-19-platonic-operations.json",
     "enabled": true
+  },
+  {
+    "path": "december-20-developing-cortex.json",
+    "enabled": true
   }
 ]

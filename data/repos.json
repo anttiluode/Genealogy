@@ -1727,6 +1727,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "CorticalTransformer",
+    "url": "https://github.com/anttiluode/CorticalTransformer",
+    "default_branch": "main",
+    "size": 11289,
+    "visibility": "public",
+    "description": "Sol ",
+    "created_at": "2026-12-20T06:42:42Z",
+    "updated_at": "2026-12-20T08:21:04Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "CoupledSequenceLearners",
     "url": "https://github.com/anttiluode/CoupledSequenceLearners",
     "default_branch": "main",
@@ -3300,6 +3311,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "Haara",
+    "url": "https://github.com/anttiluode/Haara",
+    "default_branch": "main",
+    "size": 235,
+    "visibility": "public",
+    "description": "A CorticalTransformer born without long wires. It grows them from its own mistakes, and gets harder to rewire the longer it has lived.",
+    "created_at": "2026-12-20T20:02:59Z",
+    "updated_at": "2026-12-20T20:03:08Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "HailMery",
     "url": "https://github.com/anttiluode/HailMery",
     "default_branch": "main",
@@ -4353,6 +4375,17 @@
     "description": "Opus 55",
     "created_at": "2026-12-19T03:28:22Z",
     "updated_at": "2026-12-19T03:35:52Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "LooseQualia6",
+    "url": "https://github.com/anttiluode/LooseQualia6",
+    "default_branch": "main",
+    "size": 993,
+    "visibility": "public",
+    "description": "A creature that looks at a picture and decides what to do to it next. Twins with different upbringings, and a dreamer raised by your thumbs. FLUX.2 klein on an RTX 3060.",
+    "created_at": "2026-12-20T15:53:01Z",
+    "updated_at": "2026-12-20T15:53:09Z",
     "inventory_status": "reviewed"
   },
   {
@@ -7447,6 +7480,17 @@
     "inventory_status": "unread"
   },
   {
+    "name": "Taipumus",
+    "url": "https://github.com/anttiluode/Taipumus",
+    "default_branch": "main",
+    "size": 38,
+    "visibility": "public",
+    "description": "Can a system learn how readily to return to something it has done before? A toy study of habit, history and control.",
+    "created_at": "2026-12-20T14:36:44Z",
+    "updated_at": "2026-12-20T14:36:52Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "Takens-Gated-Deerskin",
     "url": "https://github.com/anttiluode/Takens-Gated-Deerskin",
     "default_branch": "main",
@@ -7887,6 +7931,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "Tottumus",
+    "url": "https://github.com/anttiluode/Tottumus",
+    "default_branch": "main",
+    "size": 234,
+    "visibility": "public",
+    "description": "A creature born knowing no laws. It finds them from surprise, and its habits are part of its compression code.",
+    "created_at": "2026-12-20T17:13:56Z",
+    "updated_at": "2026-12-20T17:14:05Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "ToyPhysicsModelCalleTads",
     "url": "https://github.com/anttiluode/ToyPhysicsModelCalleTads",
     "default_branch": "main",
@@ -7907,6 +7962,17 @@
     "created_at": "2024-09-25T15:30:46Z",
     "updated_at": "2024-09-25T15:59:51Z",
     "inventory_status": "unread"
+  },
+  {
+    "name": "TransformerBlocksAndCorticalColumns",
+    "url": "https://github.com/anttiluode/TransformerBlocksAndCorticalColumns",
+    "default_branch": "main",
+    "size": 270,
+    "visibility": "public",
+    "description": "Weeeeeeeeeeee. Few AI's and biobrain. ",
+    "created_at": "2026-12-20T06:09:05Z",
+    "updated_at": "2026-12-20T06:09:08Z",
+    "inventory_status": "reviewed"
   },
   {
     "name": "TransformerStudy",
@@ -8159,6 +8225,17 @@
     "description": "Opus 5.5 repo",
     "created_at": "2026-09-30T06:58:42Z",
     "updated_at": "2026-10-03T06:07:01Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "Verso",
+    "url": "https://github.com/anttiluode/Verso",
+    "default_branch": "main",
+    "size": 223,
+    "visibility": "public",
+    "description": "A newborn sheet of columns that grows its own long wires out of surprise, and develops a critical period.",
+    "created_at": "2026-12-20T18:05:23Z",
+    "updated_at": "2026-12-20T18:05:32Z",
     "inventory_status": "reviewed"
   },
   {

@@ -1,0 +1,301 @@
+{
+  "id": "december-20-developing-cortex",
+  "title": "From callable operations to a developing cortex",
+  "reviewed_at": "2026-12-21",
+  "order": 233,
+  "summary": "Seven December 20 repositories, from cortical-column hypotheses and persistent control through learned visual habits, lossless prediction and residual-guided self-wiring. Distinguishes structural plasticity from weight learning, and engineered age effects from biological claims.",
+  "nodes": [
+    {
+      "id": "TransformerBlocksAndCorticalColumns",
+      "family": "research-tools",
+      "status": "ledger",
+      "usefulness": "conceptual",
+      "confidence": "high",
+      "claim": "Relate native MLP operations to cortical-column processing",
+      "survived": "A literature and hypothesis bridge from the cue-selected two-unit native weight patch to cortical attention, inhibition, local recoding and layer 6b control.",
+      "killed": "A prose/PDF synthesis, not a causal brain experiment or proof that a transformer block is a cortical column.",
+      "tags": [
+        "2026-12-20",
+        "cortical-hypothesis",
+        "literature"
+      ],
+      "url": "https://github.com/anttiluode/TransformerBlocksAndCorticalColumns",
+      "era": "December 20 — From callable operations to developing cortex",
+      "era_order": 233,
+      "evidence": "https://github.com/anttiluode/TransformerBlocksAndCorticalColumns/blob/main/README.md"
+    },
+    {
+      "id": "CorticalTransformer",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Turn the transformer stack into recurrent, laterally connected columns",
+      "survived": "3D local lattice with competitive gain, separate descending control and local SwiGLU. Phase 3 isolated controller retains 99.2% accuracy under uniform 0.25 cue scaling versus 2.5% for a fixed-norm direction intervention. Fast recurrent state transplant follows donor rule 95.8% after one trial. Phase 4A hidden-rule feedback controller selects correctly 85.3% versus 50.0% with reset; fixed gain 85.2%.",
+      "killed": "The original excluded key/class pair test confounded OOD generalization. Slow register and leak are engineered, not learned anatomy; near-matched capacity controls do not isolate all computation differences. No evidence of actual cortical equivalence.",
+      "tags": [
+        "2026-12-20",
+        "lateral-lattice",
+        "persistent-control",
+        "prediction-error"
+      ],
+      "url": "https://github.com/anttiluode/CorticalTransformer",
+      "era": "December 20 — From callable operations to developing cortex",
+      "era_order": 233,
+      "evidence": "https://github.com/anttiluode/CorticalTransformer/blob/main/PHASE4A.md"
+    },
+    {
+      "id": "Taipumus",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Separate an operation from its history-dependent readiness",
+      "survived": "Six abstract operations: trace helps in returning-favourite ecology (71.6%→76.9%), not uniform; stale ecology prefers negative trace. Transplanting trace with identical weights changes choices. Adaptive trust drops 1.00→0.04 after a change; failed habit tried first 32% vs 60%.",
+      "killed": "Adaptive trust improves choice accuracy by only 0.23 points, below the preregistered 0.5. Designed trace and abstract body; no real LLM or biological synapse involved.",
+      "tags": [
+        "2026-12-20",
+        "habit",
+        "trace-transplant",
+        "online-trust"
+      ],
+      "url": "https://github.com/anttiluode/Taipumus",
+      "era": "December 20 — From callable operations to developing cortex",
+      "era_order": 233,
+      "evidence": "https://github.com/anttiluode/Taipumus/blob/main/README.md"
+    },
+    {
+      "id": "LooseQualia6",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Replace semantic wandering with learned choices of visual operations",
+      "survived": "Six FLUX editing prompts evaluated on 48 altered image states (288 edits), using ten visual features and learned context-dependent gain plus habit. Twins choose different first operations 76% of the time on unseen scenes. Exploratory tuned habit adds 1.32 gain points with unreliable eyes; Imagine learns from user votes.",
+      "killed": "Only 1/6 predictions fully held; the hands are fixed prompts, not discovered neural directions. FLUX-generated photos and hidden clean targets, no known target on uploaded photos. Unreliable eyes still lag blind; no evidence of acquired human-like taste.",
+      "tags": [
+        "2026-12-20",
+        "visual-operations",
+        "habit",
+        "image-editing"
+      ],
+      "url": "https://github.com/anttiluode/LooseQualia6",
+      "era": "December 20 — From callable operations to developing cortex",
+      "era_order": 233,
+      "evidence": "https://github.com/anttiluode/LooseQualia6/blob/main/RESULTS.md"
+    },
+    {
+      "id": "Tottumus",
+      "family": "probe-inference",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Discover predictors and synchronize their selection by coding only residues",
+      "survived": "Real entropy coder: sender and receiver learn the same laws from already decoded frames, no transmitted law or switch. Across 24 fresh 600-frame home lives, 5.090 bpp with habit vs 5.105 without, 5.775 hold-last and 6.530 LZMA differences. One separate-process decode exactly reconstructs its life. Replay yields larger gains than habit.",
+      "killed": "Habit saves only 0.015 bpp, and can delay discovery; generated dynamics fit the grammar and favourite ecology. Shared deterministic code/library versions required. Not a general compression benchmark or biological model.",
+      "tags": [
+        "2026-12-20",
+        "residue",
+        "lossless-coding",
+        "habit",
+        "switching-laws"
+      ],
+      "url": "https://github.com/anttiluode/Tottumus",
+      "era": "December 20 — From callable operations to developing cortex",
+      "era_order": 233,
+      "evidence": "https://github.com/anttiluode/Tottumus/blob/main/README.md"
+    },
+    {
+      "id": "Verso",
+      "family": "probe-inference",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Discover individual long-range delayed wires under inferred latent rules",
+      "survived": "256 columns, ~197,000 candidate wires. Eight self-sorting lives recover all 96 true wires by night 14 (one false in one life); mixed history finds 84 on average. With a 72-wire budget and full lifetime memory, after moving at age 12 no new wires recovered by night 12; extra room restores all 72, six-night memory restores 64.",
+      "killed": "Linear noiseless fully observed world, HMM sorting and partial correlation provided externally. Lifetime saved-error pruning is designed and explains age-dependent resistance; exact replay of history is not biological memory.",
+      "tags": [
+        "2026-12-20",
+        "structural-plasticity",
+        "latent-context",
+        "limited-budget",
+        "critical-period"
+      ],
+      "url": "https://github.com/anttiluode/Verso",
+      "era": "December 20 — From callable operations to developing cortex",
+      "era_order": 233,
+      "evidence": "https://github.com/anttiluode/Verso/blob/main/README.md"
+    },
+    {
+      "id": "Haara",
+      "family": "continuous-agents",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Grow task-specific routes in a working CorticalTransformer",
+      "survived": "32 columns born with only their vertical partner connections. Eight lives: self-sorting 95% vs unsorted 52%, rule-told 99%, chance 20%; all eight recover the needed connections with no wrong ones. Six-life move comparisons at age 12: 42% with 48 wires/full memory vs 95% with room, 96% with six-night memory; frozen wiring with weight retraining stays at 20%.",
+      "killed": "One synthetic mod-five skill with full answer feedback, no sensor noise. HMM, statistical growth, replay and lifetime-value pruning are engineered. One long wire per column/context restricts compensation. Age alone is not the cause; not evidence of a biological critical period.",
+      "tags": [
+        "2026-12-20",
+        "structural-plasticity",
+        "cortical-lattice",
+        "latent-context",
+        "critical-period"
+      ],
+      "url": "https://github.com/anttiluode/Haara",
+      "era": "December 20 — From callable operations to developing cortex",
+      "era_order": 233,
+      "evidence": "https://github.com/anttiluode/Haara/blob/main/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "PortablePlatonicLLMoperations",
+      "target": "TransformerBlocksAndCorticalColumns",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "The December 20 synthesis explicitly takes the prior two-unit MLP operation experiment as its starting point.",
+      "evidence": "https://github.com/anttiluode/TransformerBlocksAndCorticalColumns/blob/main/README.md"
+    },
+    {
+      "source": "TransformerBlocksAndCorticalColumns",
+      "target": "CorticalTransformer",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Turns the same cortical-column analogy into a testable recurrent lattice; no biological equivalence claimed.",
+      "evidence": "https://github.com/anttiluode/CorticalTransformer/blob/main/README.md"
+    },
+    {
+      "source": "CorticalTransformer",
+      "target": "Taipumus",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Taipumus explicitly extends the learned keep/change controller with a silent, use-dependent trace.",
+      "evidence": "https://github.com/anttiluode/Taipumus/blob/main/README.md"
+    },
+    {
+      "source": "PortablePlatonicLLMoperations",
+      "target": "Taipumus",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Taipumus separates selection bias from scaling the MLP write, in response to the native operation amplitude cliff.",
+      "evidence": "https://github.com/anttiluode/Taipumus/blob/main/README.md"
+    },
+    {
+      "source": "LooseQualia5",
+      "target": "LooseQualia6",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "From moving among concept slots to editing a reference image with a repertoire of operations.",
+      "evidence": "https://github.com/anttiluode/LooseQualia6/blob/main/README.md"
+    },
+    {
+      "source": "Taipumus",
+      "target": "LooseQualia6",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Habit trace biases choice among FLUX editing hands; contextual gains are learned from visual feedback.",
+      "evidence": "https://github.com/anttiluode/LooseQualia6/blob/main/README.md"
+    },
+    {
+      "source": "Luotain2",
+      "target": "Tottumus",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Uses the real residue-guided rule discoverer for changing field dynamics and synchronized prediction.",
+      "evidence": "https://github.com/anttiluode/Tottumus/blob/main/README.md"
+    },
+    {
+      "source": "Taipumus",
+      "target": "Tottumus",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The practiced-law trace biases which predictor wakes next.",
+      "evidence": "https://github.com/anttiluode/Tottumus/blob/main/README.md"
+    },
+    {
+      "source": "CorticalTransformer",
+      "target": "Verso",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Both are sheets of columns; Verso replaces fixed long-range topology with discovered delayed connections but uses linear predictors rather than attention columns.",
+      "evidence": "https://github.com/anttiluode/Verso/blob/main/README.md"
+    },
+    {
+      "source": "Luotain2",
+      "target": "Verso",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Transfers residual-guided proposal logic from field-shared offsets to individual sender/receiver/delay connections.",
+      "evidence": "https://github.com/anttiluode/Verso/blob/main/README.md"
+    },
+    {
+      "source": "Tottumus",
+      "target": "Verso",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Infers which latent rule an experience belongs to before searching its unexplained residual.",
+      "evidence": "https://github.com/anttiluode/Verso/blob/main/README.md"
+    },
+    {
+      "source": "Verso",
+      "target": "Haara",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Transfers latent-rule sorting, lifetime-value pruning and the limited budget from prediction to a supervised answering task.",
+      "evidence": "https://github.com/anttiluode/Haara/blob/main/README.md"
+    },
+    {
+      "source": "CorticalTransformer",
+      "target": "Haara",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Uses CorticalTransformer column equations; a test compares them with the original implementation.",
+      "evidence": "https://github.com/anttiluode/Haara/blob/main/README.md"
+    },
+    {
+      "source": "Luotain2",
+      "target": "Haara",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "The missing-route proposal follows the same residual-guided connection-discovery idea in a categorical task.",
+      "evidence": "https://github.com/anttiluode/Haara/blob/main/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec20-cortical-control",
+      "title": "Separate persistent control from the computation it selects",
+      "description": "A controller can maintain or change a selected operation without scaling its content. A usage trace biases future selection and may help, hurt, or be irrelevant depending on the world. The cortical analogy remains a hypothesis.",
+      "nodes": [
+        "PortablePlatonicLLMoperations",
+        "TransformerBlocksAndCorticalColumns",
+        "CorticalTransformer",
+        "Taipumus",
+        "LooseQualia6",
+        "Tottumus"
+      ]
+    },
+    {
+      "id": "dec20-residue-to-wiring",
+      "title": "Surprise suggests a rule, and a rule suggests its missing wires",
+      "description": "Residues guide discovery of explicit predictors and connections. Latent-context sorting avoids mixing evidence from different rules; separate the ability to infer the context from the ability to execute the computation.",
+      "nodes": [
+        "Luotain2",
+        "Tottumus",
+        "Verso",
+        "CorticalTransformer",
+        "Haara"
+      ]
+    },
+    {
+      "id": "dec20-budget-lifetime-plasticity",
+      "title": "A finite wiring budget and lifetime credit can entrench early experience",
+      "description": "In the synthetic Verso and Haara worlds, long-memory pruning resists novel wiring under a full budget. Extra capacity or shorter history restores adaptation. This is a designed lifetime-utility mechanism, not a demonstrated biological critical period.",
+      "nodes": [
+        "Verso",
+        "Haara"
+      ]
+    }
+  ]
+}

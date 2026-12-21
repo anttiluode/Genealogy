@@ -1187,5 +1187,41 @@
   },
   "dec19-bridge-rotation-null": {
     "dec18-19-callable-computation": "limits"
+  },
+  "dec20-cortex-cue-geometry": {
+    "dec20-cortical-control": "supports"
+  },
+  "dec20-cortex-feedback-switch": {
+    "dec20-cortical-control": "supports"
+  },
+  "dec20-taipumus-habit": {
+    "dec20-cortical-control": "supports"
+  },
+  "dec20-taipumus-trust": {
+    "dec20-cortical-control": "limits"
+  },
+  "dec20-loosequalia6-twins": {
+    "dec20-cortical-control": "documents"
+  },
+  "dec20-loosequalia6-unreliable": {
+    "dec20-cortical-control": "limits"
+  },
+  "dec20-tottumus-compression": {
+    "dec20-residue-to-wiring": "supports"
+  },
+  "dec20-tottumus-replay": {
+    "dec20-cortical-control": "supports"
+  },
+  "dec20-verso-context-growth": {
+    "dec20-residue-to-wiring": "supports"
+  },
+  "dec20-verso-lifetime-budget": {
+    "dec20-budget-lifetime-plasticity": "supports"
+  },
+  "dec20-haara-context-wiring": {
+    "dec20-residue-to-wiring": "supports"
+  },
+  "dec20-haara-move": {
+    "dec20-budget-lifetime-plasticity": "supports"
   }
 }
