@@ -1223,5 +1223,15 @@
   },
   "dec20-haara-move": {
     "dec20-budget-lifetime-plasticity": "supports"
+  },
+  "dec19-past-cross-model": {
+    "dec18-19-callable-computation": "supports"
+  },
+  "dec19-native-two-unit-edit": {
+    "dec19-gated-weight-operations": "supports",
+    "dec18-19-callable-computation": "supports"
+  },
+  "dec19-rotation-operation-transfer": {
+    "dec18-19-callable-computation": "documents"
   }
 }
