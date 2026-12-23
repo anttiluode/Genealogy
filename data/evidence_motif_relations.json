@@ -1233,5 +1233,29 @@
   },
   "dec19-rotation-operation-transfer": {
     "dec18-19-callable-computation": "documents"
+  },
+  "dec22-qwen-commutator-fit": {
+    "dec22-known-law-identifiability": "supports"
+  },
+  "dec22-qwen-commutator-quantisation": {
+    "dec22-known-law-identifiability": "limits"
+  },
+  "dec22-luotain-order-five-bounds": {
+    "dec22-known-law-identifiability": "documents"
+  },
+  "dec22-kierre-index-law": {
+    "dec22-known-law-identifiability": "supports"
+  },
+  "dec23-sointu-spectrum": {
+    "dec23-field-spectrum-boundary": "supports"
+  },
+  "dec23-sointuastra-prime-rings": {
+    "dec23-field-spectrum-boundary": "supports"
+  },
+  "dec23-sointu-torus": {
+    "dec23-field-spectrum-boundary": "documents"
+  },
+  "dec23-torus-controls": {
+    "dec23-field-spectrum-boundary": "supports"
   }
 }

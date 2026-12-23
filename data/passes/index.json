@@ -750,5 +750,9 @@
   {
     "path": "december-20-developing-cortex.json",
     "enabled": true
+  },
+  {
+    "path": "december-22-23-laws-and-resonance.json",
+    "enabled": true
   }
 ]

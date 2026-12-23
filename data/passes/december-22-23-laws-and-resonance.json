@@ -1,0 +1,204 @@
+{
+  "id": "december-22-23-laws-and-resonance",
+  "title": "From laws that look alike to rings that resonate",
+  "reviewed_at": "2026-12-23",
+  "order": 234,
+  "summary": "Five newly curated repositories and two existing-project follow-ups. The methodological thread is identifying what a measurement can and cannot distinguish, from transformer distortion to finite algebra and field spectra. These are distinct mathematical, numerical and model-based experiments.",
+  "nodes": [
+    {
+      "id": "QwenCommutator",
+      "url": "https://github.com/anttiluode/QwenCommutator",
+      "family": "probe-inference",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Use exact transformer blocks to identify and repair hidden observation distortions.",
+      "survived": "Qwen2.5-0.5B: law-based distortion identification 94.2% vs 87.3% law-free; fitted rank-16 subspace overlap 0.806 (rotation), 0.982 (projection), vs residual PCA 0.448/0.529 on 60 paired trials. Real W4 weight quantisation: law-only per-layer fit removes 12.0% of KL vs 49.5% supervised. Run 5 reweights tokens: positions 1–23 improve from 9.41% to 12.75%, but all-position improvement falls; W8 remains negative.",
+      "killed": "Exact-law null detection is by construction. Synthetic distortions share a known rank-16 linear family; real quantisation changes block functions. One model, one quantiser, fixed evaluation set; not a deployable repair requiring no FP model.",
+      "tags": [
+        "2026-12-22/23",
+        "commutator",
+        "quantisation",
+        "residual-stream"
+      ],
+      "era": "December 22–23 — Laws, resonance and winding",
+      "era_order": 234,
+      "evidence": "https://github.com/anttiluode/QwenCommutator/blob/main/RESULTS.md"
+    },
+    {
+      "id": "Kierre",
+      "url": "https://github.com/anttiluode/Kierre",
+      "family": "probe-inference",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Use phase-ring winding to separate two laws indistinguishable by finite tests.",
+      "survived": "For a Toeplitz operator T with one-sided inverse S, trace(TS−ST)=−W. Law 1117 holds; law 2538 differs by (1−vu)(x+uz). All 19 tested rings behave as predicted. Two independent finite probe families give similarity-map correlation 0.605 versus shuffled maximum 0.151 (0.443 after syntax/strength removal).",
+      "killed": "The index theorem and one-sided-shift counterexample are known; novelty of this particular bridge is unverified. Lean checks the ring algebra, not the winding-to-operator step. One pair of laws, not physical time or evidence about LLM representations.",
+      "tags": [
+        "2026-12-22/23",
+        "winding",
+        "magma",
+        "toeplitz",
+        "formal-math"
+      ],
+      "era": "December 22–23 — Laws, resonance and winding",
+      "era_order": 234,
+      "evidence": "https://github.com/anttiluode/Kierre/blob/main/README.md"
+    },
+    {
+      "id": "Sointu",
+      "url": "https://github.com/anttiluode/Sointu",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Test whether twisted TADS atoms reproduce local and long-range zeta-zero statistics.",
+      "survived": "Eight frozen atoms: gap ratio r=0.530 untwisted and 0.603 at twist 1/10, against GUE 0.603 and sampled zeros 0.617; one atom remains near Poisson. Number variance at L=10 is 1.004 for twisted atoms versus 0.324 for zeros. Prime-loop network gives repulsion but creates unwanted composite paths; Floquet search finds no second bound core mode in the tested channels. December 23: complex Q-balls exchange conserved charge, and the wound-ring study reports self-lensing suppresses the m=2 pinching mode near T≈0.032 in rotating-frame eigenanalysis. Strong kicks can still break the ring.",
+      "killed": "Twist and atom placement are imposed; matching generic local spectral statistics is not reproducing individual zeros or arithmetic. No RH result, permanent particle stability, or physical atom identification.",
+      "tags": [
+        "2026-12-22/23",
+        "tads",
+        "spectra",
+        "prime-loops",
+        "q-balls"
+      ],
+      "era": "December 22–23 — Laws, resonance and winding",
+      "era_order": 234,
+      "evidence": "https://github.com/anttiluode/Sointu/blob/main/README.md"
+    },
+    {
+      "id": "SointuAstra-site",
+      "url": "https://github.com/anttiluode/SointuAstra-site",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Test localization, clock interaction, and spectral resemblance in classical fields.",
+      "survived": "Prime-tuned three-ring resonator pilot produces 3,314 levels for 428 zeros; 141/199 circular shifts match at least as well. Radial oscillon survey finds three selected cores strong at t=4000 under finer-grid and larger-box checks. Complex field reproduction preserves global U(1) charge; 29 maxima are one connected region at the chosen threshold. PhiWorld2’s 108-dot frame survives circular averaging pixel-for-pixel.",
+      "killed": "Prescribed chirality, imposed loops, finite simulations and threshold-based counts; no distinct particle species, physical shells or zeta match. Circular averaging check applies to those frames, not all field states.",
+      "tags": [
+        "2026-12-22/23",
+        "oscillon",
+        "field-simulation",
+        "spectral-controls",
+        "phiworld"
+      ],
+      "era": "December 22–23 — Laws, resonance and winding",
+      "era_order": 234,
+      "evidence": "https://github.com/anttiluode/SointuAstra-site/blob/main/README.md"
+    },
+    {
+      "id": "TorusAstra-site",
+      "url": "https://github.com/anttiluode/TorusAstra-site",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Test wound complex-field rings and alternative confinement mechanisms.",
+      "survived": "Interactive 3D slice viewer compares 12 recorded simulations. The companion Sointu torus study reports pinching instability switched off near self-lensing T≈0.032 in rotating-frame eigenanalysis, though hard kicks still break rings. TorusAstra also tests scale action, standing-wave confinement, scalar attraction, prime/winding flags, Lorentz-symmetric coefficients and directed clock chains.",
+      "killed": "Uniform-stretch action is a trial trajectory, not measured quantization; prime flag improves neither held-out noise seed, and free fields fail to form a lasting second peak in the sampled window. Directed ratios require supplied links. No physical Planck constant, particle identity or emergent arithmetic claimed.",
+      "tags": [
+        "2026-12-22/23",
+        "torus",
+        "winding",
+        "q-balls",
+        "stability",
+        "field-controls"
+      ],
+      "era": "December 22–23 — Laws, resonance and winding",
+      "era_order": 234,
+      "evidence": "https://github.com/anttiluode/TorusAstra-site/blob/main/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Luotain2",
+      "target": "QwenCommutator",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "QwenCommutator explicitly transfers Luotain2's known-law commutator test to frozen transformer blocks.",
+      "evidence": "https://github.com/anttiluode/QwenCommutator/blob/main/RESULTS.md"
+    },
+    {
+      "source": "Luotain",
+      "target": "Kierre",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "Kierre uses laws from Luotain and constructs the one-sided inverse witness.",
+      "evidence": "https://github.com/anttiluode/Kierre/blob/main/README.md"
+    },
+    {
+      "source": "RajapintaFable",
+      "target": "Kierre",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Kierre reads frozen phase rings from RajapintaFable's quench.",
+      "evidence": "https://github.com/anttiluode/Kierre/blob/main/README.md"
+    },
+    {
+      "source": "phi-world-theory",
+      "target": "Sointu",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Sointu revisits PhiWorld's field-dependent clock speed; this is a shared model idea, not a verified code fork.",
+      "evidence": "https://github.com/anttiluode/Sointu/blob/main/README.md"
+    },
+    {
+      "source": "phi-world-theory",
+      "target": "SointuAstra-site",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "The gallery reproduces PhiWorld2 frame and complex field controls.",
+      "evidence": "https://github.com/anttiluode/SointuAstra-site/blob/main/README.md"
+    },
+    {
+      "source": "Sointu",
+      "target": "SointuAstra-site",
+      "type": "converges",
+      "confidence": "high",
+      "why": "The gallery uses Sointu's zeta data and compares prescribed prime resonators to it.",
+      "evidence": "https://github.com/anttiluode/SointuAstra-site/blob/main/README.md"
+    },
+    {
+      "source": "SointuAstra-site",
+      "target": "TorusAstra-site",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Both use classical field experiments and controls to study localization; the torus viewer extends the ring question.",
+      "evidence": "https://github.com/anttiluode/TorusAstra-site/blob/main/README.md"
+    },
+    {
+      "source": "Sointu",
+      "target": "TorusAstra-site",
+      "type": "converges",
+      "confidence": "high",
+      "why": "Sointu's torus study explicitly links the TorusAstra viewer and compares self-lensing stabilization.",
+      "evidence": "https://github.com/anttiluode/TorusAstra-site/blob/main/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec22-known-law-identifiability",
+      "title": "A known law constrains but does not uniquely invert an observation",
+      "description": "Finite probes can leave an infinite counterexample invisible; exact dynamics can aid synthetic distortion recovery yet fail to undo much function-space damage.",
+      "nodes": [
+        "Luotain",
+        "Luotain2",
+        "Kierre",
+        "QwenCommutator"
+      ]
+    },
+    {
+      "id": "dec23-field-spectrum-boundary",
+      "title": "Generic resonance statistics do not identify arithmetic or particles",
+      "description": "Separate local spacing, long-range arithmetic, and actual stability; imposed loops and classical field localization do not establish physical particles.",
+      "nodes": [
+        "phi-world-theory",
+        "Sointu",
+        "SointuAstra-site",
+        "TorusAstra-site"
+      ]
+    }
+  ]
+}

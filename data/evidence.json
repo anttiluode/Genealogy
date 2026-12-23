@@ -19622,5 +19622,311 @@
       "unit": "life per move condition",
       "count": 6
     }
+  },
+  {
+    "id": "dec22-qwen-commutator-fit",
+    "node": "QwenCommutator",
+    "claim": "Exact-block consistency improves hidden subspace recovery over residual PCA.",
+    "design": "Fit rank-16 D through exact frozen blocks on paired synthetic rotate/project trials.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "rotate PCA overlap",
+        "value": 0.448
+      },
+      {
+        "name": "rotate fit overlap",
+        "value": 0.806
+      },
+      {
+        "name": "project PCA overlap",
+        "value": 0.529
+      },
+      {
+        "name": "project fit overlap",
+        "value": 0.982
+      },
+      {
+        "name": "paired trials improved",
+        "value": 60
+      }
+    ],
+    "controls": [
+      "Paired PCA",
+      "Held-out windows"
+    ],
+    "limitations": [
+      "True inverse family is included for invertible synthetic distortions; one model, noiseless observations."
+    ],
+    "source": "https://github.com/anttiluode/QwenCommutator/blob/main/RESULTS.md",
+    "motifs": [
+      "dec22-known-law-identifiability"
+    ],
+    "sample": {
+      "unit": "paired trial",
+      "count": 60
+    },
+    "held_out": true,
+    "external_data": false
+  },
+  {
+    "id": "dec22-qwen-commutator-quantisation",
+    "node": "QwenCommutator",
+    "claim": "Rank-16 law-only consistency repairs only a small fraction of real weight quantisation error.",
+    "design": "Compare paired supervised and law-only decoders; compare loss weighting in Run 5.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "W4 all-position KL fraction removed law-only per layer",
+        "value": 0.12
+      },
+      {
+        "name": "W4 supervised per layer",
+        "value": 0.495
+      },
+      {
+        "name": "W4 Run 5 noninitial base",
+        "value": 0.0941
+      },
+      {
+        "name": "W4 Run 5 noninitial best",
+        "value": 0.1275
+      },
+      {
+        "name": "W8 Run 5 base",
+        "value": -0.0637
+      }
+    ],
+    "controls": [
+      "Identity",
+      "Shared decoder",
+      "Supervised decoder",
+      "Position-0 weighting"
+    ],
+    "limitations": [
+      "Fixed quantizer and evaluation set; exact original block access needed."
+    ],
+    "source": "https://github.com/anttiluode/QwenCommutator/blob/main/RESULTS.md",
+    "motifs": [
+      "dec22-known-law-identifiability"
+    ],
+    "held_out": true,
+    "external_data": false
+  },
+  {
+    "id": "dec22-luotain-order-five-bounds",
+    "node": "Luotain",
+    "claim": "New order-five equivalence class count has a checked lower bound and conditional upper bound.",
+    "design": "Finite witnesses and rewriting certificates, then grouping using recorded prover verdicts.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "finite witnesses",
+        "value": 3567
+      },
+      {
+        "name": "rewriting certificates",
+        "value": 1097
+      },
+      {
+        "name": "lower bound",
+        "value": 13038
+      },
+      {
+        "name": "conditional upper bound",
+        "value": 14449
+      }
+    ],
+    "controls": [
+      "Separate lower-bound checker",
+      "Independent audit"
+    ],
+    "limitations": [
+      "Full upper-bound proofs not saved; depends on published trivial-model classification and Vampire verdicts; not all Lean-verified."
+    ],
+    "source": "https://github.com/anttiluode/Luotain/blob/main/note/NOTE.md",
+    "motifs": [
+      "dec22-known-law-identifiability"
+    ],
+    "external_data": false
+  },
+  {
+    "id": "dec22-kierre-index-law",
+    "node": "Kierre",
+    "claim": "Nonzero winding separates two laws agreeing on finite probes.",
+    "design": "One-sided Toeplitz inverse construction and numerical corner test of smooth and quenched phase rings.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "rings checked",
+        "value": 19
+      },
+      {
+        "name": "zero winding",
+        "value": 4
+      },
+      {
+        "name": "nonzero winding",
+        "value": 15
+      }
+    ],
+    "controls": [
+      "Zero winding",
+      "Positive and negative winding",
+      "Smooth and quenched rings"
+    ],
+    "limitations": [
+      "Mathematical index step on paper; Lean checks ring algebra only; finite matrix corners are illustrations."
+    ],
+    "source": "https://github.com/anttiluode/Kierre/blob/main/README.md",
+    "motifs": [
+      "dec22-known-law-identifiability"
+    ],
+    "sample": {
+      "unit": "ring",
+      "count": 19
+    },
+    "external_data": false
+  },
+  {
+    "id": "dec23-sointu-spectrum",
+    "node": "Sointu",
+    "claim": "Twisted crowds reproduce local GUE gap ratios but not zeta long-range rigidity.",
+    "design": "Compare frozen TADS atom spectra and random matrix controls, then number variance.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "eight atoms untwisted r",
+        "value": 0.53
+      },
+      {
+        "name": "eight atoms twist 1/10 r",
+        "value": 0.603
+      },
+      {
+        "name": "GUE r",
+        "value": 0.603
+      },
+      {
+        "name": "sampled zeta r",
+        "value": 0.617
+      },
+      {
+        "name": "TADS number variance L10",
+        "value": 1.004
+      },
+      {
+        "name": "zeta number variance L10",
+        "value": 0.324
+      }
+    ],
+    "controls": [
+      "Single atom",
+      "Untwisted crowd",
+      "Finer grid",
+      "GOE/GUE"
+    ],
+    "limitations": [
+      "Twists imposed; generic spectral statistics do not identify individual zeros or arithmetic."
+    ],
+    "source": "https://github.com/anttiluode/Sointu/blob/main/README.md",
+    "motifs": [
+      "dec23-field-spectrum-boundary"
+    ],
+    "external_data": true
+  },
+  {
+    "id": "dec23-sointuastra-prime-rings",
+    "node": "SointuAstra-site",
+    "claim": "Prime-tuned resonators fail the direct zeta-zero comparison.",
+    "design": "Compare resonance counts and nearest distances against circularly shifted zeros.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "model levels",
+        "value": 3314
+      },
+      {
+        "name": "target zeros",
+        "value": 428
+      },
+      {
+        "name": "shifts at least as good",
+        "value": 141
+      },
+      {
+        "name": "shifts tested",
+        "value": 199
+      }
+    ],
+    "controls": [
+      "Circular shifts",
+      "Integer and random delays"
+    ],
+    "limitations": [
+      "Single geometry, imposed chirality, unequal counts."
+    ],
+    "source": "https://github.com/anttiluode/SointuAstra-site/blob/main/README.md",
+    "motifs": [
+      "dec23-field-spectrum-boundary"
+    ],
+    "external_data": true
+  },
+  {
+    "id": "dec23-sointu-torus",
+    "node": "Sointu",
+    "claim": "Self-lensing can suppress the ring's pinching instability in the simulated complex field.",
+    "design": "Rotating-frame eigenvalues plus nonlinear 3D kick trials.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "linear stabilization T approximate",
+        "value": 0.032
+      }
+    ],
+    "controls": [
+      "No self-lensing",
+      "Kick strength",
+      "Grid controls"
+    ],
+    "limitations": [
+      "Linear stability is not permanent nonlinear stability or physical particle identity."
+    ],
+    "source": "https://github.com/anttiluode/Sointu/blob/main/torus/README.md",
+    "motifs": [
+      "dec23-field-spectrum-boundary"
+    ],
+    "external_data": false
+  },
+  {
+    "id": "dec23-torus-controls",
+    "node": "TorusAstra-site",
+    "claim": "Prime flags do not improve held-out growth predictions and free field does not form lasting second peak in sampled window.",
+    "design": "Winding atlas, free field and supplied clock-chain controls.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "noise seeds with improved prime-flag predictions",
+        "value": 0
+      },
+      {
+        "name": "noise seeds",
+        "value": 2
+      }
+    ],
+    "controls": [
+      "Fine grids",
+      "Held-out noise seeds",
+      "Supplied clock chain"
+    ],
+    "limitations": [
+      "Finite toy fields; directed clock map ratios are engineered."
+    ],
+    "source": "https://github.com/anttiluode/TorusAstra-site/blob/main/README.md",
+    "motifs": [
+      "dec23-field-spectrum-boundary"
+    ],
+    "held_out": true,
+    "external_data": false
   }
 ]

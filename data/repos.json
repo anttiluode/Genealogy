@@ -3817,6 +3817,18 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "Kierre",
+    "url": "https://github.com/anttiluode/Kierre",
+    "default_branch": "main",
+    "size": 12,
+    "visibility": "public",
+    "description": "Use phase-ring winding to separate two laws indistinguishable by finite tests.",
+    "created_at": "2026-12-22T17:32:18Z",
+    "created_at_basis": "earliest visible commit",
+    "updated_at": "2026-12-22T17:32:18Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "KolmeOvea",
     "url": "https://github.com/anttiluode/KolmeOvea",
     "default_branch": "main",
@@ -4403,11 +4415,11 @@
     "name": "Luotain",
     "url": "https://github.com/anttiluode/Luotain",
     "default_branch": "main",
-    "size": 2217,
+    "size": 2793,
     "visibility": "public",
     "description": "Claude Opus 55 repo. ",
     "created_at": "2026-09-29T16:00:21Z",
-    "updated_at": "2026-09-29T18:22:25Z",
+    "updated_at": "2026-12-22T15:02:43Z",
     "inventory_status": "reviewed"
   },
   {
@@ -5613,11 +5625,11 @@
     "name": "phi-world-theory",
     "url": "https://github.com/anttiluode/phi-world-theory",
     "default_branch": "main",
-    "size": 7350,
+    "size": 7364,
     "visibility": "public",
     "description": "The AI gang creates universe. ",
     "created_at": "2026-01-28T05:32:08Z",
-    "updated_at": "2026-01-29T05:17:33Z",
+    "updated_at": "2026-12-23T09:23:06Z",
     "inventory_status": "reviewed"
   },
   {
@@ -6025,6 +6037,18 @@
     "description": "This is where sol thinks we have landed. Sol repo. ",
     "created_at": "2026-09-25T08:17:34Z",
     "updated_at": "2026-09-25T14:25:57Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "QwenCommutator",
+    "url": "https://github.com/anttiluode/QwenCommutator",
+    "default_branch": "main",
+    "size": 239,
+    "visibility": "public",
+    "description": "Use exact transformer blocks to identify and repair hidden observation distortions.",
+    "created_at": "2026-12-21T13:23:38Z",
+    "created_at_basis": "earliest visible commit",
+    "updated_at": "2026-12-22T06:11:49Z",
     "inventory_status": "reviewed"
   },
   {
@@ -7062,6 +7086,30 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "Sointu",
+    "url": "https://github.com/anttiluode/Sointu",
+    "default_branch": "main",
+    "size": 2495,
+    "visibility": "public",
+    "description": "Test whether twisted TADS atoms reproduce local and long-range zeta-zero statistics.",
+    "created_at": "2026-12-22T18:19:59Z",
+    "created_at_basis": "earliest visible commit",
+    "updated_at": "2026-12-23T15:03:05Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "SointuAstra-site",
+    "url": "https://github.com/anttiluode/SointuAstra-site",
+    "default_branch": "main",
+    "size": 182000,
+    "visibility": "public",
+    "description": "Test localization, clock interaction, and spectral resemblance in classical fields.",
+    "created_at": "2026-12-22T18:36:51Z",
+    "created_at_basis": "earliest visible commit",
+    "updated_at": "2026-12-23T09:40:31Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "SOL",
     "url": "https://github.com/anttiluode/SOL",
     "default_branch": "main",
@@ -7950,6 +7998,18 @@
     "description": "opus 5.5",
     "created_at": "2026-11-07T18:40:53Z",
     "updated_at": "2026-11-08T04:46:51Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "TorusAstra-site",
+    "url": "https://github.com/anttiluode/TorusAstra-site",
+    "default_branch": "main",
+    "size": 9973,
+    "visibility": "public",
+    "description": "Test wound complex-field rings and alternative confinement mechanisms.",
+    "created_at": "2026-12-23T12:44:51Z",
+    "created_at_basis": "earliest visible commit",
+    "updated_at": "2026-12-23T15:32:34Z",
     "inventory_status": "reviewed"
   },
   {
