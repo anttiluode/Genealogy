@@ -2808,7 +2808,7 @@
     "name": "Genealogy",
     "url": "https://github.com/anttiluode/Genealogy",
     "default_branch": "main",
-    "size": 10943,
+    "size": 10997,
     "visibility": "public",
     "description": "My repo genealogy. Sol repo. ",
     "created_at": "2026-09-15T14:42:27Z",
@@ -3822,10 +3822,9 @@
     "default_branch": "main",
     "size": 12,
     "visibility": "public",
-    "description": "Use phase-ring winding to separate two laws indistinguishable by finite tests.",
-    "created_at": "2026-12-22T17:32:18Z",
-    "created_at_basis": "earliest visible commit",
-    "updated_at": "2026-12-22T17:32:18Z",
+    "description": "A frozen ring of phases decides whether two laws of algebra agree: exactly when its winding number is zero.",
+    "created_at": "2026-12-22T17:32:33Z",
+    "updated_at": "2026-12-22T17:32:43Z",
     "inventory_status": "reviewed"
   },
   {
@@ -4419,14 +4418,14 @@
     "visibility": "public",
     "description": "Claude Opus 55 repo. ",
     "created_at": "2026-09-29T16:00:21Z",
-    "updated_at": "2026-12-22T15:02:43Z",
+    "updated_at": "2026-09-29T18:22:25Z",
     "inventory_status": "reviewed"
   },
   {
     "name": "Luotain2",
     "url": "https://github.com/anttiluode/Luotain2",
     "default_branch": "main",
-    "size": 1200,
+    "size": 1230,
     "visibility": "public",
     "description": "Opus 55",
     "created_at": "2026-11-21T16:26:10Z",
@@ -5629,7 +5628,7 @@
     "visibility": "public",
     "description": "The AI gang creates universe. ",
     "created_at": "2026-01-28T05:32:08Z",
-    "updated_at": "2026-12-23T09:23:06Z",
+    "updated_at": "2026-01-29T05:17:33Z",
     "inventory_status": "reviewed"
   },
   {
@@ -6045,10 +6044,9 @@
     "default_branch": "main",
     "size": 239,
     "visibility": "public",
-    "description": "Use exact transformer blocks to identify and repair hidden observation distortions.",
-    "created_at": "2026-12-21T13:23:38Z",
-    "created_at_basis": "earliest visible commit",
-    "updated_at": "2026-12-22T06:11:49Z",
+    "description": "Claude",
+    "created_at": "2026-12-21T13:23:36Z",
+    "updated_at": "2026-12-21T13:28:26Z",
     "inventory_status": "reviewed"
   },
   {
@@ -7091,10 +7089,9 @@
     "default_branch": "main",
     "size": 2495,
     "visibility": "public",
-    "description": "Test whether twisted TADS atoms reproduce local and long-range zeta-zero statistics.",
+    "description": "One TADS atom rings like random notes. A crowd of them, each with a twist, spaces its notes like the zeros of the Riemann zeta function.",
     "created_at": "2026-12-22T18:19:59Z",
-    "created_at_basis": "earliest visible commit",
-    "updated_at": "2026-12-23T15:03:05Z",
+    "updated_at": "2026-12-22T18:20:08Z",
     "inventory_status": "reviewed"
   },
   {
@@ -7103,10 +7100,9 @@
     "default_branch": "main",
     "size": 182000,
     "visibility": "public",
-    "description": "Test localization, clock interaction, and spectral resemblance in classical fields.",
-    "created_at": "2026-12-22T18:36:51Z",
-    "created_at_basis": "earliest visible commit",
-    "updated_at": "2026-12-23T09:40:31Z",
+    "description": "SointuAstra field experiment gallery",
+    "created_at": "2026-12-23T09:35:32Z",
+    "updated_at": "2026-12-23T12:41:25Z",
     "inventory_status": "reviewed"
   },
   {
@@ -8006,10 +8002,9 @@
     "default_branch": "main",
     "size": 9973,
     "visibility": "public",
-    "description": "Test wound complex-field rings and alternative confinement mechanisms.",
-    "created_at": "2026-12-23T12:44:51Z",
-    "created_at_basis": "earliest visible commit",
-    "updated_at": "2026-12-23T15:32:34Z",
+    "description": "Interactive slices of spinning rings in a 3D complex field",
+    "created_at": "2026-12-23T12:45:02Z",
+    "updated_at": "2026-12-23T12:45:13Z",
     "inventory_status": "reviewed"
   },
   {
