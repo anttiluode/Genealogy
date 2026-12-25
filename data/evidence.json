@@ -19928,5 +19928,122 @@
     ],
     "held_out": true,
     "external_data": false
+  },
+  {
+    "id": "dec24-lawpaint-held-out-films",
+    "node": "LawPaint",
+    "claim": "Learned energy terms reproduce held-out synthetic motions better than a still-image control, with uneven robustness.",
+    "design": "Train on six films of 24 frames each; evaluate on films from a different, finer simulator.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "Melt frame 50 error",
+        "value": 0.9,
+        "unit": "%"
+      },
+      {
+        "name": "Melt still control frame 50 error",
+        "value": 70,
+        "unit": "%"
+      },
+      {
+        "name": "Skin frame 50 error",
+        "value": 6.3,
+        "unit": "%"
+      },
+      {
+        "name": "Skin still control frame 50 error",
+        "value": 273,
+        "unit": "%"
+      },
+      {
+        "name": "Grow frame 50 error",
+        "value": 3.9,
+        "unit": "%"
+      },
+      {
+        "name": "Grow still control frame 50 error",
+        "value": 63,
+        "unit": "%"
+      },
+      {
+        "name": "Oil frame 50 error",
+        "value": 3.1,
+        "unit": "%"
+      },
+      {
+        "name": "Oil still control frame 50 error",
+        "value": 68,
+        "unit": "%"
+      },
+      {
+        "name": "Jelly frame 50 error",
+        "value": 2.3,
+        "unit": "%"
+      },
+      {
+        "name": "Jelly still control frame 50 error",
+        "value": 85,
+        "unit": "%"
+      },
+      {
+        "name": "Skin frame 50 error with 2% camera noise",
+        "value": 55.6,
+        "unit": "%"
+      }
+    ],
+    "controls": [
+      "Still picture",
+      "Held-out films from finer simulator",
+      "2% camera noise"
+    ],
+    "limitations": [
+      "Synthetic footage only; basis contains the true terms.",
+      "Directed or self-powered dynamics outside basis."
+    ],
+    "source": "https://github.com/anttiluode/LawPaint/blob/main/README.md",
+    "motifs": [
+      "dec24-painted-energies"
+    ],
+    "held_out": true,
+    "external_data": false
+  },
+  {
+    "id": "dec24-lawpaint-energy-seams",
+    "node": "LawPaint",
+    "claim": "Blending energies before taking derivatives maintains non-rising total energy in the tested soft-seam paintings.",
+    "design": "Six random paintings mixing all five learned rules, 1,500 frames, compare against motion blending.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "Energy-blend paintings with energy rise",
+        "value": 0
+      },
+      {
+        "name": "Motion-blend paintings with energy rise",
+        "value": 4
+      },
+      {
+        "name": "Frames per painting",
+        "value": 1500
+      }
+    ],
+    "controls": [
+      "Blending motions instead",
+      "Hard-edged seams"
+    ],
+    "limitations": [
+      "Measured for low-damping Skin and Jelly, not a discrete-time proof.",
+      "Hard seams overshoot; finite synthetic tests."
+    ],
+    "source": "https://github.com/anttiluode/LawPaint/blob/main/README.md",
+    "motifs": [
+      "dec24-painted-energies"
+    ],
+    "sample": {
+      "unit": "random painting",
+      "count": 6
+    },
+    "external_data": false
   }
 ]

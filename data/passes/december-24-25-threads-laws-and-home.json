@@ -1,0 +1,199 @@
+{
+  "id": "december-24-25-threads-laws-and-home",
+  "title": "Lives as threads, laws as paint, messages as worlds",
+  "reviewed_at": "2026-12-25",
+  "order": 235,
+  "summary": "Six repositories on Christmas Eve and Christmas Day: an interoperable family-history viewer and simulation, a learned-energy painting experiment, and three related nonviolent browser adventures. The projects are useful artifacts; LawPaint's synthetic measurements are a separate empirical claim.",
+  "nodes": [
+    {
+      "id": "LifeThreads",
+      "url": "https://github.com/anttiluode/LifeThreads",
+      "family": "life-simulation",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "claim": "Make GEDCOM family histories navigable as 3D threads, with height representing time.",
+      "survived": "Roots, Loom, Land and Globe views; local browser import, uncertainty-aware placement, supported historical names, multi-file merge with reported conflicts and portable HTML export. An invented 10,000-person tree reportedly loaded in a few seconds on one PC.",
+      "killed": "Historical notes and translations are not independently checked; ambiguous places are omitted, approximations marked, and dense trees can be hard to navigate. Shared HTML still contains family data.",
+      "tags": [
+        "2026-12-24",
+        "genealogy",
+        "GEDCOM",
+        "geography",
+        "visualization"
+      ],
+      "era": "December 24–25 — Families, learned laws and worlds made of messages",
+      "era_order": 235,
+      "evidence": "https://github.com/anttiluode/LifeThreads/blob/main/README.md"
+    },
+    {
+      "id": "LifeOnEarth",
+      "url": "https://github.com/anttiluode/LifeOnEarth",
+      "family": "life-simulation",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "claim": "Extend Life2's family-dynasty simulation with a navigable 3D Earth and exportable family tree.",
+      "survived": "README says engine.js and history.js are unchanged, preserving replay and saves. Lineage threads follow migrations on the globe, and a synthetic GEDCOM export opens in LifeThreads.",
+      "killed": "Towns are chosen for the map from country-level state, terrain is exaggerated, modern borders are used, and exported family data are fictional. It is not historical reconstruction or a predictive model.",
+      "tags": [
+        "2026-12-24",
+        "family-history",
+        "life-game",
+        "GEDCOM",
+        "migration"
+      ],
+      "era": "December 24–25 — Families, learned laws and worlds made of messages",
+      "era_order": 235,
+      "evidence": "https://github.com/anttiluode/LifeOnEarth/blob/main/README.md"
+    },
+    {
+      "id": "EmojiIslesRoundWorld",
+      "url": "https://github.com/anttiluode/EmojiIslesRoundWorld",
+      "family": "story-worlds",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "claim": "Make a small nonviolent 3D emoji adventure on a spherical world.",
+      "survived": "24 potential companions, six gates, turn-based humour encounters, navigation rewards, browser saves, and reported simulated-player and reachability tests.",
+      "killed": "Automated play tests do not establish human enjoyment, device compatibility or medical safety; the world uses device-dependent emoji artwork.",
+      "tags": [
+        "2026-12-24",
+        "emoji",
+        "round-world",
+        "browser-game",
+        "nonviolent"
+      ],
+      "era": "December 24–25 — Families, learned laws and worlds made of messages",
+      "era_order": 235,
+      "evidence": "https://github.com/anttiluode/EmojiIslesRoundWorld/blob/main/README.md"
+    },
+    {
+      "id": "LawPaint",
+      "url": "https://github.com/anttiluode/LawPaint",
+      "family": "learned-dynamics",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Paint spatial mixtures of energies learned from short motion films, rather than blending independent motion fields.",
+      "survived": "Five learned rules, from six training films of 24 frames each; held-out frame-50 errors 0.9%, 6.3%, 3.9%, 3.1%, 2.3% for Melt, Skin, Grow, Oil, Jelly versus still-image controls 70%, 273%, 63%, 68%, 85%. Across six random paintings for 1,500 frames, total energy never rose; blending motions produced an energy rise in four of six.",
+      "killed": "All training footage is simulated; Skin error rises to 55.6% at frame 50 with 2% noise. The low-damping discrete-time guarantee is unproved; hard seams overshoot. The fitted basis includes true terms and excludes directed or self-powered dynamics. No general law-discovery or safety guarantee.",
+      "tags": [
+        "2026-12-24",
+        "energy",
+        "learned-laws",
+        "spatial-mixture",
+        "inverse-dynamics"
+      ],
+      "era": "December 24–25 — Families, learned laws and worlds made of messages",
+      "era_order": 235,
+      "evidence": "https://github.com/anttiluode/LawPaint/blob/main/README.md"
+    },
+    {
+      "id": "EmojiIslesLongWayHome",
+      "url": "https://github.com/anttiluode/EmojiIslesLongWayHome",
+      "family": "story-worlds",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "claim": "Turn the round emoji planet into a gentle adventure about finding home and bringing a friend.",
+      "survived": "Retains the earlier humour-based gate system (battle.js is identical); companions can travel and build a village, the mouse maps actual exploration, and story scenes, music and an explorable ending extend the base game.",
+      "killed": "Tests are documented, not rerun here; no human play-study or medical safety validation.",
+      "tags": [
+        "2026-12-24",
+        "emoji",
+        "narrative",
+        "companions",
+        "browser-game"
+      ],
+      "era": "December 24–25 — Families, learned laws and worlds made of messages",
+      "era_order": 235,
+      "evidence": "https://github.com/anttiluode/EmojiIslesLongWayHome/blob/main/README.md"
+    },
+    {
+      "id": "LongWayHome8",
+      "url": "https://github.com/anttiluode/LongWayHome8",
+      "family": "story-worlds",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "claim": "Turn a long correspondence into a quiet, walkable world where messages become physical objects.",
+      "survived": "Version 8 combines the version 6 and 7 branches according to NOTES.md; falling messages, persistent locations, conversation-preserving saves and an ending without combat. Most lines of the earlier emoji extrusion module remain identical.",
+      "killed": "Intermediate versions not separately reviewed; NOTES.md explicitly lists normal-speed human play, real-phone testing and listening as unchecked. Not a psychological experiment.",
+      "tags": [
+        "2026-12-25",
+        "emoji",
+        "messages",
+        "narrative",
+        "browser-game"
+      ],
+      "era": "December 24–25 — Families, learned laws and worlds made of messages",
+      "era_order": 235,
+      "evidence": "https://github.com/anttiluode/LongWayHome8/blob/main/NOTES.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Life2",
+      "target": "LifeOnEarth",
+      "type": "forks",
+      "confidence": "high",
+      "why": "LifeOnEarth explicitly identifies Life2 as its base and says engine.js and history.js are unchanged.",
+      "evidence": "https://github.com/anttiluode/LifeOnEarth/blob/main/README.md"
+    },
+    {
+      "source": "LifeThreads",
+      "target": "LifeOnEarth",
+      "type": "converges",
+      "confidence": "high",
+      "why": "LifeOnEarth exports invented GEDCOM family records for viewing in LifeThreads; this is interoperability, not a claim that the two projects share the same engine.",
+      "evidence": "https://github.com/anttiluode/LifeOnEarth/blob/main/README.md"
+    },
+    {
+      "source": "EmojiIslesRoundWorld",
+      "target": "EmojiIslesLongWayHome",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Both repositories have byte-identical js/battle.js blobs (20b0f9f5789d5df91c40f390ddf6df2390e05718); the latter extends the world and narrative.",
+      "evidence": "https://github.com/anttiluode/EmojiIslesLongWayHome/blob/main/js/battle.js"
+    },
+    {
+      "source": "EmojiIslesLongWayHome",
+      "target": "LongWayHome8",
+      "type": "inherits",
+      "confidence": "medium",
+      "why": "The projects retain the same emoji extrusion implementation (23 nonblank lines shared in the compared models.js files); NOTES.md identifies v8 as a merge of versions 6 and 7. Intermediate steps are not individually reviewed.",
+      "evidence": "https://github.com/anttiluode/LongWayHome8/blob/main/NOTES.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec24-life-threads-and-migration",
+      "title": "A life becomes a thread through time and place",
+      "description": "A real family-tree viewer and fictional dynasty game share an interoperable GEDCOM artifact. Real records and invented lives must remain distinct.",
+      "nodes": [
+        "Life2",
+        "LifeThreads",
+        "LifeOnEarth"
+      ]
+    },
+    {
+      "id": "dec24-25-emoji-world-as-story",
+      "title": "A small world becomes a story rather than a contest",
+      "description": "The emoji planet evolves from friendly turn-based gates to walking home, then into a world built of written messages.",
+      "nodes": [
+        "EmojiIslesRoundWorld",
+        "EmojiIslesLongWayHome",
+        "LongWayHome8"
+      ]
+    },
+    {
+      "id": "dec24-painted-energies",
+      "title": "Combine learned energies before differentiating",
+      "description": "A spatial blend of learned energies gives one force including seams, instead of independently blending motions. It is tested in a restricted synthetic basis.",
+      "nodes": [
+        "LawPaint"
+      ]
+    }
+  ]
+}

@@ -1257,5 +1257,11 @@
   },
   "dec23-torus-controls": {
     "dec23-field-spectrum-boundary": "supports"
+  },
+  "dec24-lawpaint-held-out-films": {
+    "dec24-painted-energies": "limits"
+  },
+  "dec24-lawpaint-energy-seams": {
+    "dec24-painted-energies": "supports"
   }
 }

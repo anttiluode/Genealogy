@@ -2222,6 +2222,28 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "EmojiIslesLongWayHome",
+    "url": "https://github.com/anttiluode/EmojiIslesLongWayHome",
+    "default_branch": "main",
+    "size": 23108,
+    "visibility": "public",
+    "description": "An extraordinarily small adventure on an unnecessarily large planet. A gentle 3D emoji story, playable in the browser.",
+    "created_at": "2026-12-24T19:30:07Z",
+    "updated_at": "2026-12-24T19:30:20Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "EmojiIslesRoundWorld",
+    "url": "https://github.com/anttiluode/EmojiIslesRoundWorld",
+    "default_branch": "main",
+    "size": 527,
+    "visibility": "public",
+    "description": "A small, silly 3D emoji game on a round planet. Six gates, all shut by people called Bob or Alice. Make them laugh.",
+    "created_at": "2026-12-24T18:01:03Z",
+    "updated_at": "2026-12-24T18:01:13Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "EntorhinalModeler",
     "url": "https://github.com/anttiluode/EntorhinalModeler",
     "default_branch": "main",
@@ -4004,6 +4026,17 @@
     "inventory_status": "unread"
   },
   {
+    "name": "LawPaint",
+    "url": "https://github.com/anttiluode/LawPaint",
+    "default_branch": "main",
+    "size": 192,
+    "visibility": "public",
+    "description": "Paint a picture with learned ways of moving: each brush is an energy learned from short films",
+    "created_at": "2026-12-24T18:04:09Z",
+    "updated_at": "2026-12-24T18:13:26Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "LazyRetrospectiveCreditAssignment",
     "url": "https://github.com/anttiluode/LazyRetrospectiveCreditAssignment",
     "default_branch": "main",
@@ -4081,6 +4114,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "LifeOnEarth",
+    "url": "https://github.com/anttiluode/LifeOnEarth",
+    "default_branch": "main",
+    "size": 1054,
+    "visibility": "public",
+    "description": "Play a family through history and watch it grow on a real 3D Earth. Plain HTML, no server.",
+    "created_at": "2026-12-24T08:58:36Z",
+    "updated_at": "2026-12-24T08:58:45Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "LifeSucks",
     "url": "https://github.com/anttiluode/LifeSucks",
     "default_branch": "main",
@@ -4089,6 +4133,17 @@
     "description": "Opus 55",
     "created_at": "2026-11-14T05:19:32Z",
     "updated_at": "2026-11-14T05:39:12Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "LifeThreads",
+    "url": "https://github.com/anttiluode/LifeThreads",
+    "default_branch": "main",
+    "size": 23792,
+    "visibility": "public",
+    "description": "A 3D family tree from any GEDCOM file. Every life is a thread, and height is time. Runs in your browser; nothing is uploaded.",
+    "created_at": "2026-12-24T06:23:14Z",
+    "updated_at": "2026-12-24T06:23:24Z",
     "inventory_status": "reviewed"
   },
   {
@@ -4310,6 +4365,17 @@
     "created_at": "2024-10-10T18:10:21Z",
     "updated_at": "2024-10-12T06:42:33Z",
     "inventory_status": "unread"
+  },
+  {
+    "name": "LongWayHome8",
+    "url": "https://github.com/anttiluode/LongWayHome8",
+    "default_branch": "main",
+    "size": 0,
+    "visibility": "public",
+    "description": "Emoji Isles: The Long Way Home. A small, quiet 3D story on a little round world made of messages. Runs in the browser, nothing to install.",
+    "created_at": "2026-12-25T07:39:16Z",
+    "updated_at": "2026-12-25T07:50:03Z",
+    "inventory_status": "reviewed"
   },
   {
     "name": "LoopAImemory",
