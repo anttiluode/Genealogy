@@ -1263,5 +1263,11 @@
   },
   "dec24-lawpaint-energy-seams": {
     "dec24-painted-energies": "supports"
+  },
+  "dec26-clocktocontent": {
+    "dec26-rotation": "supports"
+  },
+  "dec26-clockheadinterpolation": {
+    "dec26-rotation": "limits"
   }
 }

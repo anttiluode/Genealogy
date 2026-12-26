@@ -1,0 +1,287 @@
+{
+  "id": "december-25-26-echoes-and-clocks",
+  "title": "From echoes to the previous token",
+  "reviewed_at": "2026-12-26",
+  "order": 236,
+  "summary": "What can a signal tell us about time? Kaikukartta asks what listeners can infer from echoes. The next eight projects follow timing through wave memory, sleep recordings and transformer attention.",
+  "nodes": [
+    {
+      "id": "Kaikukartta",
+      "url": "https://github.com/anttiluode/Kaikukartta",
+      "family": "bounded-observer",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "high",
+      "claim": "What can listeners learn by comparing echoes?",
+      "survived": "Seven listeners can map a room yet miss its height. Changing one listener’s elevation distinguishes two otherwise identical rooms.",
+      "killed": "Some worlds still produce identical messages.",
+      "tags": [
+        "2026-12-25",
+        "timing",
+        "bounded-observer"
+      ],
+      "era": "December 25–26 — From echoes to the previous token",
+      "era_order": 236,
+      "evidence": "https://github.com/anttiluode/Kaikukartta/blob/main/README.md"
+    },
+    {
+      "id": "Return2Deerskin",
+      "url": "https://github.com/anttiluode/Return2Deerskin",
+      "family": "geometric-neuron",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can the arrival time of a pulse select a memory?",
+      "survived": "In an engineered two-bank wave system, the same weak pulse at different phases selected the intended memory in 384 of 384 requests.",
+      "killed": "Phase sensitivity alone does not establish coupling between independent oscillators.",
+      "tags": [
+        "2026-12-26",
+        "timing",
+        "geometric-neuron"
+      ],
+      "era": "December 25–26 — From echoes to the previous token",
+      "era_order": 236,
+      "evidence": "https://github.com/anttiluode/Return2Deerskin/blob/main/README.md"
+    },
+    {
+      "id": "TwoClocks",
+      "url": "https://github.com/anttiluode/TwoClocks",
+      "family": "neural-dynamics",
+      "status": "idea-mine",
+      "usefulness": "conceptual",
+      "confidence": "medium",
+      "claim": "Does memory keep intervals or just the order of events?",
+      "survived": "The hypothesis separates the clock that shapes a memory from the one that sets its replay speed.",
+      "killed": "The account of hippocampal replay remains a prediction.",
+      "tags": [
+        "2026-12-26",
+        "timing",
+        "neural-dynamics"
+      ],
+      "era": "December 25–26 — From echoes to the previous token",
+      "era_order": 236,
+      "evidence": "https://github.com/anttiluode/TwoClocks/blob/main/README.md"
+    },
+    {
+      "id": "SpindleTemperature",
+      "url": "https://github.com/anttiluode/SpindleTemperature",
+      "family": "neural-dynamics",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Does spindle frequency track temperature?",
+      "survived": "Across eight nights, the initial 4.1% per °C association fell to 0.2% after accounting for spindle type and the curve of the night.",
+      "killed": "The same time trend could absorb a real thermal effect.",
+      "tags": [
+        "2026-12-26",
+        "timing",
+        "neural-dynamics"
+      ],
+      "era": "December 25–26 — From echoes to the previous token",
+      "era_order": 236,
+      "evidence": "https://github.com/anttiluode/SpindleTemperature/blob/main/README.md"
+    },
+    {
+      "id": "CoolingProbe",
+      "url": "https://github.com/anttiluode/CoolingProbe",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Which heads depend on a positional clock?",
+      "survived": "Across three models, 79 of 80 identified induction heads stayed near their target when past positions were rescaled.",
+      "killed": "The exploratory 16× wavelength boundary has an exception in SmolLM2.",
+      "tags": [
+        "2026-12-26",
+        "timing",
+        "clockfield"
+      ],
+      "era": "December 25–26 — From echoes to the previous token",
+      "era_order": 236,
+      "evidence": "https://github.com/anttiluode/CoolingProbe/blob/master/README.md"
+    },
+    {
+      "id": "ClockToContent",
+      "url": "https://github.com/anttiluode/ClockToContent",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Where does a slower clock disrupt copying?",
+      "survived": "Halving rotary speed cut Qwen3-1.7B accuracy from 96.9% to 14.7%. Restoring six previous-token heads brought it back to 95.7%.",
+      "killed": "One repeated-token task cannot identify every use of position.",
+      "tags": [
+        "2026-12-26",
+        "timing",
+        "clockfield"
+      ],
+      "era": "December 25–26 — From echoes to the previous token",
+      "era_order": 236,
+      "evidence": "https://github.com/anttiluode/ClockToContent/blob/master/README.md"
+    },
+    {
+      "id": "SurpriseClock",
+      "url": "https://github.com/anttiluode/SurpriseClock",
+      "family": "clockfield",
+      "status": "negative",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Should surprising tokens get more space?",
+      "survived": "On nine papers at two lengths, Pythia-410M did better with the latest 2,048 tokens than with any tested compression scheme.",
+      "killed": "These texts do not establish how the model handles tasks requiring distant evidence.",
+      "tags": [
+        "2026-12-26",
+        "timing",
+        "clockfield"
+      ],
+      "era": "December 25–26 — From echoes to the previous token",
+      "era_order": 236,
+      "evidence": "https://github.com/anttiluode/SurpriseClock/blob/master/README.md"
+    },
+    {
+      "id": "ClockHeadInterpolation",
+      "url": "https://github.com/anttiluode/ClockHeadInterpolation",
+      "family": "clockfield",
+      "status": "negative",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Should local heads keep their original positions?",
+      "survived": "Exempting 30 clock heads from interpolation raised loss by 87% at 4,096 tokens and 44% at 6,144. The prediction failed on all nine papers at both lengths.",
+      "killed": "A separate local window for those heads remains untested.",
+      "tags": [
+        "2026-12-26",
+        "timing",
+        "clockfield"
+      ],
+      "era": "December 25–26 — From echoes to the previous token",
+      "era_order": 236,
+      "evidence": "https://github.com/anttiluode/ClockHeadInterpolation/blob/master/README.md"
+    },
+    {
+      "id": "WhereTimeBecomesContent",
+      "url": "https://github.com/anttiluode/WhereTimeBecomesContent",
+      "family": "clockfield",
+      "status": "ledger",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "How can position become usable content?",
+      "survived": "The paper and illustrated companion trace a path from identifying the previous token to reading it through a later key projection.",
+      "killed": "The weight analysis suggests a route. It does not prove which planes carry token identity.",
+      "tags": [
+        "2026-12-26",
+        "timing",
+        "clockfield"
+      ],
+      "era": "December 25–26 — From echoes to the previous token",
+      "era_order": 236,
+      "evidence": "https://github.com/anttiluode/WhereTimeBecomesContent/blob/master/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Kaikukartta",
+      "target": "TwoClocks",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "The final Echo Map chapter and TwoClocks both ask how the pace of learning survives in memory.",
+      "evidence": "https://github.com/anttiluode/TwoClocks/blob/main/README.md"
+    },
+    {
+      "source": "Return2Deerskin",
+      "target": "TwoClocks",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "TwoClocks uses the excitable sheet as an example of learned timing.",
+      "evidence": "https://github.com/anttiluode/TwoClocks/blob/main/README.md"
+    },
+    {
+      "source": "TwoClocks",
+      "target": "SpindleTemperature",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "The sleep analysis examines the readout side of the hypothesis.",
+      "evidence": "https://github.com/anttiluode/SpindleTemperature/blob/main/README.md"
+    },
+    {
+      "source": "CoolingProbe",
+      "target": "ClockToContent",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "ClockToContent intervenes on the previous-token heads identified in CoolingProbe.",
+      "evidence": "https://github.com/anttiluode/ClockToContent/blob/master/README.md"
+    },
+    {
+      "source": "CoolingProbe",
+      "target": "SurpriseClock",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Both vary the mapping from token index to rotary angle.",
+      "evidence": "https://github.com/anttiluode/SurpriseClock/blob/master/README.md"
+    },
+    {
+      "source": "SurpriseClock",
+      "target": "ClockHeadInterpolation",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The selective interpolation test reuses the nine texts and scoring windows.",
+      "evidence": "https://github.com/anttiluode/ClockHeadInterpolation/blob/master/README.md"
+    },
+    {
+      "source": "ClockToContent",
+      "target": "ClockHeadInterpolation",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "The Qwen repair result motivated the prediction about sparing local heads in Pythia.",
+      "evidence": "https://github.com/anttiluode/ClockHeadInterpolation/blob/master/README.md"
+    },
+    {
+      "source": "ClockToContent",
+      "target": "WhereTimeBecomesContent",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "The synthesis draws its six-head rescue from ClockToContent.",
+      "evidence": "https://github.com/anttiluode/WhereTimeBecomesContent/blob/master/README.md"
+    },
+    {
+      "source": "CoolingProbe",
+      "target": "WhereTimeBecomesContent",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "The paper assembles the rotary plane results from CoolingProbe.",
+      "evidence": "https://github.com/anttiluode/WhereTimeBecomesContent/blob/master/README.md"
+    },
+    {
+      "source": "SurpriseClock",
+      "target": "WhereTimeBecomesContent",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "The long-context discussion draws on SurpriseClock.",
+      "evidence": "https://github.com/anttiluode/WhereTimeBecomesContent/blob/master/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec26-memory",
+      "title": "What does a memory keep?",
+      "description": "Distinguish a stored interval from a rhythm supplied at recall.",
+      "nodes": [
+        "Kaikukartta",
+        "Return2Deerskin",
+        "TwoClocks",
+        "SpindleTemperature"
+      ]
+    },
+    {
+      "id": "dec26-rotation",
+      "title": "Reading position as content",
+      "description": "Compare activation repairs with selective position interpolation.",
+      "nodes": [
+        "CoolingProbe",
+        "ClockToContent",
+        "SurpriseClock",
+        "ClockHeadInterpolation",
+        "WhereTimeBecomesContent"
+      ]
+    }
+  ]
+}

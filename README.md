@@ -4,9 +4,23 @@ Evidence-backed archaeology of Antti Luode's research repositories.
 
 The central premise is that hundreds of repositories are not hundreds of independent ideas. The project separates raw repository inventory from curated scientific interpretation, then records explicit inheritance, corrections, rediscoveries, convergences, extracted mechanisms, empirical evidence, and the scientific questions that remain unresolved.
 
+## 25–26 December 2026 — From echoes to the previous token
+
+What can a signal tell us about time? Kaikukartta asks what listeners can infer from echoes. The next eight projects follow timing through wave memory, sleep recordings and transformer attention.
+
+- **[Kaikukartta](https://github.com/anttiluode/Kaikukartta)** — Seven listeners can map a room yet miss its height. Changing one listener’s elevation distinguishes two otherwise identical rooms. Some worlds still produce identical messages.
+- **[Return2Deerskin](https://github.com/anttiluode/Return2Deerskin)** — In an engineered two-bank wave system, the same weak pulse at different phases selected the intended memory in 384 of 384 requests. Phase sensitivity alone does not establish coupling between independent oscillators.
+- **[TwoClocks](https://github.com/anttiluode/TwoClocks)** — The hypothesis separates the clock that shapes a memory from the one that sets its replay speed. The account of hippocampal replay remains a prediction.
+- **[SpindleTemperature](https://github.com/anttiluode/SpindleTemperature)** — Across eight nights, the initial 4.1% per °C association fell to 0.2% after accounting for spindle type and the curve of the night. The same time trend could absorb a real thermal effect.
+- **[CoolingProbe](https://github.com/anttiluode/CoolingProbe)** — Across three models, 79 of 80 identified induction heads stayed near their target when past positions were rescaled. The exploratory 16× wavelength boundary has an exception in SmolLM2.
+- **[ClockToContent](https://github.com/anttiluode/ClockToContent)** — Halving rotary speed cut Qwen3-1.7B accuracy from 96.9% to 14.7%. Restoring six previous-token heads brought it back to 95.7%. One repeated-token task cannot identify every use of position.
+- **[SurpriseClock](https://github.com/anttiluode/SurpriseClock)** — On nine papers at two lengths, Pythia-410M did better with the latest 2,048 tokens than with any tested compression scheme. These texts do not establish how the model handles tasks requiring distant evidence.
+- **[ClockHeadInterpolation](https://github.com/anttiluode/ClockHeadInterpolation)** — Exempting 30 clock heads from interpolation raised loss by 87% at 4,096 tokens and 44% at 6,144. The prediction failed on all nine papers at both lengths. A separate local window for those heads remains untested.
+- **[WhereTimeBecomesContent](https://github.com/anttiluode/WhereTimeBecomesContent)** — The paper and illustrated companion trace a path from identifying the previous token to reading it through a later key projection. The weight analysis suggests a route. It does not prove which planes carry token identity.
+
 ## 24–25 December 2026 — Lives as threads, laws as paint, messages as worlds
 
-December 24: 11 reported commits — LifeThreads 5, EmojiIslesLongWayHome 2, LawPaint 2, EmojiIslesRoundWorld 1, LifeOnEarth 1. December 25: 2 reported commits — LongWayHome8 2.
+December 24: 11 reported commits — LifeThreads 5, EmojiIslesLongWayHome 2, LawPaint 2, EmojiIslesRoundWorld 1, LifeOnEarth 1. December 25: 6 reported commits — LongWayHome8 3, Kaikukartta 2 and Genealogy 1.
 
 Six repositories on Christmas Eve and Christmas Day: an interoperable family-history viewer and simulation, a learned-energy painting experiment, and three related nonviolent browser adventures. The projects are useful artifacts; LawPaint's synthetic measurements are a separate empirical claim.
 

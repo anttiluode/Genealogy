@@ -758,5 +758,9 @@
   {
     "path": "december-24-25-threads-laws-and-home.json",
     "enabled": true
+  },
+  {
+    "path": "december-25-26-echoes-and-clocks.json",
+    "enabled": true
   }
 ]

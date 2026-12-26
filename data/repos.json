@@ -1430,6 +1430,28 @@
     "inventory_status": "unread"
   },
   {
+    "created_at": "2026-12-26T16:12:59Z",
+    "default_branch": "master",
+    "description": "Sparing a transformer's clock heads from position interpolation is the worst choice (Pythia-410m, preregistered)",
+    "name": "ClockHeadInterpolation",
+    "size": 0,
+    "updated_at": "2026-12-26T16:13:08Z",
+    "url": "https://github.com/anttiluode/ClockHeadInterpolation",
+    "visibility": "public",
+    "inventory_status": "reviewed"
+  },
+  {
+    "created_at": "2026-12-26T14:03:47Z",
+    "default_branch": "master",
+    "description": "Where a transformer's rotary clock lives, and how a slowed clock reaches induction heads as content (Qwen3-1.7B)",
+    "name": "ClockToContent",
+    "size": 10,
+    "updated_at": "2026-12-26T14:03:55Z",
+    "url": "https://github.com/anttiluode/ClockToContent",
+    "visibility": "public",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "ClosingTime",
     "url": "https://github.com/anttiluode/ClosingTime",
     "default_branch": "main",
@@ -1702,6 +1724,17 @@
     "description": "Astra 63",
     "created_at": "2026-12-19T05:20:38Z",
     "updated_at": "2026-12-19T06:33:09Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "created_at": "2026-12-26T07:04:26Z",
+    "default_branch": "master",
+    "description": "Train a state-space model with its clock slowed, test at normal speed: the songbird cooling law (T-L)/s+L reads hidden fixed latency",
+    "name": "CoolingProbe",
+    "size": 412,
+    "updated_at": "2026-12-26T07:04:36Z",
+    "url": "https://github.com/anttiluode/CoolingProbe",
+    "visibility": "public",
     "inventory_status": "reviewed"
   },
   {
@@ -3759,6 +3792,17 @@
     "description": "Fable thinks of wave based AI. ",
     "created_at": "2026-07-15T09:43:07Z",
     "updated_at": "2026-07-15T09:43:36Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "created_at": "2026-12-25T11:11:48Z",
+    "default_branch": "main",
+    "description": "Echo Map | Five interactive experiments about how listeners infer space, clocks and the limits of shared knowledge.",
+    "name": "Kaikukartta",
+    "size": 4030,
+    "updated_at": "2026-12-25T11:13:41Z",
+    "url": "https://github.com/anttiluode/Kaikukartta",
+    "visibility": "public",
     "inventory_status": "reviewed"
   },
   {
@@ -6391,6 +6435,17 @@
     "inventory_status": "unread"
   },
   {
+    "created_at": "2026-12-26T06:33:08Z",
+    "default_branch": "main",
+    "description": "Learning when to respond by learning where to listen on an excitable sheet",
+    "name": "Return2Deerskin",
+    "size": 438,
+    "updated_at": "2026-12-26T06:33:17Z",
+    "url": "https://github.com/anttiluode/Return2Deerskin",
+    "visibility": "public",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "ReturnToGeometricNeuron",
     "url": "https://github.com/anttiluode/ReturnToGeometricNeuron",
     "default_branch": "main",
@@ -7315,6 +7370,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "created_at": "2026-12-26T09:36:57Z",
+    "default_branch": "main",
+    "description": "Do sleep spindles run faster when the body is warmer? Preregistered check on 8 PhysioNet Sleep-EDF nights; the effect mostly vanishes under controls",
+    "name": "SpindleTemperature",
+    "size": 29,
+    "updated_at": "2026-12-26T09:37:05Z",
+    "url": "https://github.com/anttiluode/SpindleTemperature",
+    "visibility": "public",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "SplatField",
     "url": "https://github.com/anttiluode/SplatField",
     "default_branch": "main",
@@ -7533,6 +7599,17 @@
     "created_at": "2026-07-16T04:55:12Z",
     "updated_at": "2026-07-16T04:56:16Z",
     "inventory_status": "unread"
+  },
+  {
+    "created_at": "2026-12-26T14:02:56Z",
+    "default_branch": "master",
+    "description": "Surprise-set rotary position steps for long context: a pre-registered null",
+    "name": "SurpriseClock",
+    "size": 7,
+    "updated_at": "2026-12-26T14:03:05Z",
+    "url": "https://github.com/anttiluode/SurpriseClock",
+    "visibility": "public",
+    "inventory_status": "reviewed"
   },
   {
     "name": "Sweep",
@@ -8283,6 +8360,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "created_at": "2026-12-26T08:43:52Z",
+    "default_branch": "main",
+    "description": "A hypothesis about memory in birdsong and hippocampal replay. Do we remember the intervals between events, their order, or both?",
+    "name": "TwoClocks",
+    "size": 10,
+    "updated_at": "2026-12-26T16:04:29Z",
+    "url": "https://github.com/anttiluode/TwoClocks",
+    "visibility": "public",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "UlamInterlace",
     "url": "https://github.com/anttiluode/UlamInterlace",
     "default_branch": "main",
@@ -8688,6 +8776,17 @@
     "created_at": "2026-08-29T12:26:57Z",
     "updated_at": "2026-08-29T17:07:01Z",
     "inventory_status": "unread"
+  },
+  {
+    "created_at": "2026-12-26T15:23:15Z",
+    "default_branch": "master",
+    "description": "Where a transformer keeps time: a clock in an eighth of the heads, a 16x boundary, and the step where time becomes content",
+    "name": "WhereTimeBecomesContent",
+    "size": 0,
+    "updated_at": "2026-12-26T15:23:24Z",
+    "url": "https://github.com/anttiluode/WhereTimeBecomesContent",
+    "visibility": "public",
+    "inventory_status": "reviewed"
   },
   {
     "name": "WhereToWrite",

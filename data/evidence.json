@@ -20045,5 +20045,73 @@
       "count": 6
     },
     "external_data": false
+  },
+  {
+    "id": "dec26-clocktocontent",
+    "node": "ClockToContent",
+    "claim": "Halving rotary speed cut Qwen3-1.7B accuracy from 96.9% to 14.7%. Restoring six previous-token heads brought it back to 95.7%.",
+    "design": "Repeated random tokens in Qwen3-1.7B with head output patches",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "Normal accuracy (%)",
+        "value": 96.9
+      },
+      {
+        "name": "Half speed (%)",
+        "value": 14.7
+      },
+      {
+        "name": "Six restored (%)",
+        "value": 95.7
+      }
+    ],
+    "controls": [
+      "Five same-layer random draws"
+    ],
+    "limitations": [
+      "One repeated-token task cannot identify every use of position."
+    ],
+    "source": "https://github.com/anttiluode/ClockToContent/blob/master/README.md",
+    "motifs": [
+      "dec26-rotation"
+    ],
+    "sample": {
+      "unit": "prediction",
+      "count": 2352
+    },
+    "external_data": false
+  },
+  {
+    "id": "dec26-clockheadinterpolation",
+    "node": "ClockHeadInterpolation",
+    "claim": "Exempting 30 clock heads from interpolation raised loss by 87% at 4,096 tokens and 44% at 6,144. The prediction failed on all nine papers at both lengths.",
+    "design": "Pythia-410M loss over the final 512 tokens against uniform interpolation",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "Exemption loss increase at 4096 (%)",
+        "value": 87
+      },
+      {
+        "name": "Exemption loss increase at 6144 (%)",
+        "value": 44
+      }
+    ],
+    "controls": [
+      "Exempt 30 random heads"
+    ],
+    "limitations": [
+      "A separate local window for those heads remains untested."
+    ],
+    "source": "https://github.com/anttiluode/ClockHeadInterpolation/blob/master/README.md",
+    "motifs": [
+      "dec26-rotation"
+    ],
+    "sample": {
+      "unit": "paper",
+      "count": 9
+    },
+    "external_data": true
   }
 ]
