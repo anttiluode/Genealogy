@@ -542,7 +542,7 @@
     "name": "ArtificialCortex",
     "url": "https://github.com/anttiluode/ArtificialCortex",
     "default_branch": "main",
-    "size": 17816,
+    "size": 17863,
     "visibility": "public",
     "description": "A highly speculative Antti Cortex ",
     "created_at": "2026-06-20T05:07:08Z",
@@ -1430,25 +1430,25 @@
     "inventory_status": "unread"
   },
   {
-    "created_at": "2026-12-26T16:12:59Z",
-    "default_branch": "master",
-    "description": "Sparing a transformer's clock heads from position interpolation is the worst choice (Pythia-410m, preregistered)",
     "name": "ClockHeadInterpolation",
-    "size": 0,
-    "updated_at": "2026-12-26T16:13:08Z",
     "url": "https://github.com/anttiluode/ClockHeadInterpolation",
+    "default_branch": "master",
+    "size": 0,
     "visibility": "public",
+    "description": "Sparing a transformer's clock heads from position interpolation is the worst choice (Pythia-410m, preregistered)",
+    "created_at": "2026-12-26T16:12:59Z",
+    "updated_at": "2026-12-26T16:13:08Z",
     "inventory_status": "reviewed"
   },
   {
-    "created_at": "2026-12-26T14:03:47Z",
-    "default_branch": "master",
-    "description": "Where a transformer's rotary clock lives, and how a slowed clock reaches induction heads as content (Qwen3-1.7B)",
     "name": "ClockToContent",
-    "size": 10,
-    "updated_at": "2026-12-26T14:03:55Z",
     "url": "https://github.com/anttiluode/ClockToContent",
+    "default_branch": "master",
+    "size": 10,
     "visibility": "public",
+    "description": "Where a transformer's rotary clock lives, and how a slowed clock reaches induction heads as content (Qwen3-1.7B)",
+    "created_at": "2026-12-26T14:03:47Z",
+    "updated_at": "2026-12-26T14:03:55Z",
     "inventory_status": "reviewed"
   },
   {
@@ -1727,14 +1727,14 @@
     "inventory_status": "reviewed"
   },
   {
-    "created_at": "2026-12-26T07:04:26Z",
-    "default_branch": "master",
-    "description": "Train a state-space model with its clock slowed, test at normal speed: the songbird cooling law (T-L)/s+L reads hidden fixed latency",
     "name": "CoolingProbe",
-    "size": 412,
-    "updated_at": "2026-12-26T07:04:36Z",
     "url": "https://github.com/anttiluode/CoolingProbe",
+    "default_branch": "master",
+    "size": 412,
     "visibility": "public",
+    "description": "Train a state-space model with its clock slowed, test at normal speed: the songbird cooling law (T-L)/s+L reads hidden fixed latency",
+    "created_at": "2026-12-26T07:04:26Z",
+    "updated_at": "2026-12-26T07:04:36Z",
     "inventory_status": "reviewed"
   },
   {
@@ -2863,7 +2863,7 @@
     "name": "Genealogy",
     "url": "https://github.com/anttiluode/Genealogy",
     "default_branch": "main",
-    "size": 11542,
+    "size": 12088,
     "visibility": "public",
     "description": "My repo genealogy. Sol repo. ",
     "created_at": "2026-09-15T14:42:27Z",
@@ -3795,14 +3795,14 @@
     "inventory_status": "reviewed"
   },
   {
-    "created_at": "2026-12-25T11:11:48Z",
-    "default_branch": "main",
-    "description": "Echo Map | Five interactive experiments about how listeners infer space, clocks and the limits of shared knowledge.",
     "name": "Kaikukartta",
-    "size": 4030,
-    "updated_at": "2026-12-25T11:13:41Z",
     "url": "https://github.com/anttiluode/Kaikukartta",
+    "default_branch": "main",
+    "size": 4030,
     "visibility": "public",
+    "description": "Echo Map | Five interactive experiments about how listeners infer space, clocks and the limits of shared knowledge.",
+    "created_at": "2026-12-25T11:11:48Z",
+    "updated_at": "2026-12-25T11:13:41Z",
     "inventory_status": "reviewed"
   },
   {
@@ -4414,7 +4414,7 @@
     "name": "LongWayHome8",
     "url": "https://github.com/anttiluode/LongWayHome8",
     "default_branch": "main",
-    "size": 0,
+    "size": 22899,
     "visibility": "public",
     "description": "Emoji Isles: The Long Way Home. A small, quiet 3D story on a little round world made of messages. Runs in the browser, nothing to install.",
     "created_at": "2026-12-25T07:39:16Z",
@@ -6435,21 +6435,21 @@
     "inventory_status": "unread"
   },
   {
-    "created_at": "2026-12-26T06:33:08Z",
-    "default_branch": "main",
-    "description": "Learning when to respond by learning where to listen on an excitable sheet",
     "name": "Return2Deerskin",
-    "size": 438,
-    "updated_at": "2026-12-26T06:33:17Z",
     "url": "https://github.com/anttiluode/Return2Deerskin",
+    "default_branch": "main",
+    "size": 438,
     "visibility": "public",
+    "description": "Learning when to respond by learning where to listen on an excitable sheet",
+    "created_at": "2026-12-26T06:33:08Z",
+    "updated_at": "2026-12-26T06:33:17Z",
     "inventory_status": "reviewed"
   },
   {
     "name": "ReturnToGeometricNeuron",
     "url": "https://github.com/anttiluode/ReturnToGeometricNeuron",
     "default_branch": "main",
-    "size": 136,
+    "size": 213,
     "visibility": "public",
     "description": "Fable 5.2",
     "created_at": "2026-11-10T08:47:21Z",
@@ -7370,14 +7370,14 @@
     "inventory_status": "reviewed"
   },
   {
-    "created_at": "2026-12-26T09:36:57Z",
-    "default_branch": "main",
-    "description": "Do sleep spindles run faster when the body is warmer? Preregistered check on 8 PhysioNet Sleep-EDF nights; the effect mostly vanishes under controls",
     "name": "SpindleTemperature",
-    "size": 29,
-    "updated_at": "2026-12-26T09:37:05Z",
     "url": "https://github.com/anttiluode/SpindleTemperature",
+    "default_branch": "main",
+    "size": 29,
     "visibility": "public",
+    "description": "Do sleep spindles run faster when the body is warmer? Preregistered check on 8 PhysioNet Sleep-EDF nights; the effect mostly vanishes under controls",
+    "created_at": "2026-12-26T09:36:57Z",
+    "updated_at": "2026-12-26T09:37:05Z",
     "inventory_status": "reviewed"
   },
   {
@@ -7601,14 +7601,14 @@
     "inventory_status": "unread"
   },
   {
-    "created_at": "2026-12-26T14:02:56Z",
-    "default_branch": "master",
-    "description": "Surprise-set rotary position steps for long context: a pre-registered null",
     "name": "SurpriseClock",
-    "size": 7,
-    "updated_at": "2026-12-26T14:03:05Z",
     "url": "https://github.com/anttiluode/SurpriseClock",
+    "default_branch": "master",
+    "size": 7,
     "visibility": "public",
+    "description": "Surprise-set rotary position steps for long context: a pre-registered null",
+    "created_at": "2026-12-26T14:02:56Z",
+    "updated_at": "2026-12-26T14:03:05Z",
     "inventory_status": "reviewed"
   },
   {
@@ -8360,14 +8360,14 @@
     "inventory_status": "reviewed"
   },
   {
-    "created_at": "2026-12-26T08:43:52Z",
-    "default_branch": "main",
-    "description": "A hypothesis about memory in birdsong and hippocampal replay. Do we remember the intervals between events, their order, or both?",
     "name": "TwoClocks",
-    "size": 10,
-    "updated_at": "2026-12-26T16:04:29Z",
     "url": "https://github.com/anttiluode/TwoClocks",
+    "default_branch": "main",
+    "size": 10,
     "visibility": "public",
+    "description": "A hypothesis about memory in birdsong and hippocampal replay. Do we remember the intervals between events, their order, or both?",
+    "created_at": "2026-12-26T08:43:52Z",
+    "updated_at": "2026-12-26T16:04:29Z",
     "inventory_status": "reviewed"
   },
   {
@@ -8778,14 +8778,14 @@
     "inventory_status": "unread"
   },
   {
-    "created_at": "2026-12-26T15:23:15Z",
-    "default_branch": "master",
-    "description": "Where a transformer keeps time: a clock in an eighth of the heads, a 16x boundary, and the step where time becomes content",
     "name": "WhereTimeBecomesContent",
-    "size": 0,
-    "updated_at": "2026-12-26T15:23:24Z",
     "url": "https://github.com/anttiluode/WhereTimeBecomesContent",
+    "default_branch": "master",
+    "size": 0,
     "visibility": "public",
+    "description": "Where a transformer keeps time: a clock in an eighth of the heads, a 16x boundary, and the step where time becomes content",
+    "created_at": "2026-12-26T15:23:15Z",
+    "updated_at": "2026-12-26T15:23:24Z",
     "inventory_status": "reviewed"
   },
   {
