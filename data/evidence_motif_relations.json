@@ -1269,5 +1269,23 @@
   },
   "dec26-clockheadinterpolation": {
     "dec26-rotation": "limits"
+  },
+  "dec27-cooling-the-lens": {
+    "dec28-clock-repair": "supports"
+  },
+  "dec27-register-heldout": {
+    "dec28-register": "limits"
+  },
+  "dec27-blackbox-recovery": {
+    "dec28-regression-control": "supports"
+  },
+  "dec27-blackbox-steering": {
+    "dec28-regression-control": "limits"
+  },
+  "dec28-clock-window": {
+    "dec28-clock-repair": "supports"
+  },
+  "dec28-clock-paper": {
+    "dec28-clock-repair": "supports"
   }
 }

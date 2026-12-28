@@ -20102,7 +20102,7 @@
       "Exempt 30 random heads"
     ],
     "limitations": [
-      "A separate local window for those heads remains untested."
+      "Part 1 did not test a separate local window; see dec28-clock-window for the follow-up."
     ],
     "source": "https://github.com/anttiluode/ClockHeadInterpolation/blob/master/README.md",
     "motifs": [
@@ -20111,6 +20111,269 @@
     "sample": {
       "unit": "paper",
       "count": 9
+    },
+    "external_data": true
+  },
+  {
+    "id": "dec27-cooling-the-lens",
+    "node": "CoolingTheLens",
+    "claim": "In Qwen3-1.7B, cooling 27 of 224 clock KV groups accounts for 94% of the early-lens change versus 19% for matched random groups; offset centroid stretches 1.27×.",
+    "design": "Matched-context normal and half-speed rotary Jacobian lenses, 256 words, 12 layers, 32 WikiText passages × two positions.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "Clock groups share of early change (%)",
+        "value": 94
+      },
+      {
+        "name": "Random groups share of early change (%)",
+        "value": 19
+      },
+      {
+        "name": "Offset stretch (x)",
+        "value": 1.27
+      },
+      {
+        "name": "Predictions held",
+        "value": 3
+      }
+    ],
+    "controls": [
+      "Same-layer matched random groups",
+      "Same contexts, global cooling wrapper check"
+    ],
+    "limitations": [
+      "One model, one cooling factor; grammar-specific stretching did not survive and early per-word lenses are noisy."
+    ],
+    "source": "https://github.com/anttiluode/CoolingTheLens/blob/master/README.md",
+    "motifs": [
+      "dec28-clock-repair"
+    ],
+    "sample": {
+      "unit": "word",
+      "count": 256
+    },
+    "external_data": true
+  },
+  {
+    "id": "dec27-register-heldout",
+    "node": "RegisterLens",
+    "claim": "Mixed block-24 register composition falls to 0.13 on new operations versus decoded-word baseline 0.60; soft mixtures do not improve top-word reinsertion.",
+    "design": "Copy-only and mixed ridge bridges, held-out operation confirmation and seven-composition soft-snap test.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "Exploratory mixed 24",
+        "value": 0.61
+      },
+      {
+        "name": "Held-out mixed 24",
+        "value": 0.13
+      },
+      {
+        "name": "Held-out decoded word",
+        "value": 0.6
+      },
+      {
+        "name": "Hard snap",
+        "value": 0.625
+      },
+      {
+        "name": "Norm-matched soft snap",
+        "value": 0.625
+      }
+    ],
+    "controls": [
+      "Shared step-1 output",
+      "Fresh seed, held-out words/relations",
+      "Copy of computed intermediate",
+      "Norm-matched mixture"
+    ],
+    "limitations": [
+      "Copy success does not imply operation transfer; the tested linear bridge fails under distribution shift, not all possible silent registers."
+    ],
+    "source": "https://github.com/anttiluode/RegisterLens/blob/master/README.md",
+    "motifs": [
+      "dec28-register"
+    ],
+    "sample": {
+      "unit": "soft-snap composition",
+      "count": 7
+    },
+    "external_data": false
+  },
+  {
+    "id": "dec27-blackbox-recovery",
+    "node": "BlackBoxLens",
+    "claim": "Forward-only same-position regression recovers late J-lens directions, including after subtracting the residual identity.",
+    "design": "Frozen Qwen3-1.7B regression from recorded hidden states to same-position output; compare against offset-resolved Jacobian.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "Block 24 cosine",
+        "value": 0.88
+      },
+      {
+        "name": "Block 26 cosine",
+        "value": 0.95
+      },
+      {
+        "name": "Block 24 residual-subtracted cosine",
+        "value": 0.81
+      },
+      {
+        "name": "Block 26 residual-subtracted cosine",
+        "value": 0.89
+      }
+    ],
+    "controls": [
+      "Split-half ceiling",
+      "Identity baseline",
+      "Ridge floor",
+      "Residual-wire subtraction"
+    ],
+    "limitations": [
+      "Mid-layer and cross-token recovery weak; autocorrelation remains unresolved."
+    ],
+    "source": "https://github.com/anttiluode/BlackBoxLens/blob/main/README.md",
+    "motifs": [
+      "dec28-regression-control"
+    ],
+    "external_data": true
+  },
+  {
+    "id": "dec27-blackbox-steering",
+    "node": "BlackBoxLens",
+    "claim": "Mean-centred unembedding outperforms fitted W for single-word steering; swapping an unspoken concept changes two-hop answers on Qwen3-14B.",
+    "design": "Equal-norm U, W, J, covariance and random steering on 24 words; 14B two-hop concept swaps compared with addition.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "U lexical L20 (best strength)",
+        "value": 0.91
+      },
+      {
+        "name": "W lexical L20 (best strength)",
+        "value": 0.82
+      },
+      {
+        "name": "J lexical L20 (best strength)",
+        "value": 0.86
+      },
+      {
+        "name": "14B strict top-1 swap (post hoc)",
+        "value": 0.69
+      }
+    ],
+    "controls": [
+      "Random directions",
+      "Equal norm",
+      "Addition instead of swap",
+      "Whole-word rescoring"
+    ],
+    "limitations": [
+      "Best strengths selected on test; strict top-1 assessed post hoc on 16 clean-correct prompts; skepticism gain withdrawn after scoring bug."
+    ],
+    "source": "https://github.com/anttiluode/BlackBoxLens/blob/main/README.md",
+    "motifs": [
+      "dec28-regression-control"
+    ],
+    "external_data": true
+  },
+  {
+    "id": "dec28-clock-window",
+    "node": "ClockHeadInterpolation",
+    "claim": "Real rotary positions for clock heads with a 2,048-token window beat uniform interpolation at both lengths on all nine texts.",
+    "design": "Preregistered Pythia-410M per-head local-window comparison on nine scientific-paper texts.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "Uniform PI loss 4096",
+        "value": 3.35
+      },
+      {
+        "name": "Clock window loss 4096",
+        "value": 2.48
+      },
+      {
+        "name": "Uniform PI loss 6144",
+        "value": 4.57
+      },
+      {
+        "name": "Clock window loss 6144",
+        "value": 2.83
+      },
+      {
+        "name": "Short baseline loss 4096",
+        "value": 2.45
+      },
+      {
+        "name": "Short baseline loss 6144",
+        "value": 2.68
+      }
+    ],
+    "controls": [
+      "Layer-matched random heads",
+      "Uniform PI",
+      "Short baseline",
+      "Attention implementation equivalence"
+    ],
+    "limitations": [
+      "Dropping the far past still wins on average; usefulness of the added distant context, other models and other scaling methods remains untested."
+    ],
+    "source": "https://github.com/anttiluode/ClockHeadInterpolation/blob/master/README.md",
+    "motifs": [
+      "dec28-clock-repair"
+    ],
+    "sample": {
+      "unit": "paper",
+      "count": 9
+    },
+    "external_data": true
+  },
+  {
+    "id": "dec28-clock-paper",
+    "node": "ClockToContentPaper",
+    "claim": "At half rotary speed the six previous-token heads repair 98.5%, 94.7% and 96.3% of induction damage in Qwen3-1.7B, SmolLM2-1.7B and Pythia-1B; five of six registered predictions hold.",
+    "design": "Preregistered repair of globally slowed rotation with six algorithmically chosen previous-token heads, 48 random-token sequences and 32 WikiText passages per model.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "Qwen3 induction damage repaired (%)",
+        "value": 98.5
+      },
+      {
+        "name": "SmolLM2 induction damage repaired (%)",
+        "value": 94.7
+      },
+      {
+        "name": "Pythia induction damage repaired (%)",
+        "value": 96.3
+      },
+      {
+        "name": "SmolLM2 six-head text repair (%)",
+        "value": 38.4
+      },
+      {
+        "name": "SmolLM2 family text repair (%)",
+        "value": 66.7
+      }
+    ],
+    "controls": [
+      "Five layer-matched sets of six random heads",
+      "Full previous-token family",
+      "Normal model"
+    ],
+    "limitations": [
+      "Text repair is less concentrated: six heads repair 38.4% in SmolLM2, and its full clock family repairs 66.7%; one text corpus and three models."
+    ],
+    "source": "https://github.com/anttiluode/ClockToContentPaper/blob/master/README.md",
+    "motifs": [
+      "dec28-clock-repair"
+    ],
+    "sample": {
+      "unit": "model family",
+      "count": 3
     },
     "external_data": true
   }

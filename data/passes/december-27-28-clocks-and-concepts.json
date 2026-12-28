@@ -1,0 +1,254 @@
+{
+  "id": "december-27-28-clocks-and-concepts",
+  "title": "From clocks to controllable concepts",
+  "reviewed_at": "2026-12-28",
+  "order": 237,
+  "summary": "The rotary-clock results are extended to natural-text Jacobians, three model families and a local-window repair; the lens and register experiments test how internal concepts can be read, transported and steered, with two practical tools.",
+  "nodes": [
+    {
+      "id": "CoolingTheLens",
+      "url": "https://github.com/anttiluode/CoolingTheLens",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Does slowing the rotary clock change the later part of the Jacobian lens?",
+      "survived": "In Qwen3-1.7B, cooling 27 of 224 clock KV groups accounts for 94% of the early-lens change versus 19% for matched random groups; offset centroid stretches 1.27×.",
+      "killed": "One model, one cooling factor; grammar-specific stretching did not survive and early per-word lenses are noisy.",
+      "tags": [
+        "2026-12-27",
+        "clockfield",
+        "clock-and-concepts"
+      ],
+      "era": "December 27–28 — From clocks to controllable concepts",
+      "era_order": 237,
+      "evidence": "https://github.com/anttiluode/CoolingTheLens/blob/master/README.md"
+    },
+    {
+      "id": "RegisterLens",
+      "url": "https://github.com/anttiluode/RegisterLens",
+      "family": "procedural-memory",
+      "status": "negative",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can a silent linear register carry a computed word into the next operation?",
+      "survived": "The mixed block-24 bridge scored 0.61 in the exploratory run but 0.13 on held-out compositions (decoded-word baseline 0.60); soft mixtures add nothing to the top-word register (0.625).",
+      "killed": "Copy success does not imply operation transfer; the tested linear bridge fails under distribution shift, not all possible silent registers.",
+      "tags": [
+        "2026-12-27",
+        "procedural-memory",
+        "clock-and-concepts"
+      ],
+      "era": "December 27–28 — From clocks to controllable concepts",
+      "era_order": 237,
+      "evidence": "https://github.com/anttiluode/RegisterLens/blob/master/README.md"
+    },
+    {
+      "id": "BlackBoxLens",
+      "url": "https://github.com/anttiluode/BlackBoxLens",
+      "family": "j-space",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can forward-pass recordings identify and steer the Jacobian lens without gradients?",
+      "survived": "Same-position regression reaches cosine 0.88/0.95 at blocks 24/26; subtracting the residual wire still gives 0.81/0.89. Mean-centred unembedding beats the fitted lens for tested single-word steering. On 14B, concept swaps reach 0.69 strict greedy top-1 on 16 clean-correct two-hop prompts.",
+      "killed": "Naive suffix-sum regression fails; mid-layer and cross-token recovery remain weak. A claimed skepticism improvement was withdrawn after a scoring bug.",
+      "tags": [
+        "2026-12-27",
+        "j-space",
+        "clock-and-concepts"
+      ],
+      "era": "December 27–28 — From clocks to controllable concepts",
+      "era_order": 237,
+      "evidence": "https://github.com/anttiluode/BlackBoxLens/blob/main/README.md"
+    },
+    {
+      "id": "ConceptDesk",
+      "url": "https://github.com/anttiluode/ConceptDesk",
+      "family": "j-space",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "medium",
+      "claim": "Expose gradient-free concept controls for a local language model.",
+      "survived": "Live additive word/cloud knobs, a calibrated W-sensor PI controller, and GGUF vector export; a 4-bit Qwen3-14B runs on an RTX 3060 12 GB.",
+      "killed": "Style and thermostat checks use only four prompts per condition; high strengths can degrade fluency; exported vectors have not yet been run in llama.cpp.",
+      "tags": [
+        "2026-12-27",
+        "j-space",
+        "clock-and-concepts"
+      ],
+      "era": "December 27–28 — From clocks to controllable concepts",
+      "era_order": 237,
+      "evidence": "https://github.com/anttiluode/ConceptDesk/blob/main/README.md"
+    },
+    {
+      "id": "PaintBySlidingConcepts2",
+      "url": "https://github.com/anttiluode/PaintBySlidingConcepts2",
+      "family": "visual-concept",
+      "status": "tool",
+      "usefulness": "practical",
+      "confidence": "medium",
+      "claim": "Combine concept-slot interpolation with whole-scene word operations in FLUX.2 klein.",
+      "survived": "Four concept slots, mean-centred unembedding pushes at all encoder positions, a negatives atlas and reference-image anchoring; reported roughly five seconds per picture on 12 GB VRAM.",
+      "killed": "Negative ancient does not generally mean modern; strong pushes can destroy objects, and an exact reference can freeze the scene.",
+      "tags": [
+        "2026-12-27",
+        "visual-concept",
+        "clock-and-concepts"
+      ],
+      "era": "December 27–28 — From clocks to controllable concepts",
+      "era_order": 237,
+      "evidence": "https://github.com/anttiluode/PaintBySlidingConcepts2/blob/main/README.md"
+    },
+    {
+      "id": "ClockToContentPaper",
+      "url": "https://github.com/anttiluode/ClockToContentPaper",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Does six-head clock repair generalise across pretrained model families?",
+      "survived": "At half rotary speed the six previous-token heads repair 98.5%, 94.7% and 96.3% of induction damage in Qwen3-1.7B, SmolLM2-1.7B and Pythia-1B; five of six registered predictions hold.",
+      "killed": "Text repair is less concentrated: six heads repair 38.4% in SmolLM2, and its full clock family repairs 66.7%; one text corpus and three models.",
+      "tags": [
+        "2026-12-28",
+        "clockfield",
+        "clock-and-concepts"
+      ],
+      "era": "December 27–28 — From clocks to controllable concepts",
+      "era_order": 237,
+      "evidence": "https://github.com/anttiluode/ClockToContentPaper/blob/master/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "ClockToContent",
+      "target": "CoolingTheLens",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Cooling the same previous-token family tests its effect on the natural-text Jacobian.",
+      "evidence": "https://github.com/anttiluode/CoolingTheLens/blob/master/README.md"
+    },
+    {
+      "source": "OffsetResolvedJspaceLens",
+      "target": "CoolingTheLens",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Uses the earlier offset-resolved now/later lens.",
+      "evidence": "https://github.com/anttiluode/CoolingTheLens/blob/master/README.md"
+    },
+    {
+      "source": "CoolingTheLens",
+      "target": "BlackBoxLens",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The offset-resolved backprop tensors serve as the forward-only recovery target.",
+      "evidence": "https://github.com/anttiluode/BlackBoxLens/blob/main/README.md"
+    },
+    {
+      "source": "MathematicalQualiaClaude2",
+      "target": "BlackBoxLens",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The first regression comparison uses the earlier backprop lens.",
+      "evidence": "https://github.com/anttiluode/BlackBoxLens/blob/main/README.md"
+    },
+    {
+      "source": "ProceduralAImemory",
+      "target": "RegisterLens",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "Reuses the composition scaffold to diagnose the silent-register failure and tests new fits on held-out operations.",
+      "evidence": "https://github.com/anttiluode/RegisterLens/blob/master/README.md"
+    },
+    {
+      "source": "BlackBoxLens",
+      "target": "ConceptDesk",
+      "type": "extracts",
+      "confidence": "high",
+      "why": "The tool exposes the mean-centred unembedding and fitted W directions as controls.",
+      "evidence": "https://github.com/anttiluode/ConceptDesk/blob/main/README.md"
+    },
+    {
+      "source": "ConceptDesk",
+      "target": "PaintBySlidingConcepts2",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Transfers the mean-centred unembedding direction to the FLUX text encoder.",
+      "evidence": "https://github.com/anttiluode/PaintBySlidingConcepts2/blob/main/README.md"
+    },
+    {
+      "source": "PaintBySlidingConcepts",
+      "target": "PaintBySlidingConcepts2",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Reuses the concept slots and interpolation.",
+      "evidence": "https://github.com/anttiluode/PaintBySlidingConcepts2/blob/main/README.md"
+    },
+    {
+      "source": "LooseQualia5",
+      "target": "PaintBySlidingConcepts2",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The README credits the prior concept-slot method.",
+      "evidence": "https://github.com/anttiluode/PaintBySlidingConcepts2/blob/main/README.md"
+    },
+    {
+      "source": "VisualPathAtlas",
+      "target": "PaintBySlidingConcepts2",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "Tests all-position pushes after one-slot operation edits failed.",
+      "evidence": "https://github.com/anttiluode/PaintBySlidingConcepts2/blob/main/README.md"
+    },
+    {
+      "source": "ClockToContent",
+      "target": "ClockToContentPaper",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Preregistered extension of the six-head causal repair across three model families.",
+      "evidence": "https://github.com/anttiluode/ClockToContentPaper/blob/master/README.md"
+    },
+    {
+      "source": "ClockHeadInterpolation",
+      "target": "ClockToContentPaper",
+      "type": "converges",
+      "confidence": "medium",
+      "why": "Both quantify concentration of rotary-clock effects, but on different tasks.",
+      "evidence": "https://github.com/anttiluode/ClockToContentPaper/blob/master/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec28-clock-repair",
+      "title": "Local clocks and downstream content",
+      "description": "Compare the causal clock-head repair, Jacobian offset changes, and preserving local rotary geometry under interpolation.",
+      "nodes": [
+        "ClockToContent",
+        "CoolingTheLens",
+        "ClockHeadInterpolation",
+        "ClockToContentPaper"
+      ]
+    },
+    {
+      "id": "dec28-regression-control",
+      "title": "Reading versus steering concepts",
+      "description": "Distinguish recovering the derivative map from obtaining a usable control direction and exposing it in a tool.",
+      "nodes": [
+        "CoolingTheLens",
+        "BlackBoxLens",
+        "ConceptDesk",
+        "PaintBySlidingConcepts2"
+      ]
+    },
+    {
+      "id": "dec28-register",
+      "title": "What survives a computation-to-slot bridge?",
+      "description": "Test generalisation beyond copy frames and compare continuous bridges with the model's own decoded intermediate.",
+      "nodes": [
+        "ProceduralAImemory",
+        "RegisterLens"
+      ]
+    }
+  ]
+}

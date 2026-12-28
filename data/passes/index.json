@@ -762,5 +762,9 @@
   {
     "path": "december-25-26-echoes-and-clocks.json",
     "enabled": true
+  },
+  {
+    "path": "december-27-28-clocks-and-concepts.json",
+    "enabled": true
   }
 ]

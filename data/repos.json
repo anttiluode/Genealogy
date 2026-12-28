@@ -701,7 +701,7 @@
     "description": "Recovering and steering with the Jacobian lens of Qwen3 from forward passes alone (system identification, no gradients)",
     "created_at": "2026-12-27T16:09:27Z",
     "updated_at": "2026-12-27T16:09:37Z",
-    "inventory_status": "unread"
+    "inventory_status": "reviewed"
   },
   {
     "name": "BlackBoxSpotlight",
@@ -1444,7 +1444,7 @@
     "name": "ClockHeadInterpolation",
     "url": "https://github.com/anttiluode/ClockHeadInterpolation",
     "default_branch": "master",
-    "size": 9,
+    "size": 19,
     "visibility": "public",
     "description": "Sparing a transformer's clock heads from position interpolation is the worst choice (Pythia-410m, preregistered)",
     "created_at": "2026-12-26T16:12:59Z",
@@ -1460,6 +1460,17 @@
     "description": "Where a transformer's rotary clock lives, and how a slowed clock reaches induction heads as content (Qwen3-1.7B)",
     "created_at": "2026-12-26T14:03:47Z",
     "updated_at": "2026-12-26T14:03:55Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "ClockToContentPaper",
+    "url": "https://github.com/anttiluode/ClockToContentPaper",
+    "default_branch": "master",
+    "size": 100,
+    "visibility": "public",
+    "description": "Six heads restore a pretrained transformer after its rotary clock is slowed: preregistered replication across Qwen3, SmolLM2 and Pythia, and paper draft",
+    "created_at": "2026-12-28T15:46:54Z",
+    "updated_at": "2026-12-28T15:47:04Z",
     "inventory_status": "reviewed"
   },
   {
@@ -1636,7 +1647,7 @@
     "description": "Gradient-free concept knobs for every word of an LLM: live steering, W-sensor thermostat, llama.cpp control-vector export. 14B on a 12 GB GPU.",
     "created_at": "2026-12-27T17:55:24Z",
     "updated_at": "2026-12-27T17:55:32Z",
-    "inventory_status": "unread"
+    "inventory_status": "reviewed"
   },
   {
     "name": "ConceptEye",
@@ -1768,7 +1779,7 @@
     "description": "Slow a transformer's rotary clock and see which parts of its Jacobian lens move (Qwen3-1.7B, preregistered)",
     "created_at": "2026-12-27T09:33:33Z",
     "updated_at": "2026-12-27T09:33:44Z",
-    "inventory_status": "unread"
+    "inventory_status": "reviewed"
   },
   {
     "name": "CortexWaveguideLens",
@@ -5552,7 +5563,7 @@
     "description": "Slide concepts in four slots and turn word knobs inside FLUX.2 klein's text encoder; about 5 s a picture on a 12 GB GPU.",
     "created_at": "2026-12-27T18:47:04Z",
     "updated_at": "2026-12-27T18:47:13Z",
-    "inventory_status": "unread"
+    "inventory_status": "reviewed"
   },
   {
     "name": "PaluuAikaIkkunaan",
@@ -6344,7 +6355,7 @@
     "description": "",
     "created_at": "2026-12-27T10:00:52Z",
     "updated_at": "2026-12-27T10:01:01Z",
-    "inventory_status": "unread"
+    "inventory_status": "reviewed"
   },
   {
     "name": "ResearchQuestion",

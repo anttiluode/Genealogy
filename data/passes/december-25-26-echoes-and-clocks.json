@@ -142,16 +142,17 @@
       "id": "ClockHeadInterpolation",
       "url": "https://github.com/anttiluode/ClockHeadInterpolation",
       "family": "clockfield",
-      "status": "negative",
+      "status": "experiment",
       "usefulness": "scientific",
       "confidence": "high",
       "claim": "Should local heads keep their original positions?",
-      "survived": "Exempting 30 clock heads from interpolation raised loss by 87% at 4,096 tokens and 44% at 6,144. The prediction failed on all nine papers at both lengths.",
-      "killed": "A separate local window for those heads remains untested.",
+      "survived": "Part 1: exempting 30 clock heads from interpolation raised loss by 87%/44%. Part 2: real rotation within a 2,048-token local window reduced loss by 26%/38% versus uniform interpolation at 4,096/6,144 tokens, on all nine papers.",
+      "killed": "Dropping the far past still wins on average; usefulness of the added distant context, other models and other scaling methods remains untested.",
       "tags": [
         "2026-12-26",
         "timing",
-        "clockfield"
+        "clockfield",
+        "2026-12-28"
       ],
       "era": "December 25–26 — From echoes to the previous token",
       "era_order": 236,
