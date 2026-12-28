@@ -693,6 +693,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "BlackBoxLens",
+    "url": "https://github.com/anttiluode/BlackBoxLens",
+    "default_branch": "main",
+    "size": 1253,
+    "visibility": "public",
+    "description": "Recovering and steering with the Jacobian lens of Qwen3 from forward passes alone (system identification, no gradients)",
+    "created_at": "2026-12-27T16:09:27Z",
+    "updated_at": "2026-12-27T16:09:37Z",
+    "inventory_status": "unread"
+  },
+  {
     "name": "BlackBoxSpotlight",
     "url": "https://github.com/anttiluode/BlackBoxSpotlight",
     "default_branch": "main",
@@ -1433,7 +1444,7 @@
     "name": "ClockHeadInterpolation",
     "url": "https://github.com/anttiluode/ClockHeadInterpolation",
     "default_branch": "master",
-    "size": 0,
+    "size": 9,
     "visibility": "public",
     "description": "Sparing a transformer's clock heads from position interpolation is the worst choice (Pythia-410m, preregistered)",
     "created_at": "2026-12-26T16:12:59Z",
@@ -1617,6 +1628,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "ConceptDesk",
+    "url": "https://github.com/anttiluode/ConceptDesk",
+    "default_branch": "main",
+    "size": 87,
+    "visibility": "public",
+    "description": "Gradient-free concept knobs for every word of an LLM: live steering, W-sensor thermostat, llama.cpp control-vector export. 14B on a 12 GB GPU.",
+    "created_at": "2026-12-27T17:55:24Z",
+    "updated_at": "2026-12-27T17:55:32Z",
+    "inventory_status": "unread"
+  },
+  {
     "name": "ConceptEye",
     "url": "https://github.com/anttiluode/ConceptEye",
     "default_branch": "main",
@@ -1736,6 +1758,17 @@
     "created_at": "2026-12-26T07:04:26Z",
     "updated_at": "2026-12-26T07:04:36Z",
     "inventory_status": "reviewed"
+  },
+  {
+    "name": "CoolingTheLens",
+    "url": "https://github.com/anttiluode/CoolingTheLens",
+    "default_branch": "master",
+    "size": 20,
+    "visibility": "public",
+    "description": "Slow a transformer's rotary clock and see which parts of its Jacobian lens move (Qwen3-1.7B, preregistered)",
+    "created_at": "2026-12-27T09:33:33Z",
+    "updated_at": "2026-12-27T09:33:44Z",
+    "inventory_status": "unread"
   },
   {
     "name": "CortexWaveguideLens",
@@ -2863,7 +2896,7 @@
     "name": "Genealogy",
     "url": "https://github.com/anttiluode/Genealogy",
     "default_branch": "main",
-    "size": 12088,
+    "size": 12152,
     "visibility": "public",
     "description": "My repo genealogy. Sol repo. ",
     "created_at": "2026-09-15T14:42:27Z",
@@ -5511,6 +5544,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "PaintBySlidingConcepts2",
+    "url": "https://github.com/anttiluode/PaintBySlidingConcepts2",
+    "default_branch": "main",
+    "size": 986,
+    "visibility": "public",
+    "description": "Slide concepts in four slots and turn word knobs inside FLUX.2 klein's text encoder; about 5 s a picture on a 12 GB GPU.",
+    "created_at": "2026-12-27T18:47:04Z",
+    "updated_at": "2026-12-27T18:47:13Z",
+    "inventory_status": "unread"
+  },
+  {
     "name": "PaluuAikaIkkunaan",
     "url": "https://github.com/anttiluode/PaluuAikaIkkunaan",
     "default_branch": "main",
@@ -6290,6 +6334,17 @@
     "created_at": "2025-08-11T06:42:53Z",
     "updated_at": "2026-09-06T04:56:25Z",
     "inventory_status": "reviewed"
+  },
+  {
+    "name": "RegisterLens",
+    "url": "https://github.com/anttiluode/RegisterLens",
+    "default_branch": "master",
+    "size": 63,
+    "visibility": "public",
+    "description": "",
+    "created_at": "2026-12-27T10:00:52Z",
+    "updated_at": "2026-12-27T10:01:01Z",
+    "inventory_status": "unread"
   },
   {
     "name": "ResearchQuestion",
@@ -8363,7 +8418,7 @@
     "name": "TwoClocks",
     "url": "https://github.com/anttiluode/TwoClocks",
     "default_branch": "main",
-    "size": 10,
+    "size": 35,
     "visibility": "public",
     "description": "A hypothesis about memory in birdsong and hippocampal replay. Do we remember the intervals between events, their order, or both?",
     "created_at": "2026-12-26T08:43:52Z",
@@ -8781,11 +8836,11 @@
     "name": "WhereTimeBecomesContent",
     "url": "https://github.com/anttiluode/WhereTimeBecomesContent",
     "default_branch": "master",
-    "size": 0,
+    "size": 177,
     "visibility": "public",
     "description": "Where a transformer keeps time: a clock in an eighth of the heads, a 16x boundary, and the step where time becomes content",
     "created_at": "2026-12-26T15:23:15Z",
-    "updated_at": "2026-12-26T15:23:24Z",
+    "updated_at": "2026-12-26T16:26:33Z",
     "inventory_status": "reviewed"
   },
   {
