@@ -20376,5 +20376,447 @@
       "count": 3
     },
     "external_data": true
+  },
+  {
+    "id": "dec29-mamba-storage",
+    "node": "FrozenModelMap",
+    "claim": "Eight selected layers transfer 99% of the answer gap; layer 36 carries 73% and in it 128 selected channels carry 95% of the layer effect.",
+    "design": "Recurrent state interchange across a 30-token filler, selected on calibration and scored on held-out country examples.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "Eight-layer transfer",
+        "value": 0.99
+      },
+      {
+        "name": "Random eight-layer transfer",
+        "value": 0.009
+      },
+      {
+        "name": "Layer 36 transfer",
+        "value": 0.73
+      },
+      {
+        "name": "Selected channel share",
+        "value": 0.95
+      }
+    ],
+    "controls": [
+      "Size-matched random layers and channels",
+      "Empty/full swap exactness checks"
+    ],
+    "limitations": [
+      "Transfer is a share of log-odds gap, not accuracy; one Mamba checkpoint. Synthesis of lab 006–008, not new independent replication."
+    ],
+    "source": "https://github.com/anttiluode/FrozenModelMap/blob/master/PAPER.md",
+    "motifs": [
+      "dec30-causal-map"
+    ],
+    "external_data": false
+  },
+  {
+    "id": "dec29-mamba-step-null",
+    "node": "FrozenModelMap",
+    "claim": "Speeding up selected slow SSM channels did not erase the stored fact.",
+    "design": "Lab 009 part D rescales the selected channels' step during the filler.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "Step multiplier",
+        "value": 5.3
+      },
+      {
+        "name": "Median capital margin change (nat)",
+        "value": 0.54
+      },
+      {
+        "name": "Lowered-step margin change (nat)",
+        "value": -0.45
+      }
+    ],
+    "controls": [
+      "Increasing and decreasing the step",
+      "Neutral cue comparison"
+    ],
+    "limitations": [
+      "The intervention changes both decay and input write. The causal contribution of slow decay remains unresolved."
+    ],
+    "source": "https://github.com/anttiluode/FrozenModelMap/blob/master/PAPER.md",
+    "motifs": [
+      "dec30-causal-map"
+    ],
+    "external_data": false
+  },
+  {
+    "id": "dec29-refractory-now",
+    "node": "RefractoryHeads",
+    "claim": "Momentary L0H3 suppression selectively increases repetition in Qwen3-1.7B.",
+    "design": "Single-head interventions on generation plus a clean-prefix, single-pass ablation.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "Intermittent doubled-word runs",
+        "value": 27
+      },
+      {
+        "name": "Steady matched dim doubled-word runs",
+        "value": 0
+      },
+      {
+        "name": "Shuffled gate doubled-word runs",
+        "value": 28
+      },
+      {
+        "name": "Clean current-token repeat probability",
+        "value": 0.021
+      },
+      {
+        "name": "Ablated repeat probability",
+        "value": 0.144
+      }
+    ],
+    "controls": [
+      "One other layer-0 head",
+      "Matched mean dimming",
+      "Shuffled gates",
+      "Leave one head out"
+    ],
+    "limitations": [
+      "Only one tested model; one-step effect does not establish self-awareness or authorship."
+    ],
+    "source": "https://github.com/anttiluode/RefractoryHeads/blob/main/README.md",
+    "motifs": [
+      "dec30-causal-map"
+    ],
+    "sample": {
+      "unit": "text",
+      "count": 30
+    },
+    "external_data": false
+  },
+  {
+    "id": "dec29-refractory-rhythm",
+    "node": "RefractoryHeads",
+    "claim": "Delayed refractory dynamics cluster even with independent coin-flip drive; imposed rhythms do not produce text meter.",
+    "design": "Couple 448 heads through previous-token population activity and compare a model-free recurrence.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "Qwen synchrony",
+        "value": 0.175
+      },
+      {
+        "name": "Uncoupled synchrony",
+        "value": 0.008
+      },
+      {
+        "name": "Coin-flip synchrony at p=.65",
+        "value": 0.178
+      }
+    ],
+    "controls": [
+      "Independent coin flips with same rule",
+      "Metronome and shifted gates"
+    ],
+    "limitations": [
+      "Cluster timing arises from the imposed equations, not demonstrated semantic synchrony; four prompts."
+    ],
+    "source": "https://github.com/anttiluode/RefractoryHeads/blob/main/README.md",
+    "motifs": [
+      "dec30-causal-map"
+    ],
+    "sample": {
+      "unit": "prompt",
+      "count": 4
+    },
+    "external_data": false
+  },
+  {
+    "id": "dec30-secret-opposite",
+    "node": "SecretLogic",
+    "claim": "A shared opposite signal improves retrieval versus arithmetic but a mismatched ordering ties it.",
+    "design": "Qwen intervention against arithmetic and mismatched pair orderings on 138 scored cases.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "Shared hits",
+        "value": 110
+      },
+      {
+        "name": "Arithmetic hits",
+        "value": 74
+      },
+      {
+        "name": "Best mismatched hits",
+        "value": 110
+      }
+    ],
+    "controls": [
+      "Seven mismatched orders",
+      "Arithmetic comparison"
+    ],
+    "limitations": [
+      "A tie for one order is not universal pair invariance. Exploratory cue-conditioned tests reuse training words and errors."
+    ],
+    "source": "https://github.com/anttiluode/SecretLogic/blob/main/README.md",
+    "motifs": [
+      "dec30-causal-residue"
+    ],
+    "sample": {
+      "unit": "case",
+      "count": 138
+    },
+    "external_data": false
+  },
+  {
+    "id": "dec30-secret-compose",
+    "node": "SecretLogic",
+    "claim": "Development-tuned decoded composition helps, but one-pass combinations mostly fail.",
+    "design": "Qwen3-4B task-specific settings chosen on development words; decoded calls and one-pass mixed-task chains.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "Original decoded chains",
+        "value": 1
+      },
+      {
+        "name": "Tuned decoded chains",
+        "value": 30
+      },
+      {
+        "name": "One-pass opposite plus past hits",
+        "value": 6
+      }
+    ],
+    "controls": [
+      "Original settings",
+      "Other three one-pass combinations"
+    ],
+    "limitations": [
+      "Follow-up informed by original failure; 36 mixed-task chains, one-pass result only for one combination."
+    ],
+    "source": "https://github.com/anttiluode/SecretLogic/blob/main/README.md",
+    "motifs": [
+      "dec30-causal-residue"
+    ],
+    "sample": {
+      "unit": "chain",
+      "count": 36
+    },
+    "external_data": false
+  },
+  {
+    "id": "dec30-surfer-rebuild",
+    "node": "SihtiSurfer",
+    "claim": "Cue-dependent distinction can reappear when only the final position is averaged, but not when the cue alone is removed.",
+    "design": "Paired Qwen3-1.7B cue interventions after block 5, with opposite final parity.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "Clean pairs",
+        "value": 23
+      },
+      {
+        "name": "Final-only removal pairs",
+        "value": 23
+      },
+      {
+        "name": "Cue-only removal pairs",
+        "value": 0
+      },
+      {
+        "name": "All-after-cue removal pairs",
+        "value": 8
+      }
+    ],
+    "controls": [
+      "Parity reversal",
+      "Cue-only and suffix removal",
+      "Clean reference"
+    ],
+    "limitations": [
+      "Forced choice on related prompts about one word; spectral subtraction does not isolate a semantic frequency."
+    ],
+    "source": "https://github.com/anttiluode/SihtiSurfer/blob/main/README.md",
+    "motifs": [
+      "dec30-causal-residue"
+    ],
+    "sample": {
+      "unit": "paired prompt",
+      "count": 24
+    },
+    "external_data": false
+  },
+  {
+    "id": "dec30-scope-return",
+    "node": "Sihti-LLMoscope",
+    "claim": "A norm-matched saved direction rescues many forced choices at B19 but less at B20.",
+    "design": "Paired cue-state difference withheld after B5 and restored at several boundaries.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "Clean pairs",
+        "value": 23
+      },
+      {
+        "name": "Withheld pairs",
+        "value": 8
+      },
+      {
+        "name": "Size matched B19 pairs",
+        "value": 20
+      },
+      {
+        "name": "Size matched B20 pairs",
+        "value": 12
+      },
+      {
+        "name": "Random B19 pairs",
+        "value": 9
+      }
+    ],
+    "controls": [
+      "Random equal norm",
+      "Frozen return",
+      "Full oracle restoration"
+    ],
+    "limitations": [
+      "Clean reference sets norm; gains are depth-sensitive, post-hoc grid and few words; no general semantic circuit."
+    ],
+    "source": "https://github.com/anttiluode/Sihti-LLMoscope/blob/main/README.md",
+    "motifs": [
+      "dec30-causal-residue"
+    ],
+    "sample": {
+      "unit": "paired prompt",
+      "count": 24
+    },
+    "external_data": false
+  },
+  {
+    "id": "dec30-scope-treatment",
+    "node": "Sihti-LLMoscope",
+    "claim": "A note-versus-ignore change at the mentioned word transfers priming direction across question families.",
+    "design": "Block-16 cross-family patches and leave-family-out mean transfer in frozen Qwen3-1.7B.",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "Cross-family transfers favoring receiving word",
+        "value": 80
+      },
+      {
+        "name": "Compared words",
+        "value": 10
+      },
+      {
+        "name": "Question families",
+        "value": 5
+      }
+    ],
+    "controls": [
+      "Held-out family mean",
+      "Late final-position swaps",
+      "Gain and wording variation"
+    ],
+    "limitations": [
+      "80 dependent comparisons, not independent samples; wording and gain effects are non-monotonic. Does not establish context-independent attitude."
+    ],
+    "source": "https://github.com/anttiluode/Sihti-LLMoscope/blob/main/README.md",
+    "motifs": [
+      "dec30-causal-residue"
+    ],
+    "sample": {
+      "unit": "dependent transfer",
+      "count": 80
+    },
+    "external_data": false
+  },
+  {
+    "id": "dec30-torus-winding",
+    "node": "TorusAstra",
+    "claim": "Seeded one-winding rings converge near radius four at fixed initial charge; increasing self-lensing slows the measured breakup mode.",
+    "design": "Three long Cartesian simulations plus fixed-Q prepared ring and matched winding controls.",
+    "result": "mixed",
+    "metrics": [
+      {
+        "name": "Radius 4 late radius",
+        "value": 4.01
+      },
+      {
+        "name": "Radius 5 late radius",
+        "value": 4.07
+      },
+      {
+        "name": "Radius 6 late radius",
+        "value": 3.95
+      },
+      {
+        "name": "T=0 mode growth",
+        "value": 0.02438
+      },
+      {
+        "name": "T=.035 mode growth",
+        "value": 0.00565
+      }
+    ],
+    "controls": [
+      "Matched initial density, different winding",
+      "Larger box and finer grid",
+      "Stronger disturbance and alternate charges"
+    ],
+    "limitations": [
+      "Finite grid and chosen potential; no continuum convergence of full long runs, spontaneous formation or permanent stability."
+    ],
+    "source": "https://github.com/anttiluode/TorusAstra/blob/main/README.md",
+    "motifs": [
+      "dec30-ring-stability"
+    ],
+    "sample": {
+      "unit": "long-lived seeded ring",
+      "count": 3
+    },
+    "external_data": false
+  },
+  {
+    "id": "dec30-history-null",
+    "node": "MinaSilloinMinaNyt",
+    "claim": "A history-conditioned nonlinear reader does not outperform an endpoint-only quadratic reader.",
+    "design": "Preregistered Qwen3-1.7B composition with 75 examples per seed across three seeds.",
+    "result": "contradicts",
+    "metrics": [
+      {
+        "name": "History composition (%)",
+        "value": 26.6
+      },
+      {
+        "name": "Quadratic composition (%)",
+        "value": 26.6
+      },
+      {
+        "name": "Decoded reference composition (%)",
+        "value": 61.7
+      },
+      {
+        "name": "Centered endpoint-change cosine",
+        "value": 0.995
+      }
+    ],
+    "controls": [
+      "Endpoint-only quadratic",
+      "Swapped history",
+      "Discrete reference"
+    ],
+    "limitations": [
+      "Direction alignment limits this within-pass history test; no conclusion about cross-experience policy memory."
+    ],
+    "source": "https://github.com/anttiluode/MinaSilloinMinaNyt/blob/master/README.md",
+    "motifs": [
+      "dec30-reader-history"
+    ],
+    "sample": {
+      "unit": "paired trial",
+      "count": 225
+    },
+    "external_data": false
   }
 ]

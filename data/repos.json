@@ -2750,6 +2750,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "FrozenModelMap",
+    "url": "https://github.com/anttiluode/FrozenModelMap",
+    "default_branch": "master",
+    "size": 4027,
+    "visibility": "public",
+    "description": "Where a frozen transformer (Qwen3-1.7B) and a frozen Mamba-1.4B keep time and facts: a causal map from preregistered experiments on one consumer GPU, with an interactive companion page",
+    "created_at": "2026-12-29T09:03:34Z",
+    "updated_at": "2026-12-29T09:05:07Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "FrozenTime",
     "url": "https://github.com/anttiluode/FrozenTime",
     "default_branch": "main",
@@ -4763,6 +4774,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "MinaSilloinMinaNyt",
+    "url": "https://github.com/anttiluode/MinaSilloinMinaNyt",
+    "default_branch": "master",
+    "size": 36,
+    "visibility": "public",
+    "description": "Testing whether a frozen model's computation trace helps a later operation use its answer",
+    "created_at": "2026-12-30T13:43:09Z",
+    "updated_at": "2026-12-30T13:43:20Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "Mittari",
     "url": "https://github.com/anttiluode/Mittari",
     "default_branch": "main",
@@ -6336,6 +6358,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "RefractoryHeads",
+    "url": "https://github.com/anttiluode/RefractoryHeads",
+    "default_branch": "main",
+    "size": 21510,
+    "visibility": "public",
+    "description": "GeometricNeuron logic inside Qwen LLM",
+    "created_at": "2026-12-29T14:40:34Z",
+    "updated_at": "2026-12-29T15:38:04Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "RegionalAttractorExplorer",
     "url": "https://github.com/anttiluode/RegionalAttractorExplorer",
     "default_branch": "main",
@@ -6622,6 +6655,17 @@
     "inventory_status": "reviewed"
   },
   {
+    "name": "SecretLogic",
+    "url": "https://github.com/anttiluode/SecretLogic",
+    "default_branch": "main",
+    "size": 24665,
+    "visibility": "public",
+    "description": "Experiments in Qwen task signals, semantic steering and FLUX visualization",
+    "created_at": "2026-12-30T06:34:33Z",
+    "updated_at": "2026-12-30T06:36:21Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "SelectCarryBindWriteAskSelect",
     "url": "https://github.com/anttiluode/SelectCarryBindWriteAskSelect",
     "default_branch": "main",
@@ -6806,6 +6850,17 @@
     "description": "Take an image apart by purifying it, keep what bleeds out at each depth, sum it back exactly. Which operator purifies decides where the objects go: with the image's own edge-aware graph, the layout survives in the core and the texture bleeds into the residues. Live instrument + BSDS500 gates.",
     "created_at": "2026-09-19T02:56:37Z",
     "updated_at": "2026-10-13T18:52:38Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "Sihti-LLMoscope",
+    "url": "https://github.com/anttiluode/Sihti-LLMoscope",
+    "default_branch": "main",
+    "size": 21606,
+    "visibility": "public",
+    "description": "Interactive Qwen residual-stream experiments, headless intervention engine and offline replay",
+    "created_at": "2026-12-30T08:43:11Z",
+    "updated_at": "2026-12-30T14:12:51Z",
     "inventory_status": "reviewed"
   },
   {
@@ -7004,6 +7059,17 @@
     "description": "Sol repo",
     "created_at": "2026-10-19T07:30:45Z",
     "updated_at": "2026-10-19T09:07:41Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "SihtiSurfer",
+    "url": "https://github.com/anttiluode/SihtiSurfer",
+    "default_branch": "main",
+    "size": 2881,
+    "visibility": "public",
+    "description": "Explore token frequencies across Qwen3 layers and see how parity can mimic meaning.",
+    "created_at": "2026-12-30T07:26:25Z",
+    "updated_at": "2026-12-30T07:26:35Z",
     "inventory_status": "reviewed"
   },
   {
@@ -8203,6 +8269,17 @@
     "description": "opus 5.5",
     "created_at": "2026-11-07T18:40:53Z",
     "updated_at": "2026-11-08T04:46:51Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "TorusAstra",
+    "url": "https://github.com/anttiluode/TorusAstra",
+    "default_branch": "main",
+    "size": 31981,
+    "visibility": "public",
+    "description": "Three-dimensional complex field experiments on circulating rings, winding and mode selection",
+    "created_at": "2026-12-30T13:42:59Z",
+    "updated_at": "2026-12-30T13:43:12Z",
     "inventory_status": "reviewed"
   },
   {

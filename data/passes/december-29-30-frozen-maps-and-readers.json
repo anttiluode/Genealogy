@@ -1,0 +1,256 @@
+{
+  "id": "december-29-30-frozen-maps-and-readers",
+  "title": "From frozen maps to causal readers",
+  "reviewed_at": "2026-12-31",
+  "order": 238,
+  "summary": "The clock work becomes a cross-architecture map of storage and retrieval; refractory attention isolates a one-step anti-repetition head, and the Sihti instruments separate readable signals from causal control. Semantic transfer, history-conditioned readers and circulating fields put the limits of these mechanisms to the test.",
+  "nodes": [
+    {
+      "id": "FrozenModelMap",
+      "url": "https://github.com/anttiluode/FrozenModelMap",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Where do frozen transformers and recurrent state-space models carry time and facts?",
+      "survived": "Mamba-1.4B: at a 30-token gap, swapping eight selected layers moves 99% of the answer log-odds gap versus 0.9% for random layers; layer 36 alone moves 73%, and 128 of its 4,096 channels account for 95% of its effect. Transformer clock repair is synthesized alongside this.",
+      "killed": "Increasing the slow channels’ step size 5.3× improved the capital margin by 0.54 nat instead of erasing the answer; slow decay is not established as the storage mechanism. The paper is a synthesis, not an independent experiment.",
+      "tags": [
+        "2026-12-29",
+        "clockfield",
+        "frozen-maps-and-readers"
+      ],
+      "era": "December 29–30 — From frozen maps to causal readers",
+      "era_order": 238,
+      "evidence": "https://github.com/anttiluode/FrozenModelMap/blob/master/PAPER.md"
+    },
+    {
+      "id": "RefractoryHeads",
+      "url": "https://github.com/anttiluode/RefractoryHeads",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Does imposing refractory geometric-neuron dynamics on attention heads create text rhythm or expose functional head roles?",
+      "survived": "Intermittently suppressing Qwen3-1.7B L0H3 produced doubled words in 27/30 runs; steady matched dimming produced 0/30. A single-pass ablation raised probability of repeating the current token from 0.021 to 0.144 on 29/30 texts.",
+      "killed": "Shuffled gates also caused repeats (28/30), and delayed population clustering is reproduced by coin-flip inputs. No text meter or extended self-authorship was established.",
+      "tags": [
+        "2026-12-29",
+        "clockfield",
+        "frozen-maps-and-readers"
+      ],
+      "era": "December 29–30 — From frozen maps to causal readers",
+      "era_order": 238,
+      "evidence": "https://github.com/anttiluode/RefractoryHeads/blob/main/README.md"
+    },
+    {
+      "id": "SecretLogic",
+      "url": "https://github.com/anttiluode/SecretLogic",
+      "family": "visual-concept",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Is a negative concept direction an opposite, and can task signals compose?",
+      "survived": "A held-out opposite retrieval intervention scored 110/138 versus 74/138 for the strongest arithmetic comparison. Task-specific development tuning raised decoded two-call composition from 1/36 to 30/36; the offline scope isolates attention token mixing.",
+      "killed": "One of seven mismatched orders tied 110/138; simpler displacement controls beat the borrowed rotation in 8/9 images. Only one of four one-pass combinations had hits (6/12); no universal opposite operator or end-to-end attention EQ established.",
+      "tags": [
+        "2026-12-30",
+        "visual-concept",
+        "frozen-maps-and-readers"
+      ],
+      "era": "December 29–30 — From frozen maps to causal readers",
+      "era_order": 238,
+      "evidence": "https://github.com/anttiluode/SecretLogic/blob/main/README.md"
+    },
+    {
+      "id": "SihtiSurfer",
+      "url": "https://github.com/anttiluode/SihtiSurfer",
+      "family": "j-space",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can spectral decomposition and withheld residuals identify how Qwen recovers a semantic distinction?",
+      "survived": "Clean forced-choice sense pairs score 23/24; replacing only the final position by its paired mean preserves 23/24 and the clean difference returns one block later. Removing only the cue gives 0/24 without restoration; withholding all positions after it gives 8/24.",
+      "killed": "A Nyquist checkerboard can imitate the distinction by parity; exact telescoping reconstruction is bookkeeping, not autonomous recovery. Related templates and non-specific filter damage limit semantic-frequency claims.",
+      "tags": [
+        "2026-12-30",
+        "j-space",
+        "frozen-maps-and-readers"
+      ],
+      "era": "December 29–30 — From frozen maps to causal readers",
+      "era_order": 238,
+      "evidence": "https://github.com/anttiluode/SihtiSurfer/blob/main/README.md"
+    },
+    {
+      "id": "Sihti-LLMoscope",
+      "url": "https://github.com/anttiluode/Sihti-LLMoscope",
+      "family": "j-space",
+      "status": "experiment",
+      "usefulness": "practical",
+      "confidence": "high",
+      "claim": "Can a saved cue-related state be returned at the right boundary, and can a word-treatment signal transfer independently of the word?",
+      "survived": "On light, norm-matched return after depth 19 rescued 20/24 forced-choice pairs from 8/24; one block later only 12/24. Block-16 note-versus-ignore differences applied at the mentioned word pushed toward the receiving word in all 80 cross-family transfers, and leave-family-out means also transferred.",
+      "killed": "The 80 comparisons reuse ten words and five families; wording and gain change the effect non-monotonically. Clean-reference patches can import answers, and forced choice is not novel generation. A general attitude or semantic circuit is not established.",
+      "tags": [
+        "2026-12-30",
+        "j-space",
+        "frozen-maps-and-readers"
+      ],
+      "era": "December 29–30 — From frozen maps to causal readers",
+      "era_order": 238,
+      "evidence": "https://github.com/anttiluode/Sihti-LLMoscope/blob/main/README.md"
+    },
+    {
+      "id": "TorusAstra",
+      "url": "https://github.com/anttiluode/TorusAstra",
+      "family": "clockfield",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can an engineered complex field maintain a circulating ring and suppress its breakup mode?",
+      "survived": "Three one-winding rings seeded at radii 4, 5 and 6 with Q=1200 remain toroidal to t=1600, with late peak radii 4.01, 4.07 and 3.95. Prepared-ring m=2 growth slows from 0.02438 at T=0 to 0.00565 at T=.035; no 10% crossing through t=3200 at T=.04.",
+      "killed": "Seeded configurations in a finite grid with a chosen potential and absorbing boundary; stronger kicks and other charges fail. Quiet finite-time traces do not prove stability, a universal radius or particles.",
+      "tags": [
+        "2026-12-30",
+        "clockfield",
+        "frozen-maps-and-readers"
+      ],
+      "era": "December 29–30 — From frozen maps to causal readers",
+      "era_order": 238,
+      "evidence": "https://github.com/anttiluode/TorusAstra/blob/main/README.md"
+    },
+    {
+      "id": "MinaSilloinMinaNyt",
+      "url": "https://github.com/anttiluode/MinaSilloinMinaNyt",
+      "family": "procedural-memory",
+      "status": "negative",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Does a computation’s internal trajectory help a continuous reader use its intermediate answer?",
+      "survived": "Across 225 paired trials, the history-conditioned reader and quadratic endpoint-only reader got exactly the same items right, both 26.6% composition; the decoded-word reference reached 61.7%.",
+      "killed": "The preregistered history advantage failed; centered endpoint/change cosine was 0.995. An earlier-state follow-up scored 24.3% versus 23.8% with swapped states, neither beating quadratic; policy memory across experiences remains separate.",
+      "tags": [
+        "2026-12-30",
+        "procedural-memory",
+        "frozen-maps-and-readers"
+      ],
+      "era": "December 29–30 — From frozen maps to causal readers",
+      "era_order": 238,
+      "evidence": "https://github.com/anttiluode/MinaSilloinMinaNyt/blob/master/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "ClockToContentPaper",
+      "target": "FrozenModelMap",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The synthesis explicitly incorporates cross-family clock repair alongside the Mamba state-swap series.",
+      "evidence": "https://github.com/anttiluode/FrozenModelMap/blob/master/PAPER.md"
+    },
+    {
+      "source": "CoolingTheLens",
+      "target": "FrozenModelMap",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The paper attributes its natural-text clock-group result to CoolingTheLens.",
+      "evidence": "https://github.com/anttiluode/FrozenModelMap/blob/master/PAPER.md"
+    },
+    {
+      "source": "ClockToContent",
+      "target": "RefractoryHeads",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The refractory study explicitly revisits the clock heads before isolating L0H3.",
+      "evidence": "https://github.com/anttiluode/RefractoryHeads/blob/main/README.md"
+    },
+    {
+      "source": "ReturnToGeometricNeuron",
+      "target": "RefractoryHeads",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The study explicitly applies the geometric neuron's refractory rule and credits ReturnToGeometricNeuron.",
+      "evidence": "https://github.com/anttiluode/RefractoryHeads/blob/main/README.md"
+    },
+    {
+      "source": "PaintBySlidingConcepts2",
+      "target": "SecretLogic",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The original negative ancient image-knob observation started the project; the same endpoint controls are retained.",
+      "evidence": "https://github.com/anttiluode/SecretLogic/blob/main/README.md"
+    },
+    {
+      "source": "Sihti",
+      "target": "Sihti-LLMoscope",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The README credits Sihti for saved residue.",
+      "evidence": "https://github.com/anttiluode/Sihti-LLMoscope/blob/main/README.md"
+    },
+    {
+      "source": "SihtiStack",
+      "target": "Sihti-LLMoscope",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "The README credits SihtiStack for the distinction between bookkeeping and causal return.",
+      "evidence": "https://github.com/anttiluode/Sihti-LLMoscope/blob/main/README.md"
+    },
+    {
+      "source": "SihtiSurfer",
+      "target": "Sihti-LLMoscope",
+      "type": "inherits",
+      "confidence": "high",
+      "why": "Reuses the 12 paired templates and causal cue-withholding experiment, adding return depth and norm controls.",
+      "evidence": "https://github.com/anttiluode/Sihti-LLMoscope/blob/main/README.md"
+    },
+    {
+      "source": "RegisterLens",
+      "target": "MinaSilloinMinaNyt",
+      "type": "corrects",
+      "confidence": "high",
+      "why": "Reuses the RegisterLens tasks and tests a history-conditioned nonlinear reader against an endpoint-only control.",
+      "evidence": "https://github.com/anttiluode/MinaSilloinMinaNyt/blob/master/README.md"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "dec30-causal-map",
+      "title": "A causal map is not a passive readout",
+      "description": "Compare localized clock operations, recurrent storage and the single-step repetition signal with passive measurement and matched causal interventions.",
+      "nodes": [
+        "ClockToContentPaper",
+        "FrozenModelMap",
+        "RefractoryHeads"
+      ]
+    },
+    {
+      "id": "dec30-causal-residue",
+      "title": "Reading a state is not controlling the next update",
+      "description": "Contrast spectral bookkeeping, causal return timing and transferable word treatment with semantic steering and composition.",
+      "nodes": [
+        "SihtiSurfer",
+        "Sihti-LLMoscope",
+        "SecretLogic"
+      ]
+    },
+    {
+      "id": "dec30-reader-history",
+      "title": "History is not automatically a usable register",
+      "description": "Ask whether a trace adds predictive information beyond the endpoint or decoded intermediate.",
+      "nodes": [
+        "RegisterLens",
+        "MinaSilloinMinaNyt"
+      ]
+    },
+    {
+      "id": "dec30-ring-stability",
+      "title": "Circulation and finite-time mode suppression",
+      "description": "Distinguish prepared persistent classical field configurations and suppression of the breakup mode from claims of permanent stability.",
+      "nodes": [
+        "TorusAstra-site",
+        "TorusAstra"
+      ]
+    }
+  ]
+}

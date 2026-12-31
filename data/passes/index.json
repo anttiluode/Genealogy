@@ -766,5 +766,9 @@
   {
     "path": "december-27-28-clocks-and-concepts.json",
     "enabled": true
+  },
+  {
+    "path": "december-29-30-frozen-maps-and-readers.json",
+    "enabled": true
   }
 ]

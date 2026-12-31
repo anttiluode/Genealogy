@@ -1287,5 +1287,38 @@
   },
   "dec28-clock-paper": {
     "dec28-clock-repair": "supports"
+  },
+  "dec29-mamba-storage": {
+    "dec30-causal-map": "supports"
+  },
+  "dec29-mamba-step-null": {
+    "dec30-causal-map": "limits"
+  },
+  "dec29-refractory-now": {
+    "dec30-causal-map": "supports"
+  },
+  "dec29-refractory-rhythm": {
+    "dec30-causal-map": "limits"
+  },
+  "dec30-secret-opposite": {
+    "dec30-causal-residue": "limits"
+  },
+  "dec30-secret-compose": {
+    "dec30-causal-residue": "limits"
+  },
+  "dec30-surfer-rebuild": {
+    "dec30-causal-residue": "supports"
+  },
+  "dec30-scope-return": {
+    "dec30-causal-residue": "supports"
+  },
+  "dec30-scope-treatment": {
+    "dec30-causal-residue": "supports"
+  },
+  "dec30-torus-winding": {
+    "dec30-ring-stability": "supports"
+  },
+  "dec30-history-null": {
+    "dec30-reader-history": "limits"
   }
 }
