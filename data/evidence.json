@@ -20818,5 +20818,80 @@
       "count": 225
     },
     "external_data": false
+  },
+  {
+    "id": "jan02-hiiri",
+    "node": "Hiiri",
+    "claim": "Across 96 arenas the 20M transformer pair went from 2.98 to 5.32 meals/min with a shared target coordinate and a rule for yielding. Reading the coordinate from memory gave 4.15 versus 3.04 with another cart’s memory.",
+    "design": "Meals per minute with frozen cart controllers on matched arenas",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "No messages (meals/min)",
+        "value": 2.98
+      },
+      {
+        "name": "Coordinate and yield (meals/min)",
+        "value": 5.32
+      },
+      {
+        "name": "Memory and yield (meals/min)",
+        "value": 4.15
+      },
+      {
+        "name": "Other cart memory and yield (meals/min)",
+        "value": 3.04
+      }
+    ],
+    "controls": [
+      "Other cart message",
+      "Yield alone",
+      "Coordinate alone"
+    ],
+    "limitations": [
+      "Code tracks seen fruit, filters Coral’s view and resolves conflicts. The mice did not invent the protocol."
+    ],
+    "source": "https://github.com/anttiluode/Hiiri/blob/main/Telepathy/README.md",
+    "motifs": [
+      "jan02-read-and-act"
+    ],
+    "external_data": false,
+    "sample": {
+      "unit": "arena",
+      "count": 96
+    }
+  },
+  {
+    "id": "jan02-hiiri2",
+    "node": "Hiiri2",
+    "claim": "For the 128-state GRU, left versus right reached AUC 0.99 in view and 0.79 shortly after disappearance, against 0.46 with scrambled labels in the latter test.",
+    "design": "Side discrimination on held-out lives by time since last sighting",
+    "result": "supports",
+    "metrics": [
+      {
+        "name": "Visible side (AUC)",
+        "value": 0.99
+      },
+      {
+        "name": "Recently hidden side (AUC)",
+        "value": 0.79
+      },
+      {
+        "name": "Scrambled labels (AUC)",
+        "value": 0.46
+      }
+    ],
+    "controls": [
+      "Scrambled labels",
+      "Longer delays"
+    ],
+    "limitations": [
+      "At 4 and 12 seconds the reader lost its advantage. An earlier bridge failed its preregistered test on unseen questions."
+    ],
+    "source": "https://github.com/anttiluode/Hiiri2/blob/main/README.md",
+    "motifs": [
+      "jan02-read-and-act"
+    ],
+    "external_data": false
   }
 ]

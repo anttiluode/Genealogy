@@ -4,6 +4,16 @@ Evidence-backed archaeology of Antti Luode's research repositories.
 
 The central premise is that hundreds of repositories are not hundreds of independent ideas. The project separates raw repository inventory from curated scientific interpretation, then records explicit inheritance, corrections, rediscoveries, convergences, extracted mechanisms, empirical evidence, and the scientific questions that remain unresolved.
 
+## 1–2 January 2027 — What can a mouse remember, report and use?
+
+Sihti-LLMoscope tests when a missing cue can still change an answer. Hiiri turns that question into a chase. Hiiri2 asks what a language model can recover from a different mouse’s memory.
+
+- **[Hiiri](https://github.com/anttiluode/Hiiri/blob/main/Telepathy/README.md)** — Across 96 arenas the 20M transformer pair went from 2.98 to 5.32 meals/min with a shared target coordinate and a rule for yielding. Reading the coordinate from memory gave 4.15 versus 3.04 with another cart’s memory. Code tracks seen fruit, filters Coral’s view and resolves conflicts. The mice did not invent the protocol.
+- **[Hiiri2](https://github.com/anttiluode/Hiiri2/blob/main/README.md)** — For the 128-state GRU, left versus right reached AUC 0.99 in view and 0.79 shortly after disappearance, against 0.46 with scrambled labels in the latter test. At 4 and 12 seconds the reader lost its advantage. An earlier bridge failed its preregistered test on unseen questions.
+- **[Sihti-LLMoscope](https://github.com/anttiluode/Sihti-LLMoscope/blob/main/README.md)** — On paired meanings of “light”, withholding the cue left 8 of 24 pairs correct. Returning it after block 19 recovered 20, versus 12 after block 20. Whisper uses next-token scores and designed memory edits. It does not establish a shared neural code.
+
+Open test · Return a missing fruit cue at increasing delays. On the same frozen hunter, score both a side readout and which empty spot it reaches. Compare with a random edit of equal size.
+
 ## 29–30 December 2026 — From frozen maps to causal readers
 
 December 29: FrozenModelMap and RefractoryHeads. December 30: SecretLogic, SihtiSurfer, Sihti-LLMoscope, TorusAstra and MinaSilloinMinaNyt. Dates are GitHub creation dates (UTC); commit totals were not supplied.

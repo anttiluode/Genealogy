@@ -1320,5 +1320,11 @@
   },
   "dec30-history-null": {
     "dec30-reader-history": "limits"
+  },
+  "jan02-hiiri": {
+    "jan02-read-and-act": "supports"
+  },
+  "jan02-hiiri2": {
+    "jan02-read-and-act": "supports"
   }
 }

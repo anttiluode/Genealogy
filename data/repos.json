@@ -3520,6 +3520,28 @@
     "inventory_status": "unread"
   },
   {
+    "name": "Hiiri",
+    "url": "https://github.com/anttiluode/Hiiri",
+    "default_branch": "main",
+    "size": 55396,
+    "visibility": "public",
+    "description": "Hiiri: a small simulated predator trained only on food, and what grows inside it",
+    "created_at": "2027-01-01T06:54:00Z",
+    "updated_at": "2027-01-02T14:47:01Z",
+    "inventory_status": "reviewed"
+  },
+  {
+    "name": "Hiiri2",
+    "url": "https://github.com/anttiluode/Hiiri2",
+    "default_branch": "main",
+    "size": 0,
+    "visibility": "public",
+    "description": "Hiiri 2: ask a small simulated hunter what he sees, by reading his memory into a frozen language model",
+    "created_at": "2027-01-02T14:47:22Z",
+    "updated_at": "2027-01-02T14:47:33Z",
+    "inventory_status": "reviewed"
+  },
+  {
     "name": "HilbertPolyaReintepretation",
     "url": "https://github.com/anttiluode/HilbertPolyaReintepretation",
     "default_branch": "main",

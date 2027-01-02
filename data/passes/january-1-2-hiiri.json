@@ -1,0 +1,85 @@
+{
+  "id": "january-1-2-hiiri",
+  "title": "What can a mouse remember, report and use?",
+  "reviewed_at": "2027-01-02",
+  "order": 239,
+  "summary": "Sihti-LLMoscope tests when a missing cue can still change an answer. Hiiri turns that question into a chase. Hiiri2 asks what a language model can recover from a different mouse’s memory.",
+  "nodes": [
+    {
+      "id": "Hiiri",
+      "url": "https://github.com/anttiluode/Hiiri",
+      "family": "neural-dynamics",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can two copies of a flat-world hunter steer one cart in 3D?",
+      "survived": "Across 96 arenas the 20M transformer pair went from 2.98 to 5.32 meals/min with a shared target coordinate and a rule for yielding. Reading the coordinate from memory gave 4.15 versus 3.04 with another cart’s memory.",
+      "killed": "Code tracks seen fruit, filters Coral’s view and resolves conflicts. The mice did not invent the protocol.",
+      "tags": [
+        "2027-01-01",
+        "memory",
+        "hiiri"
+      ],
+      "era": "January 1–2 — What can a mouse remember, report and use?",
+      "era_order": 239,
+      "evidence": "https://github.com/anttiluode/Hiiri/blob/main/Telepathy/README.md"
+    },
+    {
+      "id": "Hiiri2",
+      "url": "https://github.com/anttiluode/Hiiri2",
+      "family": "j-space",
+      "status": "experiment",
+      "usefulness": "scientific",
+      "confidence": "high",
+      "claim": "Can frozen Qwen read which side held food?",
+      "survived": "For the 128-state GRU, left versus right reached AUC 0.99 in view and 0.79 shortly after disappearance, against 0.46 with scrambled labels in the latter test.",
+      "killed": "At 4 and 12 seconds the reader lost its advantage. An earlier bridge failed its preregistered test on unseen questions.",
+      "tags": [
+        "2027-01-02",
+        "memory",
+        "hiiri"
+      ],
+      "era": "January 1–2 — What can a mouse remember, report and use?",
+      "era_order": 239,
+      "evidence": "https://github.com/anttiluode/Hiiri2/blob/main/README.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Hiiri",
+      "target": "Hiiri2",
+      "type": "inherits",
+      "why": "Hiiri2 uses the original Hiiri hunter and asks Qwen to report its state.",
+      "evidence": "https://github.com/anttiluode/Hiiri2/blob/main/README.md",
+      "confidence": "high"
+    },
+    {
+      "source": "Sihti-LLMoscope",
+      "target": "Hiiri",
+      "type": "converges",
+      "why": "Whisper edits a recurrent state at disappearance. Compare the timing of cue return in Qwen.",
+      "evidence": "https://github.com/anttiluode/Hiiri/blob/main/Whisper/README.md",
+      "confidence": "medium"
+    },
+    {
+      "source": "FrozenModelMap",
+      "target": "Hiiri2",
+      "type": "converges",
+      "why": "The state swaps in Mamba suggest a control for asking whether a readable side signal drives the answer.",
+      "evidence": "https://github.com/anttiluode/Hiiri2/blob/main/README.md",
+      "confidence": "medium"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "jan02-read-and-act",
+      "title": "Reading and using a remembered cue",
+      "description": "Open test · Return a missing fruit cue at increasing delays. On the same frozen hunter, score both a side readout and which empty spot it reaches. Compare with a random edit of equal size.",
+      "nodes": [
+        "Sihti-LLMoscope",
+        "Hiiri",
+        "Hiiri2"
+      ]
+    }
+  ]
+}
